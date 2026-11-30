@@ -288,14 +288,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b203384-YuSppFDMw2wn.png"
   },
   {
-   "nombre": "Legoshi",
-   "anime": "BEASTARS",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b125168-cOydxRHEbAYb.png"
-  },
-  {
    "nombre": "Ai Hoshino",
    "anime": "OSHI NO KO",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b172759-cccVhJ2fQA92.png"
+  },
+  {
+   "nombre": "Legoshi",
+   "anime": "BEASTARS",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b125168-cOydxRHEbAYb.png"
   },
   {
    "nombre": "Jean Kirstein",
@@ -548,6 +548,11 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88946-YbTQAGJAdpoH.jpg"
   },
   {
+   "nombre": "Midari Ikishima",
+   "anime": "Kakegurui",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b122691-ze4qKEiCv2Lz.jpg"
+  },
+  {
    "nombre": "Phil",
    "anime": "The Promised Neverland",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b126475-EqxsU9P6ajKE.jpg"
@@ -563,24 +568,19 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b29577-CAvEPpTeLyLg.png"
   },
   {
-   "nombre": "Midari Ikishima",
-   "anime": "Kakegurui",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b122691-ze4qKEiCv2Lz.jpg"
-  },
-  {
    "nombre": "Kirari Momobami",
    "anime": "Kakegurui",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b122693-qg2NIaq5h1VD.png"
   },
   {
-   "nombre": "Connie Springer",
-   "anime": "Attack on Titan Final Season THE FINAL CHAPTERS Special 1",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/n46486-izhPjzut6WCZ.png"
-  },
-  {
    "nombre": "Lucy",
    "anime": "Elfen Lied",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b738-z0w63Laqb6hW.png"
+  },
+  {
+   "nombre": "Connie Springer",
+   "anime": "Attack on Titan Final Season THE FINAL CHAPTERS Special 1",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/n46486-izhPjzut6WCZ.png"
   },
   {
    "nombre": "Otto Suwen",
@@ -738,6 +738,11 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b121701-hP5hanKRUH9u.png"
   },
   {
+   "nombre": "Runa Yomozuki",
+   "anime": "Kakegurui",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/122698-8UvXcLs1LGYY.jpg"
+  },
+  {
    "nombre": "Ririka Momobami",
    "anime": "Kakegurui",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b122777-pdh3z3WbnvlL.png"
@@ -746,11 +751,6 @@
    "nombre": "Ritsu Kageyama",
    "anime": "Mob Psycho 100",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89618-iSTUyCdu1yZ8.png"
-  },
-  {
-   "nombre": "Hinami Fueguchi",
-   "anime": "Tokyo Ghoul √A",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88293-4J36uyflNWvb.png"
   }
  ]
 }

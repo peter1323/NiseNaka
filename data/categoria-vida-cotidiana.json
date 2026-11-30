@@ -143,14 +143,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b12064-7PDN3ylIeAZn.png"
   },
   {
-   "nombre": "Rikka Takanashi",
-   "anime": "Love, Chunibyo & Other Delusions",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b65865-AC0ru7cDXUgK.png"
-  },
-  {
    "nombre": "Shouko Komi",
    "anime": "Komi Can’t Communicate",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b121956-5FbIbcd6gAZW.png"
+  },
+  {
+   "nombre": "Rikka Takanashi",
+   "anime": "Love, Chunibyo & Other Delusions",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b65865-AC0ru7cDXUgK.png"
   },
   {
    "nombre": "Houtarou Oreki",
@@ -268,14 +268,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b61371-rhWX0wz2DDs3.jpg"
   },
   {
-   "nombre": "Hirotaka Nifuji",
-   "anime": "Wotakoi: Love is Hard for Otaku",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b122189-ai5CYyRv1CAH.png"
-  },
-  {
    "nombre": "Azusa Nakano",
    "anime": "K-ON!",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b21173-0RB5dOJdGt9y.png"
+  },
+  {
+   "nombre": "Hirotaka Nifuji",
+   "anime": "Wotakoi: Love is Hard for Otaku",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b122189-ai5CYyRv1CAH.png"
   },
   {
    "nombre": "Ikuyo Kita",
@@ -453,11 +453,6 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b36309-6KM0riV4lqfN.jpg"
   },
   {
-   "nombre": "Nanami Aoyama",
-   "anime": "The Pet Girl of Sakurasou",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b64167-qMxw0Sijwc18.png"
-  },
-  {
    "nombre": "Riki Nendou",
    "anime": "The Disastrous Life of Saiki K.",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b90108-BJYQbUaMLS7G.png"
@@ -466,6 +461,11 @@
    "nombre": "Ami Kawashima",
    "anime": "Toradora!",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b13725-Vk30kjvVT82z.png"
+  },
+  {
+   "nombre": "Nanami Aoyama",
+   "anime": "The Pet Girl of Sakurasou",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b64167-qMxw0Sijwc18.png"
   },
   {
    "nombre": "Najimi Osana",
@@ -583,24 +583,24 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b124790-QR7zyemTK0zq.png"
   },
   {
-   "nombre": "Remi Ayasaki",
-   "anime": "Horimiya",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b66965-Kfqui6IitXaL.png"
-  },
-  {
    "nombre": "Futaba Yoshioka",
    "anime": "Blue Spring Ride",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b41025-X4hnr8jZG4vC.png"
   },
   {
-   "nombre": "Hina Amano",
-   "anime": "Weathering With You",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b139710-EnN2wXd5YeDb.png"
+   "nombre": "Remi Ayasaki",
+   "anime": "Horimiya",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b66965-Kfqui6IitXaL.png"
   },
   {
    "nombre": "Haruki Shiga",
    "anime": "I Want to Eat Your Pancreas",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b127116-u2fIKMSYDdVj.png"
+  },
+  {
+   "nombre": "Hina Amano",
+   "anime": "Weathering With You",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b139710-EnN2wXd5YeDb.png"
   },
   {
    "nombre": "Ritsu Kageyama",
@@ -633,14 +633,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b58885-w07G5SNbFBBW.png"
   },
   {
-   "nombre": "Tooru Ishikawa",
-   "anime": "Horimiya",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b66961-VZV5IwKUwYfp.png"
-  },
-  {
    "nombre": "Yuuta Togashi",
    "anime": "Love, Chunibyo & Other Delusions",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b65863-blMgFqD1EnPs.png"
+  },
+  {
+   "nombre": "Tooru Ishikawa",
+   "anime": "Horimiya",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b66961-VZV5IwKUwYfp.png"
   },
   {
    "nombre": "Kyou Fujibayashi",
@@ -648,14 +648,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b4605-a0D3NeVbCz1m.jpg"
   },
   {
-   "nombre": "Emilia Justina",
-   "anime": "The Devil is a Part-Timer!",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b70735-DmmbHRLKpS0E.png"
-  },
-  {
    "nombre": "Ayane Yano",
    "anime": "Kimi ni Todoke: From Me to You",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b13533-h57wBVMsdCjo.jpg"
+  },
+  {
+   "nombre": "Emilia Justina",
+   "anime": "The Devil is a Part-Timer!",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b70735-DmmbHRLKpS0E.png"
   },
   {
    "nombre": "Shizuku Mizutani",
@@ -713,14 +713,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b120971-7XdpFZNKMBuM.png"
   },
   {
-   "nombre": "PA-san",
-   "anime": "BOCCHI THE ROCK!",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b289055-khOP70WdXl2V.jpg"
-  },
-  {
    "nombre": "Shinka Nibutani",
    "anime": "Love, Chunibyo & Other Delusions",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b65871-yuJ1aq2vynvC.png"
+  },
+  {
+   "nombre": "PA-san",
+   "anime": "BOCCHI THE ROCK!",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b289055-khOP70WdXl2V.jpg"
   },
   {
    "nombre": "Haru",

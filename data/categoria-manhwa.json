@@ -73,14 +73,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b159849-p0Szb7KzD2DD.png"
   },
   {
-   "nombre": "Dae-Wi Han",
-   "anime": "The God of High School",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b143291-E0gdqrvHUWiP.png"
-  },
-  {
    "nombre": "Penelope Eckhart",
    "anime": "Villains Are Destined to Die",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b169632-YCq6ateRLXbM.png"
+  },
+  {
+   "nombre": "Dae-Wi Han",
+   "anime": "The God of High School",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b143291-E0gdqrvHUWiP.png"
   },
   {
    "nombre": "Athanasia de Alger Obelia",
@@ -153,14 +153,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b196891-MvIgbsIz8gEj.jpg"
   },
   {
-   "nombre": "Esil Radiru",
-   "anime": "Solo Leveling",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b164675-ZrAxmOOwGSa6.png"
-  },
-  {
    "nombre": "Hwaryun",
    "anime": "Tower of God",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b135467-AyW5hucXmmea.jpg"
+  },
+  {
+   "nombre": "Esil Radiru",
+   "anime": "Solo Leveling",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b164675-ZrAxmOOwGSa6.png"
   },
   {
    "nombre": "Callisto Regulus",
@@ -168,14 +168,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b169636-SpY8Kw9K5sjx.png"
   },
   {
-   "nombre": "Urek Mazino",
-   "anime": "Tower of God",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b124137-ZMkbYja3ty77.png"
-  },
-  {
    "nombre": "Mu-Won Jin",
    "anime": "The Legend of the Northern Blade",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b188800-Ak9ufC5L3rU0.png"
+  },
+  {
+   "nombre": "Urek Mazino",
+   "anime": "Tower of God",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b124137-ZMkbYja3ty77.png"
   },
   {
    "nombre": "Cheong-Myeong",
@@ -268,14 +268,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b137948-NYeFyFDeIoHd.png"
   },
   {
-   "nombre": "Geon-Hui Go",
-   "anime": "Solo Leveling",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b138792-TXFrDA1wpbmo.png"
-  },
-  {
    "nombre": "Geu Sonyeon",
    "anime": "The Horizon",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b184330-Iz1UIX3ytdZL.jpg"
+  },
+  {
+   "nombre": "Geon-Hui Go",
+   "anime": "Solo Leveling",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b138792-TXFrDA1wpbmo.png"
   },
   {
    "nombre": "Jin-Ho Yu",
@@ -298,19 +298,24 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b175441-fs9d51Mh1njC.jpg"
   },
   {
-   "nombre": "Yun-Ho Baek",
-   "anime": "Solo Leveling: Ragnarok",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b136077-IIMqRmMK5Fgs.png"
-  },
-  {
    "nombre": "Hee-Won Jung",
    "anime": "Omniscient Reader",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b189848-SD6SN8SRLagc.png"
   },
   {
+   "nombre": "Yun-Ho Baek",
+   "anime": "Solo Leveling: Ragnarok",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b136077-IIMqRmMK5Fgs.png"
+  },
+  {
    "nombre": "Desir Herrman",
    "anime": "A Returner's Magic Should Be Special",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b141151-flvE2X91gtFN.png"
+  },
+  {
+   "nombre": "Sang-A Yu",
+   "anime": "Omniscient Reader",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b190233-FSfFRBbPcTkg.png"
   },
   {
    "nombre": "Jong-In Choi",
@@ -326,11 +331,6 @@
    "nombre": "Jin-Cheol U",
    "anime": "Solo Leveling: Ragnarok",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b136819-okbPuuFAefYX.png"
-  },
-  {
-   "nombre": "Sang-A Yu",
-   "anime": "Omniscient Reader",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b190233-FSfFRBbPcTkg.png"
   },
   {
    "nombre": "Ji-Yeong Yu",

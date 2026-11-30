@@ -203,14 +203,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/n129130-SJC0Kn1DU39E.jpg"
   },
   {
-   "nombre": "Shouyou Hinata",
-   "anime": "HAIKYU!!",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b64769-WoWlCMLLgJ14.png"
-  },
-  {
    "nombre": "Nezuko Kamado",
    "anime": "Demon Slayer: Kimetsu no Yaiba",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b127518-NRlq1CQ1v1ro.png"
+  },
+  {
+   "nombre": "Shouyou Hinata",
+   "anime": "HAIKYU!!",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b64769-WoWlCMLLgJ14.png"
   },
   {
    "nombre": "Roy Mustang",
@@ -258,14 +258,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b133700-f6sOO3TcgLV6.png"
   },
   {
-   "nombre": "Erwin Smith",
-   "anime": "Attack on Titan",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b46496-Mu86MENd5wNB.png"
-  },
-  {
    "nombre": "Maki Zenin",
    "anime": "JUJUTSU KAISEN",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b134167-5TCytk45YByD.png"
+  },
+  {
+   "nombre": "Erwin Smith",
+   "anime": "Attack on Titan",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b46496-Mu86MENd5wNB.png"
   },
   {
    "nombre": "Tobio Kageyama",
@@ -313,14 +313,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89-ZtZhXkh1rITn.png"
   },
   {
-   "nombre": "Misato Katsuragi",
-   "anime": "Neon Genesis Evangelion",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1259-afTQkZ5SVMOn.png"
-  },
-  {
    "nombre": "C.C.",
    "anime": "Code Geass: Lelouch of the Rebellion",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1111-UhmlFtRFrnWa.png"
+  },
+  {
+   "nombre": "Misato Katsuragi",
+   "anime": "Neon Genesis Evangelion",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1259-afTQkZ5SVMOn.png"
   },
   {
    "nombre": "Shouya Ishida",
@@ -398,6 +398,11 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b71611-cUZwVfzeNXD9.png"
   },
   {
+   "nombre": "Lucy",
+   "anime": "Cyberpunk: Edgerunners",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b284157-cqYawN7XCNJx.jpg"
+  },
+  {
    "nombre": "Ace Portgas",
    "anime": "ONE PIECE",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b2072-Lc6jEdsueJUK.jpg"
@@ -443,24 +448,24 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b87277-oUaqrI1iBzu6.png"
   },
   {
-   "nombre": "Suguru Getou",
-   "anime": "JUJUTSU KAISEN Season 2",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b133699-FCnXaISgazAi.png"
-  },
-  {
    "nombre": "Sasha Blouse",
    "anime": "Attack on Titan",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b45887-QPtJH0KwqthW.jpg"
   },
   {
-   "nombre": "Tengen Uzui",
-   "anime": "Demon Slayer: Kimetsu no Yaiba",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b136071-99Kexnnn2PiV.png"
+   "nombre": "Suguru Getou",
+   "anime": "JUJUTSU KAISEN Season 2",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b133699-FCnXaISgazAi.png"
   },
   {
    "nombre": "Kei Tsukishima",
    "anime": "HAIKYU!!",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b67329-k7mDdqQ6rJ4w.png"
+  },
+  {
+   "nombre": "Tengen Uzui",
+   "anime": "Demon Slayer: Kimetsu no Yaiba",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b136071-99Kexnnn2PiV.png"
   },
   {
    "nombre": "Reiner Braun",
@@ -608,6 +613,11 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1120-hjOjinw5j4FE.png"
   },
   {
+   "nombre": "David Martinez",
+   "anime": "Cyberpunk: Edgerunners",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b284158-z1uGKC3IYVa1.png"
+  },
+  {
    "nombre": "Nao Tomori",
    "anime": "Charlotte",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/88951-bRm610RrrXp9.jpg"
@@ -618,14 +628,19 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b121725-LQciVJOjnMVh.png"
   },
   {
-   "nombre": "Pain",
-   "anime": "Naruto: Shippuden",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b3180-ITMGBLWNBOgV.png"
+   "nombre": "Rebecca",
+   "anime": "Cyberpunk: Edgerunners",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b284163-tt8smoAXl24x.jpg"
   },
   {
    "nombre": "Ochako Uraraka",
    "anime": "My Hero Academia Season 3",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89221-gSF2a4gPbG4m.png"
+  },
+  {
+   "nombre": "Pain",
+   "anime": "Naruto: Shippuden",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b3180-ITMGBLWNBOgV.png"
   },
   {
    "nombre": "Dabi",
@@ -658,14 +673,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b306-oUTOO45xInXt.png"
   },
   {
-   "nombre": "Rio Futaba",
-   "anime": "Rascal Does Not Dream of Bunny Girl Senpai",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b127633-FcCwWK5sQRhK.png"
-  },
-  {
    "nombre": "Kobeni Higashiyama",
    "anime": "Chainsaw Man",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b144594-0dbO1NSYeZ12.png"
+  },
+  {
+   "nombre": "Rio Futaba",
+   "anime": "Rascal Does Not Dream of Bunny Girl Senpai",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b127633-FcCwWK5sQRhK.png"
   },
   {
    "nombre": "Arthur Boyle",
@@ -723,34 +738,19 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89249-Ygc30RlYoFta.png"
   },
   {
-   "nombre": "Keisuke Baji",
-   "anime": "Tokyo Revengers",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b145343-vRrkdWEUXwYM.jpg"
-  },
-  {
    "nombre": "Himeno",
    "anime": "Chainsaw Man",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b144596-kvL6SD2litJu.png"
   },
   {
+   "nombre": "Keisuke Baji",
+   "anime": "Tokyo Revengers",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b145343-vRrkdWEUXwYM.jpg"
+  },
+  {
    "nombre": "Mary Saotome",
    "anime": "Kakegurui",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b122687-jl1wk9rjO57e.png"
-  },
-  {
-   "nombre": "Ram",
-   "anime": "Re:ZERO -Starting Life in Another World-",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88576-NWkotUiJ3mK3.png"
-  },
-  {
-   "nombre": "Akaza",
-   "anime": "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b141694-0COi0GVXPuEn.png"
-  },
-  {
-   "nombre": "Tsuyu Asui",
-   "anime": "My Hero Academia Season 4",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89223-5762vburxnlz.png"
   }
  ]
 }

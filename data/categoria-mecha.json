@@ -33,14 +33,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89-ZtZhXkh1rITn.png"
   },
   {
-   "nombre": "Misato Katsuragi",
-   "anime": "Neon Genesis Evangelion",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1259-afTQkZ5SVMOn.png"
-  },
-  {
    "nombre": "C.C.",
    "anime": "Code Geass: Lelouch of the Rebellion",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1111-UhmlFtRFrnWa.png"
+  },
+  {
+   "nombre": "Misato Katsuragi",
+   "anime": "Neon Genesis Evangelion",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1259-afTQkZ5SVMOn.png"
   },
   {
    "nombre": "Vladilena Milizé",
@@ -298,14 +298,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b84063-lwuOWMuDZOtc.jpg"
   },
   {
-   "nombre": "Shuu Ouma",
-   "anime": "Guilty Crown",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b43278-qtyFTwAaLiLb.jpg"
-  },
-  {
    "nombre": "Kaname Chidori",
    "anime": "Full Metal Panic!",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b272-PAyS6eeHE4v9.png"
+  },
+  {
+   "nombre": "Shuu Ouma",
+   "anime": "Guilty Crown",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b43278-qtyFTwAaLiLb.jpg"
   },
   {
    "nombre": "Yuzuru Yamai",
@@ -323,14 +323,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1114-rjYGsn8O6ZhE.png"
   },
   {
-   "nombre": "Yume Minami",
-   "anime": "SSSS.DYNAZENON",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b169411-8gM6Cukk0KGP.jpg"
-  },
-  {
    "nombre": "Kaguya Yamai",
    "anime": "Date A Live III",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b86645-56zr58xGHuCS.png"
+  },
+  {
+   "nombre": "Yume Minami",
+   "anime": "SSSS.DYNAZENON",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b169411-8gM6Cukk0KGP.jpg"
   },
   {
    "nombre": "Jeremiah Gottwald",
@@ -343,14 +343,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b152676-NiGb8kgNuHmp.jpg"
   },
   {
-   "nombre": "Charlotte Dunois",
-   "anime": "Infinite Stratos",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b35662-6B012eUCJfpB.jpg"
-  },
-  {
    "nombre": "Cornelia li Britannia",
    "anime": "Code Geass: Lelouch of the Rebellion",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b797-lrtrQEESbWVa.jpg"
+  },
+  {
+   "nombre": "Charlotte Dunois",
+   "anime": "Infinite Stratos",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b35662-6B012eUCJfpB.jpg"
   },
   {
    "nombre": "Galo Thymos",
@@ -366,6 +366,11 @@
    "nombre": "Epsilon",
    "anime": "PLUTO",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b14343-OPQO2909RH9a.jpg"
+  },
+  {
+   "nombre": "Kotetsu Kaburagi",
+   "anime": "Tiger & Bunny",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b40851-BChYgBB31gyx.png"
   },
   {
    "nombre": "Mukuro Hoshimiya",
@@ -386,11 +391,6 @@
    "nombre": "Nunnally Lamperouge",
    "anime": "Code Geass: Lelouch of the Rebellion R2",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1110-TSlN2WkhDJ1T.png"
-  },
-  {
-   "nombre": "Kotetsu Kaburagi",
-   "anime": "Tiger & Bunny",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b40851-BChYgBB31gyx.png"
   },
   {
    "nombre": "Atom",
@@ -443,14 +443,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89796-v7s2y6tUC8rv.jpg"
   },
   {
-   "nombre": "Mitsuru",
-   "anime": "DARLING in the FRANXX",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b124389-iJY8frLNdK7Y.jpg"
-  },
-  {
    "nombre": "Teletha Testarossa",
    "anime": "Full Metal Panic!",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b273-fCyaRnsggzeY.png"
+  },
+  {
+   "nombre": "Mitsuru",
+   "anime": "DARLING in the FRANXX",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b124389-iJY8frLNdK7Y.jpg"
   },
   {
    "nombre": "Inaho Kaizuka",
