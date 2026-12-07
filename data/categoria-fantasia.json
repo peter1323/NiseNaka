@@ -123,24 +123,24 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/n129130-SJC0Kn1DU39E.jpg"
   },
   {
-   "nombre": "Nezuko Kamado",
-   "anime": "Demon Slayer: Kimetsu no Yaiba",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b127518-NRlq1CQ1v1ro.png"
-  },
-  {
    "nombre": "Roy Mustang",
    "anime": "Fullmetal Alchemist: Brotherhood",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b68-moBLY2WO2am3.png"
   },
   {
-   "nombre": "Hisoka Morow",
-   "anime": "Hunter x Hunter (2011)",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b31-FZckOuu7L1un.png"
+   "nombre": "Nezuko Kamado",
+   "anime": "Demon Slayer: Kimetsu no Yaiba",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b127518-NRlq1CQ1v1ro.png"
   },
   {
    "nombre": "Armin Arlert",
    "anime": "Attack on Titan",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b46494-g7xYYuBtYPnO.png"
+  },
+  {
+   "nombre": "Hisoka Morow",
+   "anime": "Hunter x Hunter (2011)",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b31-FZckOuu7L1un.png"
   },
   {
    "nombre": "Hange Zoe",
@@ -473,14 +473,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89103-ZsnA0r77GHsR.png"
   },
   {
-   "nombre": "Ais Wallenstein",
-   "anime": "Is It Wrong to Try to Pick Up Girls in a Dungeon?",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b87655-50i1Y554Vs3z.png"
-  },
-  {
    "nombre": "Rock Lee",
    "anime": "Naruto: Shippuden",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b306-oUTOO45xInXt.png"
+  },
+  {
+   "nombre": "Ais Wallenstein",
+   "anime": "Is It Wrong to Try to Pick Up Girls in a Dungeon?",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b87655-50i1Y554Vs3z.png"
   },
   {
    "nombre": "Kanao Tsuyuri",
@@ -643,14 +643,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b16021-w5Jn1eb807vt.png"
   },
   {
-   "nombre": "Yuno",
-   "anime": "Black Clover",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b123284-w6kIFYnTclMd.png"
-  },
-  {
    "nombre": "Zeke",
    "anime": "Attack on Titan Season 2",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b125661-FiqFvAtNlL0v.png"
+  },
+  {
+   "nombre": "Yuno",
+   "anime": "Black Clover",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b123284-w6kIFYnTclMd.png"
   },
   {
    "nombre": "Pieck Finger",
@@ -688,14 +688,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b3149-j6cl8A9yup51.png"
   },
   {
-   "nombre": "Guren Ichinose",
-   "anime": "Seraph of the End: Vampire Reign",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88993-YNw36YYleasn.png"
-  },
-  {
    "nombre": "Greed",
    "anime": "Fullmetal Alchemist: Brotherhood",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b351-XMQzTuMy2Xtn.jpg"
+  },
+  {
+   "nombre": "Guren Ichinose",
+   "anime": "Seraph of the End: Vampire Reign",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88993-YNw36YYleasn.png"
   },
   {
    "nombre": "Ryuu  Lion",
@@ -713,14 +713,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b145-IorfpI8arxeX.png"
   },
   {
+   "nombre": "Bondrewd",
+   "anime": "Made in Abyss",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b122463-p4o7qOTJ2Lba.jpg"
+  },
+  {
    "nombre": "Haku",
    "anime": "Spirited Away",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b385-pKGCy3oYWxRa.png"
-  },
-  {
-   "nombre": "Obanai Iguro",
-   "anime": "Demon Slayer: Kimetsu no Yaiba Entertainment District Arc",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b137777-kGViiNyx0wa7.jpg"
   },
   {
    "nombre": "Kobayashi",
@@ -728,9 +728,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b120969-dHJBVb3lB8iN.png"
   },
   {
-   "nombre": "Bondrewd",
-   "anime": "Made in Abyss",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b122463-p4o7qOTJ2Lba.jpg"
+   "nombre": "Obanai Iguro",
+   "anime": "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b137777-kGViiNyx0wa7.jpg"
   },
   {
    "nombre": "Maes Hughes",

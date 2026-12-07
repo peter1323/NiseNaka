@@ -113,14 +113,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b5-a7bkJgjhhigE.png"
   },
   {
-   "nombre": "Hitagi Senjougahara",
-   "anime": "Bakemonogatari",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b22037-sY7GWSKYr2Nl.jpg"
-  },
-  {
    "nombre": "Aki Hayakawa",
    "anime": "Chainsaw Man",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b137081-TSrUR3mUJL6r.png"
+  },
+  {
+   "nombre": "Hitagi Senjougahara",
+   "anime": "Bakemonogatari",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b22037-sY7GWSKYr2Nl.jpg"
   },
   {
    "nombre": "Inosuke Hashibira",
@@ -348,14 +348,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b75-IkEpzO21LgFy.jpg"
   },
   {
-   "nombre": "Sousuke Aizen",
-   "anime": "Bleach",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1086-qR9218BjZTC0.png"
-  },
-  {
    "nombre": "Misa Amane",
    "anime": "Death Note",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b835-CiZa8y2z2gCz.png"
+  },
+  {
+   "nombre": "Sousuke Aizen",
+   "anime": "Bleach",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1086-qR9218BjZTC0.png"
   },
   {
    "nombre": "Yoruichi Shihouin",
@@ -538,14 +538,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/n130715-IYNBAHBQa14y.png"
   },
   {
-   "nombre": "Ryuunosuke Akutagawa",
-   "anime": "Bungo Stray Dogs",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89199-h8tHKG8vKPNZ.png"
-  },
-  {
    "nombre": "Noriaki Kakyouin",
    "anime": "JoJo's Bizarre Adventure: Stardust Crusaders",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/8945-gyPfrVpCb5CF.jpg"
+  },
+  {
+   "nombre": "Ryuunosuke Akutagawa",
+   "anime": "Bungo Stray Dogs",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89199-h8tHKG8vKPNZ.png"
   },
   {
    "nombre": "Maka Albarn",
@@ -573,6 +573,11 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b22052-beyfl4AyMGhn.png"
   },
   {
+   "nombre": "Jean-Pierre Polnareff",
+   "anime": "JoJo's Bizarre Adventure: Stardust Crusaders",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b4368-1KToX8uSi1U1.png"
+  },
+  {
    "nombre": "Ken Takakura",
    "anime": "DAN DA DAN",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b222593-qBqUvpodooAI.png"
@@ -583,19 +588,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b152231-xNV2YsTRzEcS.png"
   },
   {
-   "nombre": "Jean-Pierre Polnareff",
-   "anime": "JoJo's Bizarre Adventure: Stardust Crusaders",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b4368-1KToX8uSi1U1.png"
+   "nombre": "Mitsuha Miyamizu",
+   "anime": "Your Name.",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b121514-MGI7JRluscpz.png"
   },
   {
    "nombre": "Ulquiorra Cifer",
    "anime": "Bleach",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1081-xLTqHfLL2I2W.png"
-  },
-  {
-   "nombre": "Mitsuha Miyamizu",
-   "anime": "Your Name.",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b121514-MGI7JRluscpz.png"
   },
   {
    "nombre": "Meliodas",
@@ -648,14 +648,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b81853-CY99xwoziDG4.png"
   },
   {
-   "nombre": "Yuri Nakamura",
-   "anime": "Angel Beats!",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b22370-pNQxFEv1K7lS.jpg"
-  },
-  {
    "nombre": "Soul Eater Evans",
    "anime": "Soul Eater",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b8456-GtNbISpXhkvd.png"
+  },
+  {
+   "nombre": "Yuri Nakamura",
+   "anime": "Angel Beats!",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b22370-pNQxFEv1K7lS.jpg"
   },
   {
    "nombre": "Maki Oze",
@@ -718,9 +718,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b167841-Pp08TBnzGhK4.jpg"
   },
   {
-   "nombre": "Tomoe Koga",
-   "anime": "Rascal Does Not Dream of Bunny Girl Senpai",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b127840-z2LUox2R2Ivg.jpg"
+   "nombre": "Jonathan Joestar",
+   "anime": "JoJo's Bizarre Adventure (TV)",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b8087-GTrObHQvujB5.png"
   },
   {
    "nombre": "Yuu Otosaka",
@@ -728,9 +728,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88950-0ER2ke5pswxq.png"
   },
   {
-   "nombre": "Jonathan Joestar",
-   "anime": "JoJo's Bizarre Adventure (TV)",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b8087-GTrObHQvujB5.png"
+   "nombre": "Tomoe Koga",
+   "anime": "Rascal Does Not Dream of Bunny Girl Senpai",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b127840-z2LUox2R2Ivg.jpg"
   },
   {
    "nombre": "Illyasviel von Einzbern",

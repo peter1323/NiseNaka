@@ -203,14 +203,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b13773-Kuak0WTeTU9z.png"
   },
   {
-   "nombre": "Rena Ryuuguu",
-   "anime": "When They Cry",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1427-28AR4oy0y2Hw.png"
-  },
-  {
    "nombre": "Shin",
    "anime": "Dorohedoro",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b16058-WGqEK3I9bH7c.jpg"
+  },
+  {
+   "nombre": "Rena Ryuuguu",
+   "anime": "When They Cry",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1427-28AR4oy0y2Hw.png"
   },
   {
    "nombre": "Bondrewd",
@@ -286,6 +286,11 @@
    "nombre": "Junko Enoshima",
    "anime": "Danganronpa: The Animation",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b65523-OztiX9PhydrG.png"
+  },
+  {
+   "nombre": "Narrator",
+   "anime": "Made in Abyss: Dawn of the Deep Soul",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b36309-6KM0riV4lqfN.jpg"
   },
   {
    "nombre": "Saeko Busujima",
@@ -423,14 +428,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88413-FmAvV0hGSljG.png"
   },
   {
-   "nombre": "Rachel Gardner",
-   "anime": "Angels of Death",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b123327-sCoETT0pFslx.png"
-  },
-  {
    "nombre": "Eto",
    "anime": "Tokyo Ghoul √A",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b90231-7ZeFK1DbrAxw.jpg"
+  },
+  {
+   "nombre": "Rachel Gardner",
+   "anime": "Angels of Death",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b123327-sCoETT0pFslx.png"
   },
   {
    "nombre": "Clare",
@@ -458,14 +463,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b30273-0uMHhMCNNqTG.jpg"
   },
   {
-   "nombre": "Teresa",
-   "anime": "Claymore",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b2398-6SjGbti0dhaE.jpg"
-  },
-  {
    "nombre": "Touko Fukawa",
    "anime": "Danganronpa: The Animation",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b65529-oy5acbdyUy4r.jpg"
+  },
+  {
+   "nombre": "Teresa",
+   "anime": "Claymore",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b2398-6SjGbti0dhaE.jpg"
   },
   {
    "nombre": "Mima Kirigoe",
@@ -473,14 +478,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b4866-IRnTqmFeMoly.png"
   },
   {
-   "nombre": "Ibuki Mioda",
-   "anime": "Danganronpa 3: The End of Hope’s Peak High School - Despair Arc",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b90009-gDZiy2bgRV9q.png"
-  },
-  {
    "nombre": "En",
    "anime": "Dorohedoro",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b16060-d7kczT3iuuWp.png"
+  },
+  {
+   "nombre": "Ibuki Mioda",
+   "anime": "Danganronpa 3: The End of Hope’s Peak High School - Despair Arc",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b90009-gDZiy2bgRV9q.png"
   },
   {
    "nombre": "Aru Akise",
@@ -643,14 +648,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b127655-XwilRvsl5lBf.jpg"
   },
   {
-   "nombre": "Beatrix Amerhauser",
-   "anime": "Zom 100: Bucket List of the Dead",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b214581-lk2deJ8pNsae.png"
-  },
-  {
    "nombre": "Saya Takagi",
    "anime": "High School of the Dead",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b6048-v6MbWVJrqsZG.png"
+  },
+  {
+   "nombre": "Beatrix Amerhauser",
+   "anime": "Zom 100: Bucket List of the Dead",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b214581-lk2deJ8pNsae.png"
   },
   {
    "nombre": "Kyouya Onodera",
@@ -688,24 +693,24 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b90010-aLmjt1jy7XKN.png"
   },
   {
-   "nombre": "Saki Watanabe",
-   "anime": "From the New World",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b57569-nrl0laLbZVFM.png"
-  },
-  {
    "nombre": "Takashi Komuro",
    "anime": "High School of the Dead",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/6045-uXrSnt8CwMFz.jpg"
   },
   {
-   "nombre": "Toshio Ozaki",
-   "anime": "Shiki",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b7583-mDBtMyykBIQm.png"
+   "nombre": "Saki Watanabe",
+   "anime": "From the New World",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b57569-nrl0laLbZVFM.png"
   },
   {
    "nombre": "Yukiteru Amano",
    "anime": "The Future Diary",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b4962-CpqPBVJngbq2.png"
+  },
+  {
+   "nombre": "Toshio Ozaki",
+   "anime": "Shiki",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b7583-mDBtMyykBIQm.png"
   },
   {
    "nombre": "Shizuka Marikawa",
@@ -746,11 +751,6 @@
    "nombre": "Kenichirou Ryuuzaki",
    "anime": "Zom 100: Bucket List of the Dead",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b214583-akJm3W589tEd.png"
-  },
-  {
-   "nombre": "Satomi Murano",
-   "anime": "Parasyte -the maxim-",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b19436-d9ImDTVNQPKt.jpg"
   }
  ]
 }

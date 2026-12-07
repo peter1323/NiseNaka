@@ -94,7 +94,7 @@
    "id": "manhwa",
    "nombre": "Manhwa",
    "archivo": "categoria-manhwa.json",
-   "total": 76
+   "total": 75
   }
  ],
  "packs": [
@@ -132,7 +132,7 @@
    "id": "one-punch-man",
    "nombre": "One-Punch Man",
    "archivo": "pack-one-punch-man.json",
-   "total": 12
+   "total": 13
   },
   {
    "id": "one-piece",
@@ -168,7 +168,7 @@
    "id": "re-zero-starting-life-in-another-world",
    "nombre": "Re:ZERO -Starting Life in Another World-",
    "archivo": "pack-re-zero-starting-life-in-another-world.json",
-   "total": 22
+   "total": 23
   },
   {
    "id": "black-clover",
@@ -180,7 +180,7 @@
    "id": "haikyu",
    "nombre": "HAIKYU!!",
    "archivo": "pack-haikyu.json",
-   "total": 19
+   "total": 20
   },
   {
    "id": "dr-stone",
@@ -201,16 +201,16 @@
    "total": 14
   },
   {
-   "id": "the-seven-deadly-sins",
-   "nombre": "The Seven Deadly Sins",
-   "archivo": "pack-the-seven-deadly-sins.json",
-   "total": 13
-  },
-  {
    "id": "bleach",
    "nombre": "Bleach",
    "archivo": "pack-bleach.json",
    "total": 24
+  },
+  {
+   "id": "the-seven-deadly-sins",
+   "nombre": "The Seven Deadly Sins",
+   "archivo": "pack-the-seven-deadly-sins.json",
+   "total": 13
   },
   {
    "id": "frieren-beyond-journey-s-end",
@@ -264,7 +264,7 @@
    "id": "soul-eater",
    "nombre": "Soul Eater",
    "archivo": "pack-soul-eater.json",
-   "total": 16
+   "total": 17
   },
   {
    "id": "fairy-tail",
@@ -291,16 +291,22 @@
    "total": 13
   },
   {
+   "id": "jojo-s-bizarre-adventure-diamond-is-unbreakable",
+   "nombre": "JoJo's Bizarre Adventure: Diamond is Unbreakable",
+   "archivo": "pack-jojo-s-bizarre-adventure-diamond-is-unbreakable.json",
+   "total": 12
+  },
+  {
    "id": "fruits-basket-2019",
    "nombre": "Fruits Basket (2019)",
    "archivo": "pack-fruits-basket-2019.json",
-   "total": 15
+   "total": 17
   },
   {
    "id": "jojo-s-bizarre-adventure-golden-wind",
    "nombre": "JoJo's Bizarre Adventure: Golden Wind",
    "archivo": "pack-jojo-s-bizarre-adventure-golden-wind.json",
-   "total": 13
+   "total": 14
   },
   {
    "id": "gintama",
@@ -321,22 +327,16 @@
    "total": 12
   },
   {
+   "id": "vinland-saga-season-2",
+   "nombre": "Vinland Saga Season 2",
+   "archivo": "pack-vinland-saga-season-2.json",
+   "total": 12
+  },
+  {
    "id": "fate-stay-night-unlimited-blade-works",
    "nombre": "Fate/stay night: Unlimited Blade Works",
    "archivo": "pack-fate-stay-night-unlimited-blade-works.json",
    "total": 12
-  },
-  {
-   "id": "dragon-ball-z",
-   "nombre": "Dragon Ball Z",
-   "archivo": "pack-dragon-ball-z.json",
-   "total": 20
-  },
-  {
-   "id": "is-it-wrong-to-try-to-pick-up-girls-in-a-dungeon-ii",
-   "nombre": "Is It Wrong to Try to Pick Up Girls in a Dungeon? II",
-   "archivo": "pack-is-it-wrong-to-try-to-pick-up-girls-in-a-dungeon-ii.json",
-   "total": 13
   }
  ]
 }

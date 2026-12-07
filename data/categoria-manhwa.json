@@ -108,14 +108,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b187471-3jj8DcFWYjYu.png"
   },
   {
-   "nombre": "Raeliana McMillan",
-   "anime": "The Reason Why Raeliana Ended Up at the Duke's Mansion",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b147510-Z9O3wnkPFAhw.jpg"
-  },
-  {
    "nombre": "Gong-Ja Kim",
    "anime": "SSS-Class Revival Hunter",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b203172-oVJDo9hlWshz.png"
+  },
+  {
+   "nombre": "Raeliana McMillan",
+   "anime": "The Reason Why Raeliana Ended Up at the Duke's Mansion",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b147510-Z9O3wnkPFAhw.jpg"
   },
   {
    "nombre": "Claude de Alger Obelia",
@@ -158,14 +158,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b135467-AyW5hucXmmea.jpg"
   },
   {
-   "nombre": "Esil Radiru",
-   "anime": "Solo Leveling",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b164675-ZrAxmOOwGSa6.png"
-  },
-  {
    "nombre": "Callisto Regulus",
    "anime": "Villains Are Destined to Die",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b169636-SpY8Kw9K5sjx.png"
+  },
+  {
+   "nombre": "Esil Radiru",
+   "anime": "Solo Leveling",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b164675-ZrAxmOOwGSa6.png"
   },
   {
    "nombre": "Mu-Won Jin",
@@ -273,13 +273,8 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b184330-Iz1UIX3ytdZL.jpg"
   },
   {
-   "nombre": "Geon-Hui Go",
-   "anime": "Solo Leveling",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b138792-TXFrDA1wpbmo.png"
-  },
-  {
    "nombre": "Jin-Ho Yu",
-   "anime": "Solo Leveling: Ragnarok",
+   "anime": "Solo Leveling",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b136076-D7eiE3pA9U8g.jpg"
   },
   {
@@ -293,14 +288,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b193930-X5jkpJb3cMNK.png"
   },
   {
-   "nombre": "Commissioner Q",
-   "anime": "The God of High School",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b175441-fs9d51Mh1njC.jpg"
-  },
-  {
    "nombre": "Hee-Won Jung",
    "anime": "Omniscient Reader",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b189848-SD6SN8SRLagc.png"
+  },
+  {
+   "nombre": "Commissioner Q",
+   "anime": "The God of High School",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b175441-fs9d51Mh1njC.jpg"
   },
   {
    "nombre": "Yun-Ho Baek",

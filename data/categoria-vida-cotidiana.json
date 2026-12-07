@@ -143,14 +143,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b12064-7PDN3ylIeAZn.png"
   },
   {
-   "nombre": "Shouko Komi",
-   "anime": "Komi Can’t Communicate",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b121956-5FbIbcd6gAZW.png"
-  },
-  {
    "nombre": "Rikka Takanashi",
    "anime": "Love, Chunibyo & Other Delusions",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b65865-AC0ru7cDXUgK.png"
+  },
+  {
+   "nombre": "Shouko Komi",
+   "anime": "Komi Can’t Communicate",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b121956-5FbIbcd6gAZW.png"
   },
   {
    "nombre": "Houtarou Oreki",
@@ -251,6 +251,11 @@
    "nombre": "Yuki Souma",
    "anime": "Fruits Basket (2019)",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b208-5TmAqqh82wNe.png"
+  },
+  {
+   "nombre": "Mitsuha Miyamizu",
+   "anime": "Weathering With You",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b121514-MGI7JRluscpz.png"
   },
   {
    "nombre": "Eru Chitanda",
@@ -363,6 +368,11 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b122191-sigwgpeam2U1.png"
   },
   {
+   "nombre": "Taki Tachibana",
+   "anime": "Weathering With You",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b121516-kuPVJLNsH5uE.png"
+  },
+  {
    "nombre": "Kobayashi",
    "anime": "Miss Kobayashi's Dragon Maid",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b120969-dHJBVb3lB8iN.png"
@@ -438,18 +448,18 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/n13531-z66ipM6nJioi.png"
   },
   {
-   "nombre": "Aki Adagaki",
-   "anime": "Masamune-kun's Revenge",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b76364-ATlG8j4fx3vg.png"
-  },
-  {
    "nombre": "Satan Jacob",
    "anime": "The Devil is a Part-Timer!",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b70733-d564H7iUj7Y2.png"
   },
   {
+   "nombre": "Aki Adagaki",
+   "anime": "Masamune-kun's Revenge",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b76364-ATlG8j4fx3vg.png"
+  },
+  {
    "nombre": "Narrator",
-   "anime": "Kaguya-sama: Love is War",
+   "anime": "Mob Psycho 100",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b36309-6KM0riV4lqfN.jpg"
   },
   {
@@ -488,14 +498,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b67077-NaBvItxCYPon.png"
   },
   {
-   "nombre": "Meiko Honma",
-   "anime": "Anohana: The Flower We Saw That Day",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b40592-mAEyaQyJu5oc.png"
-  },
-  {
    "nombre": "Minori Kushieda",
    "anime": "Toradora!",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b12305-AdKOcp0az9mq.jpg"
+  },
+  {
+   "nombre": "Meiko Honma",
+   "anime": "Anohana: The Flower We Saw That Day",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b40592-mAEyaQyJu5oc.png"
   },
   {
    "nombre": "Kokomi Teruhashi",
@@ -528,24 +538,24 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b120977-x50lrAuIAsHE.png"
   },
   {
-   "nombre": "Shigure Souma",
-   "anime": "Fruits Basket (2019)",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b206-4HokrxTIqu7L.jpg"
-  },
-  {
    "nombre": "Mitsukuni Haninozuka",
    "anime": "Ouran High School Host Club",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b20-VNIsuFhxyiJu.png"
   },
   {
-   "nombre": "Hatori Souma",
+   "nombre": "Shigure Souma",
    "anime": "Fruits Basket (2019)",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b368-zJEE8gpxBb5f.jpg"
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b206-4HokrxTIqu7L.jpg"
   },
   {
    "nombre": "Kaoru Hitachiin",
    "anime": "Ouran High School Host Club",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b24-QssbnrJO2Cfz.png"
+  },
+  {
+   "nombre": "Hatori Souma",
+   "anime": "Fruits Basket (2019)",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b368-zJEE8gpxBb5f.jpg"
   },
   {
    "nombre": "Kou Yamori",
@@ -593,14 +603,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b66965-Kfqui6IitXaL.png"
   },
   {
-   "nombre": "Haruki Shiga",
-   "anime": "I Want to Eat Your Pancreas",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b127116-u2fIKMSYDdVj.png"
-  },
-  {
    "nombre": "Hina Amano",
    "anime": "Weathering With You",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b139710-EnN2wXd5YeDb.png"
+  },
+  {
+   "nombre": "Haruki Shiga",
+   "anime": "I Want to Eat Your Pancreas",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b127116-u2fIKMSYDdVj.png"
   },
   {
    "nombre": "Ritsu Kageyama",
@@ -608,14 +618,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89618-iSTUyCdu1yZ8.png"
   },
   {
-   "nombre": "Nasa Yuzaki",
-   "anime": "TONIKAWA: Over The Moon For You",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b130944-Bi9EfjnNO3LT.png"
-  },
-  {
    "nombre": "Arata Kaizaki",
    "anime": "ReLIFE",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89425-vLPRybM1gNa7.png"
+  },
+  {
+   "nombre": "Nasa Yuzaki",
+   "anime": "TONIKAWA: Over The Moon For You",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b130944-Bi9EfjnNO3LT.png"
   },
   {
    "nombre": "Kyousuke Hori",
@@ -628,14 +638,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b4601-ndvzx7vVREJU.jpg"
   },
   {
-   "nombre": "Seishirou Tsugumi",
-   "anime": "Nisekoi",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b58885-w07G5SNbFBBW.png"
-  },
-  {
    "nombre": "Yuuta Togashi",
    "anime": "Love, Chunibyo & Other Delusions",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b65863-blMgFqD1EnPs.png"
+  },
+  {
+   "nombre": "Seishirou Tsugumi",
+   "anime": "Nisekoi",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b58885-w07G5SNbFBBW.png"
   },
   {
    "nombre": "Tooru Ishikawa",
@@ -698,14 +708,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b13534-P70pfoclgBHM.jpg"
   },
   {
-   "nombre": "Sajuna Inui",
-   "anime": "My Dress-Up Darling",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b133677-PqshvUeVFB7u.jpg"
-  },
-  {
    "nombre": "Chizuru Yoshida",
    "anime": "Kimi ni Todoke: From Me to You",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b13532-9xdtRTIdE0UW.jpg"
+  },
+  {
+   "nombre": "Sajuna Inui",
+   "anime": "My Dress-Up Darling",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b133677-PqshvUeVFB7u.jpg"
   },
   {
    "nombre": "Fafnir",
@@ -741,16 +751,6 @@
    "nombre": "Naruko Anjou",
    "anime": "Anohana: The Flower We Saw That Day",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b40593-3N05kRft0s8d.jpg"
-  },
-  {
-   "nombre": "Damian Desmond",
-   "anime": "SPY x FAMILY",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b150424-4B4psF6I4dgO.png"
-  },
-  {
-   "nombre": "Jinta Yadomi",
-   "anime": "Anohana: The Flower We Saw That Day",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b40591-PFcHVI98QgnI.jpg"
   }
  ]
 }
