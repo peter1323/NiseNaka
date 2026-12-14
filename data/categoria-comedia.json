@@ -433,11 +433,6 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89363-mm21Ll4NegUD.png"
   },
   {
-   "nombre": "Kanna Kamui",
-   "anime": "Miss Kobayashi's Dragon Maid",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b120974-cZHsjS8DX9WW.png"
-  },
-  {
    "nombre": "Shiro",
    "anime": "No Game, No Life",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b82525-sKk2FGRKN4aK.png"
@@ -503,19 +498,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b127445-oUCyS7Tl8l5D.png"
   },
   {
-   "nombre": "Tohru",
-   "anime": "Miss Kobayashi's Dragon Maid",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b120970-knjWLdlQIs1y.jpg"
+   "nombre": "Noelle Silva",
+   "anime": "Black Clover",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b123283-7nJHtKha0LSm.png"
   },
   {
    "nombre": "Ryuunosuke Akutagawa",
    "anime": "Bungo Stray Dogs",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89199-h8tHKG8vKPNZ.png"
-  },
-  {
-   "nombre": "Noelle Silva",
-   "anime": "Black Clover",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b123283-7nJHtKha0LSm.png"
   },
   {
    "nombre": "Maka Albarn",
@@ -548,14 +538,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b82523-JB9oevKyXWfc.png"
   },
   {
-   "nombre": "Meliodas",
-   "anime": "The Seven Deadly Sins",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b72921-XDHNd1wflN6P.png"
-  },
-  {
    "nombre": "Lucy Heartfilia",
    "anime": "Fairy Tail",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b5186-izgXf2S86K9u.png"
+  },
+  {
+   "nombre": "Meliodas",
+   "anime": "The Seven Deadly Sins",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b72921-XDHNd1wflN6P.png"
   },
   {
    "nombre": "Erina Nakiri",
@@ -578,6 +568,11 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b87511-T8lwlQKd6SoK.png"
   },
   {
+   "nombre": "Hirotaka Nifuji",
+   "anime": "Wotakoi: Love is Hard for Otaku",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b122189-ai5CYyRv1CAH.png"
+  },
+  {
    "nombre": "Tsuyu Asui",
    "anime": "My Hero Academia Season 2",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89223-5762vburxnlz.png"
@@ -593,14 +588,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b67325-yPkbZJkofp5w.jpg"
   },
   {
-   "nombre": "Mirio Togata",
-   "anime": "My Hero Academia Season 3",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b123527-rz0OotcLY0E4.png"
-  },
-  {
    "nombre": "Kanade Tachibana",
    "anime": "Angel Beats!",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b22369-zC7OgGbfO7b6.jpg"
+  },
+  {
+   "nombre": "Mirio Toogata",
+   "anime": "My Hero Academia Season 3",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b123527-rz0OotcLY0E4.png"
   },
   {
    "nombre": "Suruga Kanbaru",
@@ -703,11 +698,6 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88938-MQdQoMzEigo1.png"
   },
   {
-   "nombre": "Yuu Otosaka",
-   "anime": "Charlotte",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88950-0ER2ke5pswxq.png"
-  },
-  {
    "nombre": "Tomoe Koga",
    "anime": "Rascal Does Not Dream of Bunny Girl Senpai",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b127840-z2LUox2R2Ivg.jpg"
@@ -716,6 +706,11 @@
    "nombre": "Kohaku",
    "anime": "Dr. STONE",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b124143-DABUFs3cPNrP.png"
+  },
+  {
+   "nombre": "Yuu Otosaka",
+   "anime": "Charlotte",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88950-0ER2ke5pswxq.png"
   },
   {
    "nombre": "Ekubo",
@@ -738,14 +733,19 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b84681-vFMPNxeDkoqt.png"
   },
   {
-   "nombre": "Ryuu  Lion",
-   "anime": "Is It Wrong to Try to Pick Up Girls in a Dungeon?",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88890-lJFKK5czkH9E.jpg"
+   "nombre": "Hanako Koyanagi",
+   "anime": "Wotakoi: Love is Hard for Otaku",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b122191-sigwgpeam2U1.png"
   },
   {
    "nombre": "Mereoleona Vermillion",
    "anime": "Black Clover",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b124522-lJK4Hy6Aokie.png"
+  },
+  {
+   "nombre": "Ryuu  Lion",
+   "anime": "Is It Wrong to Try to Pick Up Girls in a Dungeon?",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88890-lJFKK5czkH9E.jpg"
   },
   {
    "nombre": "Sakura Haruno",

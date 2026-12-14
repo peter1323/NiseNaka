@@ -128,14 +128,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b152231-xNV2YsTRzEcS.png"
   },
   {
-   "nombre": "Kyouko Kirigiri",
-   "anime": "Danganronpa: The Animation",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b63845-43rWjycWhYFF.png"
-  },
-  {
    "nombre": "Casca",
    "anime": "Berserk",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b423-AmVFCaJJOBsc.png"
+  },
+  {
+   "nombre": "Kyouko Kirigiri",
+   "anime": "Danganronpa: The Animation",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b63845-43rWjycWhYFF.png"
   },
   {
    "nombre": "Himeno",
@@ -243,14 +243,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b139631-JC76pYY2Q51Z.png"
   },
   {
-   "nombre": "Beam",
-   "anime": "Chainsaw Man – The Movie: Reze Arc",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b157232-5GuWeqoFN9Kq.jpg"
-  },
-  {
    "nombre": "Kishou Arima",
    "anime": "Tokyo Ghoul",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88946-YbTQAGJAdpoH.jpg"
+  },
+  {
+   "nombre": "Beam",
+   "anime": "Chainsaw Man – The Movie: Reze Arc",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b157232-5GuWeqoFN9Kq.jpg"
   },
   {
    "nombre": "Kusuriuri",
@@ -338,24 +338,24 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88411-dI6vqLy4pvHK.png"
   },
   {
-   "nombre": "Lubbock",
-   "anime": "Akame ga Kill!",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/65231-2QpM2yw2X86k.png"
-  },
-  {
    "nombre": "Satou",
    "anime": "AJIN: Demi-Human",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89797-7FYeQEmgLdcj.png"
   },
   {
-   "nombre": "Chelsea",
+   "nombre": "Lubbock",
    "anime": "Akame ga Kill!",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/65237-6r8wMUJ6pCOF.png"
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/65231-2QpM2yw2X86k.png"
   },
   {
    "nombre": "Yoshiki Tsujinaka",
    "anime": "The Summer Hikaru Died",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b281109-SRUQVkT7DYyg.jpg"
+  },
+  {
+   "nombre": "Chelsea",
+   "anime": "Akame ga Kill!",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/65237-6r8wMUJ6pCOF.png"
   },
   {
    "nombre": "Nimura Furuta",
@@ -388,6 +388,11 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b121701-hP5hanKRUH9u.png"
   },
   {
+   "nombre": "Hinami Fueguchi",
+   "anime": "Tokyo Ghoul √A",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88293-4J36uyflNWvb.png"
+  },
+  {
    "nombre": "Mion Sonozaki",
    "anime": "When They Cry",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1611-z9SVkC9loi4y.png"
@@ -398,19 +403,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b16063-GIoMZpg8cKd6.jpg"
   },
   {
-   "nombre": "Hinami Fueguchi",
+   "nombre": "Shuu Tsukiyama",
    "anime": "Tokyo Ghoul √A",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88293-4J36uyflNWvb.png"
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88424-mFPgcZlCuODC.png"
   },
   {
    "nombre": "Shizuka Mikazuki",
    "anime": "Zom 100: Bucket List of the Dead",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b214582-k5Bcd0DB59ik.jpg"
-  },
-  {
-   "nombre": "Shuu Tsukiyama",
-   "anime": "Tokyo Ghoul √A",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88424-mFPgcZlCuODC.png"
   },
   {
    "nombre": "Riko",
@@ -423,14 +423,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b126754-8qXcvqW1gPNf.png"
   },
   {
-   "nombre": "Rize Kamishiro",
-   "anime": "Tokyo Ghoul:re 2",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88413-FmAvV0hGSljG.png"
-  },
-  {
    "nombre": "Eto",
    "anime": "Tokyo Ghoul √A",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b90231-7ZeFK1DbrAxw.jpg"
+  },
+  {
+   "nombre": "Rize Kamishiro",
+   "anime": "Tokyo Ghoul:re 2",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88413-FmAvV0hGSljG.png"
   },
   {
    "nombre": "Rachel Gardner",
@@ -463,14 +463,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b30273-0uMHhMCNNqTG.jpg"
   },
   {
-   "nombre": "Touko Fukawa",
-   "anime": "Danganronpa: The Animation",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b65529-oy5acbdyUy4r.jpg"
-  },
-  {
    "nombre": "Teresa",
    "anime": "Claymore",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b2398-6SjGbti0dhaE.jpg"
+  },
+  {
+   "nombre": "Touko Fukawa",
+   "anime": "Danganronpa: The Animation",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b65529-oy5acbdyUy4r.jpg"
   },
   {
    "nombre": "Mima Kirigoe",
@@ -483,14 +483,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b16060-d7kczT3iuuWp.png"
   },
   {
-   "nombre": "Ibuki Mioda",
-   "anime": "Danganronpa 3: The End of Hope’s Peak High School - Despair Arc",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b90009-gDZiy2bgRV9q.png"
-  },
-  {
    "nombre": "Aru Akise",
    "anime": "The Future Diary",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b8306-1plj927kFBCf.jpg"
+  },
+  {
+   "nombre": "Ibuki Mioda",
+   "anime": "Danganronpa 3: The End of Hope’s Peak High School - Despair Arc",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b90009-gDZiy2bgRV9q.png"
   },
   {
    "nombre": "Hajime Hinata",
@@ -543,14 +543,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88359-OzPFOukNIRdj.jpg"
   },
   {
-   "nombre": "Kate",
-   "anime": "SHADOWS HOUSE",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/127319-YrQfLMfAcJHw.png"
-  },
-  {
    "nombre": "Keiichi Maebara",
    "anime": "When They Cry",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1851-stMK6YF2jvhS.png"
+  },
+  {
+   "nombre": "Kate",
+   "anime": "SHADOWS HOUSE",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/127319-YrQfLMfAcJHw.png"
   },
   {
    "nombre": "Mikan Tsumiki",
@@ -698,14 +698,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/6045-uXrSnt8CwMFz.jpg"
   },
   {
-   "nombre": "Saki Watanabe",
-   "anime": "From the New World",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b57569-nrl0laLbZVFM.png"
-  },
-  {
    "nombre": "Yukiteru Amano",
    "anime": "The Future Diary",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b4962-CpqPBVJngbq2.png"
+  },
+  {
+   "nombre": "Saki Watanabe",
+   "anime": "From the New World",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b57569-nrl0laLbZVFM.png"
   },
   {
    "nombre": "Toshio Ozaki",
@@ -743,14 +743,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b3128-ms0vxrk4ZoGN.png"
   },
   {
-   "nombre": "Renji Yomo",
-   "anime": "Tokyo Ghoul √A",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b172074-KyZ7MjpUkz6H.jpg"
-  },
-  {
    "nombre": "Kenichirou Ryuuzaki",
    "anime": "Zom 100: Bucket List of the Dead",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b214583-akJm3W589tEd.png"
+  },
+  {
+   "nombre": "Renji Yomo",
+   "anime": "Tokyo Ghoul √A",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b172074-KyZ7MjpUkz6H.jpg"
   }
  ]
 }

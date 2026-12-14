@@ -298,24 +298,24 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/124026-KcQmX7heg7im.jpg"
   },
   {
-   "nombre": "Chitoge Kirisaki",
-   "anime": "Nisekoi",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b48391-SuJot8cVKjHj.png"
-  },
-  {
    "nombre": "Ritsu Tainaka",
    "anime": "K-ON!",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b19567-ztMNJBxTNqmZ.png"
   },
   {
-   "nombre": "Kou Mabuchi",
-   "anime": "Blue Spring Ride",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b41026-WkbhSjdpZISG.jpg"
+   "nombre": "Chitoge Kirisaki",
+   "anime": "Nisekoi",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b48391-SuJot8cVKjHj.png"
   },
   {
    "nombre": "Nagisa Furukawa",
    "anime": "Clannad",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b4604-YFJiWeuGSIYf.png"
+  },
+  {
+   "nombre": "Kou Mabuchi",
+   "anime": "Blue Spring Ride",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b41026-WkbhSjdpZISG.jpg"
   },
   {
    "nombre": "Hatsuharu Souma",
@@ -498,14 +498,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b67077-NaBvItxCYPon.png"
   },
   {
-   "nombre": "Minori Kushieda",
-   "anime": "Toradora!",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b12305-AdKOcp0az9mq.jpg"
-  },
-  {
    "nombre": "Meiko Honma",
    "anime": "Anohana: The Flower We Saw That Day",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b40592-mAEyaQyJu5oc.png"
+  },
+  {
+   "nombre": "Minori Kushieda",
+   "anime": "Toradora!",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b12305-AdKOcp0az9mq.jpg"
   },
   {
    "nombre": "Kokomi Teruhashi",
@@ -598,9 +598,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b41025-X4hnr8jZG4vC.png"
   },
   {
-   "nombre": "Remi Ayasaki",
-   "anime": "Horimiya",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b66965-Kfqui6IitXaL.png"
+   "nombre": "Haruki Shiga",
+   "anime": "I Want to Eat Your Pancreas",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b127116-u2fIKMSYDdVj.png"
   },
   {
    "nombre": "Hina Amano",
@@ -608,9 +608,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b139710-EnN2wXd5YeDb.png"
   },
   {
-   "nombre": "Haruki Shiga",
-   "anime": "I Want to Eat Your Pancreas",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b127116-u2fIKMSYDdVj.png"
+   "nombre": "Remi Ayasaki",
+   "anime": "Horimiya",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b66965-Kfqui6IitXaL.png"
   },
   {
    "nombre": "Ritsu Kageyama",
@@ -618,14 +618,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89618-iSTUyCdu1yZ8.png"
   },
   {
-   "nombre": "Arata Kaizaki",
-   "anime": "ReLIFE",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89425-vLPRybM1gNa7.png"
-  },
-  {
    "nombre": "Nasa Yuzaki",
    "anime": "TONIKAWA: Over The Moon For You",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b130944-Bi9EfjnNO3LT.png"
+  },
+  {
+   "nombre": "Arata Kaizaki",
+   "anime": "ReLIFE",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89425-vLPRybM1gNa7.png"
   },
   {
    "nombre": "Kyousuke Hori",
@@ -708,14 +708,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b13534-P70pfoclgBHM.jpg"
   },
   {
-   "nombre": "Chizuru Yoshida",
-   "anime": "Kimi ni Todoke: From Me to You",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b13532-9xdtRTIdE0UW.jpg"
-  },
-  {
    "nombre": "Sajuna Inui",
    "anime": "My Dress-Up Darling",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b133677-PqshvUeVFB7u.jpg"
+  },
+  {
+   "nombre": "Chizuru Yoshida",
+   "anime": "Kimi ni Todoke: From Me to You",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b13532-9xdtRTIdE0UW.jpg"
   },
   {
    "nombre": "Fafnir",
@@ -723,14 +723,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b120971-7XdpFZNKMBuM.png"
   },
   {
-   "nombre": "Shinka Nibutani",
-   "anime": "Love, Chunibyo & Other Delusions",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b65871-yuJ1aq2vynvC.png"
-  },
-  {
    "nombre": "PA-san",
    "anime": "BOCCHI THE ROCK!",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b289055-khOP70WdXl2V.jpg"
+  },
+  {
+   "nombre": "Shinka Nibutani",
+   "anime": "Love, Chunibyo & Other Delusions",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b65871-yuJ1aq2vynvC.png"
   },
   {
    "nombre": "Haru",

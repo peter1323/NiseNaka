@@ -273,8 +273,13 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b184330-Iz1UIX3ytdZL.jpg"
   },
   {
-   "nombre": "Jin-Ho Yu",
+   "nombre": "Geon-Hui Go",
    "anime": "Solo Leveling",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b138792-TXFrDA1wpbmo.png"
+  },
+  {
+   "nombre": "Jin-Ho Yu",
+   "anime": "Solo Leveling: Ragnarok",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b136076-D7eiE3pA9U8g.jpg"
   },
   {
@@ -288,14 +293,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b193930-X5jkpJb3cMNK.png"
   },
   {
-   "nombre": "Hee-Won Jung",
-   "anime": "Omniscient Reader",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b189848-SD6SN8SRLagc.png"
-  },
-  {
    "nombre": "Commissioner Q",
    "anime": "The God of High School",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b175441-fs9d51Mh1njC.jpg"
+  },
+  {
+   "nombre": "Hee-Won Jung",
+   "anime": "Omniscient Reader",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b189848-SD6SN8SRLagc.png"
   },
   {
    "nombre": "Yun-Ho Baek",
@@ -358,6 +363,11 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b267544-Rij5JmLpbnQa.png"
   },
   {
+   "nombre": "Yeong-U Sin",
+   "anime": "Overgeared",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b181138-x6TUq6eHkRkN.png"
+  },
+  {
    "nombre": "Yeon-U Cha",
    "anime": "Second Life Ranker",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b140547-8Oey7AgpfM8P.jpg"
@@ -368,14 +378,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b138790-i3DFMscWID9D.jpg"
   },
   {
-   "nombre": "Anastasia Zelenska",
-   "anime": "SSS-Class Revival Hunter",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b211824-wjpyFkQU64BZ.png"
-  },
-  {
    "nombre": "Yslat Han",
    "anime": "Pick Me Up",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b298546-D3iI1dihDjs3.jpg"
+  },
+  {
+   "nombre": "Anastasia Zelenska",
+   "anime": "SSS-Class Revival Hunter",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b211824-wjpyFkQU64BZ.png"
   }
  ]
 }

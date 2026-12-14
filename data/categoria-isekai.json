@@ -138,14 +138,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b82525-sKk2FGRKN4aK.png"
   },
   {
-   "nombre": "Naofumi Iwatani",
-   "anime": "The Rising of the Shield Hero",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88817-Aku5CuN6wO2z.png"
-  },
-  {
    "nombre": "Natsu Dragneel",
    "anime": "Fairy Tail",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b5187-y1OEdRu9sPN2.png"
+  },
+  {
+   "nombre": "Naofumi Iwatani",
+   "anime": "The Rising of the Shield Hero",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88817-Aku5CuN6wO2z.png"
   },
   {
    "nombre": "Momonga",
@@ -164,18 +164,18 @@
   },
   {
    "nombre": "Shino Asada",
-   "anime": "Sword Art Online II",
+   "anime": "Sword Art Online: Alicization",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b55147-1fCU8lONEuZQ.png"
-  },
-  {
-   "nombre": "Sora",
-   "anime": "No Game, No Life",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b82523-JB9oevKyXWfc.png"
   },
   {
    "nombre": "Sylphiette",
    "anime": "Mushoku Tensei: Jobless Reincarnation",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88346-h8kCL93AXj4n.png"
+  },
+  {
+   "nombre": "Sora",
+   "anime": "No Game, No Life",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b82523-JB9oevKyXWfc.png"
   },
   {
    "nombre": "Ulquiorra Cifer",
@@ -378,14 +378,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b120977-x50lrAuIAsHE.png"
   },
   {
-   "nombre": "Yuuki Konno",
-   "anime": "Sword Art Online II",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b64523-LPeAiw8Yx517.jpg"
-  },
-  {
    "nombre": "Yui Yoshioka",
    "anime": "Angel Beats!",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b24515-4v85Z9CqCe0Y.png"
+  },
+  {
+   "nombre": "Yuuki Konno",
+   "anime": "Sword Art Online: Alicization - War of Underworld Part 2",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b64523-LPeAiw8Yx517.jpg"
   },
   {
    "nombre": "Schwi Dola",
@@ -441,6 +441,11 @@
    "nombre": "Crusch Karsten",
    "anime": "Re:ZERO -Starting Life in Another World- Season 2",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b90185-FR9JHyNe5038.jpg"
+  },
+  {
+   "nombre": "Tomoe",
+   "anime": "TSUKIMICHI -Moonlit Fantasy-",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b138138-Nz9jNIHBVeRC.png"
   },
   {
    "nombre": "Demiurge",
@@ -508,14 +513,19 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b120971-7XdpFZNKMBuM.png"
   },
   {
+   "nombre": "Julius Euclius",
+   "anime": "Re:ZERO -Starting Life in Another World- Season 2",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b90183-LWx59kSa5Vjl.png"
+  },
+  {
    "nombre": "Yui",
    "anime": "Sword Art Online",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b43892-Ig6ZMdUbQDO2.jpg"
   },
   {
-   "nombre": "Julius Euclius",
-   "anime": "Re:ZERO -Starting Life in Another World- Season 2",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b90183-LWx59kSa5Vjl.png"
+   "nombre": "Yuzuru Otonashi",
+   "anime": "Angel Beats!",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b24502-TJE8JeOERvj0.jpg"
   },
   {
    "nombre": "Suguha Kirigaya",
@@ -523,9 +533,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b36831-JfyFU7gPPVmr.png"
   },
   {
-   "nombre": "Yuzuru Otonashi",
-   "anime": "Angel Beats!",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b24502-TJE8JeOERvj0.jpg"
+   "nombre": "Mio",
+   "anime": "TSUKIMICHI -Moonlit Fantasy-",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b138139-RyExQ4tdSsLG.png"
   },
   {
    "nombre": "Paul Greyrat",
@@ -603,19 +613,24 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b131037-yhL267K48BA4.png"
   },
   {
-   "nombre": "Alciel",
-   "anime": "The Devil is a Part-Timer!",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b70737-lDeBmECttJCK.png"
-  },
-  {
    "nombre": "Chomusuke",
    "anime": "KONOSUBA -God's blessing on this wonderful world! 2",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b120654-9yWTm8QyQy0O.jpg"
   },
   {
+   "nombre": "Alciel",
+   "anime": "The Devil is a Part-Timer!",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b70737-lDeBmECttJCK.png"
+  },
+  {
    "nombre": "Lugh Tuatha Dé",
    "anime": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b157687-F64XEDMqU9hX.png"
+  },
+  {
+   "nombre": "Makoto Misumi",
+   "anime": "TSUKIMICHI -Moonlit Fantasy-",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b138137-yBtJdBlRziS9.png"
   },
   {
    "nombre": "Ryoutarou Tsuboi",
@@ -728,29 +743,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b90180-YXbXfcSlalav.png"
   },
   {
-   "nombre": "Rika Shinozaki",
-   "anime": "Sword Art Online",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b43906-15QwTm2ZFDse.png"
-  },
-  {
    "nombre": "Daikenja",
    "anime": "That Time I Got Reincarnated as a Slime Season 2",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b129347-m1xftx27rHwl.jpg"
   },
   {
-   "nombre": "Zenith Greyrat",
-   "anime": "Mushoku Tensei: Jobless Reincarnation Cour 2",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b179855-Tape2W456xwI.png"
-  },
-  {
-   "nombre": "Risa Shiramine",
-   "anime": "BOFURI: I Don't Want to Get Hurt, so I'll Max Out My Defense.",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b147893-t481NA7vtmdF.png"
-  },
-  {
-   "nombre": "Melty Q Melromarc",
-   "anime": "The Rising of the Shield Hero",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b129813-quaY4dr807yx.png"
+   "nombre": "Rika Shinozaki",
+   "anime": "Sword Art Online",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b43906-15QwTm2ZFDse.png"
   }
  ]
 }
