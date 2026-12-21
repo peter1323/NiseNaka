@@ -8,11 +8,6 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89334-OPj1hCzvrt7X.png"
   },
   {
-   "nombre": "Shigeo Kageyama",
-   "anime": "Mob Psycho 100",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89616-dXmdOc7L6SDi.png"
-  },
-  {
    "nombre": "Violet Evergarden",
    "anime": "Violet Evergarden",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b90169-4wr1Zehnsac8.png"
@@ -21,6 +16,11 @@
    "nombre": "Kaguya Shinomiya",
    "anime": "Kaguya-sama: Love is War",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b120649-NPaWaIpWy60E.png"
+  },
+  {
+   "nombre": "Shigeo Kageyama",
+   "anime": "Mob Psycho 100",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89616-dXmdOc7L6SDi.png"
   },
   {
    "nombre": "Marin Kitagawa",
@@ -38,14 +38,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b126375-dEe9IyQ9By09.png"
   },
   {
-   "nombre": "Miko Iino",
-   "anime": "Kaguya-sama: Love is War?",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b125886-TQbmqAaSgBLS.png"
-  },
-  {
    "nombre": "Kusuo Saiki",
    "anime": "The Disastrous Life of Saiki K.",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b90107-ZULW5HlPX1uU.png"
+  },
+  {
+   "nombre": "Miko Iino",
+   "anime": "Kaguya-sama: Love is War?",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b125886-TQbmqAaSgBLS.png"
   },
   {
    "nombre": "Izumi Miyamura",
@@ -68,24 +68,24 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b138100-4Li0tWRCa5bQ.png"
   },
   {
-   "nombre": "Hitori Gotou",
-   "anime": "BOCCHI THE ROCK!",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b257562-Ru35NYPfsqhY.png"
-  },
-  {
    "nombre": "Hachiman Hikigaya",
    "anime": "My Teen Romantic Comedy SNAFU",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b67065-Dhec6tE2yWA9.png"
   },
   {
-   "nombre": "Kyouko Hori",
-   "anime": "Horimiya",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b66171-o2vk3689wWFK.png"
+   "nombre": "Hitori Gotou",
+   "anime": "BOCCHI THE ROCK!",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b257562-Ru35NYPfsqhY.png"
   },
   {
    "nombre": "Shouko Nishimiya",
    "anime": "A Silent Voice",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b80243-RzxE51iUU5eq.png"
+  },
+  {
+   "nombre": "Kyouko Hori",
+   "anime": "Horimiya",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b66171-o2vk3689wWFK.png"
   },
   {
    "nombre": "Miku Nakano",
@@ -168,14 +168,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b168774-zoB9InjmXYq2.png"
   },
   {
-   "nombre": "Ryou Yamada",
-   "anime": "BOCCHI THE ROCK!",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b264529-BvEusZnJLD2Y.png"
-  },
-  {
    "nombre": "Legoshi",
    "anime": "BEASTARS",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b125168-cOydxRHEbAYb.png"
+  },
+  {
+   "nombre": "Ryou Yamada",
+   "anime": "BOCCHI THE ROCK!",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b264529-BvEusZnJLD2Y.png"
   },
   {
    "nombre": "Yui Hirasawa",
@@ -203,14 +203,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b90112-KVRcvbKBKLxY.png"
   },
   {
-   "nombre": "Kosaki Onodera",
-   "anime": "Nisekoi",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b52723-YbLFn4JmoAVQ.png"
-  },
-  {
    "nombre": "Yotsuba Nakano",
    "anime": "The Quintessential Quintuplets",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b126374-Aal36iSQ5nKz.png"
+  },
+  {
+   "nombre": "Kosaki Onodera",
+   "anime": "Nisekoi",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b52723-YbLFn4JmoAVQ.png"
   },
   {
    "nombre": "Tohru",
@@ -228,29 +228,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b69407-eyIvpsFPeARS.png"
   },
   {
-   "nombre": "Haruhi Fujioka",
-   "anime": "Ouran High School Host Club",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b18-4mPQwygwffNJ.jpg"
-  },
-  {
    "nombre": "Tamaki Suou",
    "anime": "Ouran High School Host Club",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b19-7Ot7WSWZ7LKF.png"
   },
   {
-   "nombre": "Tomoya Okazaki",
-   "anime": "Clannad",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b4606-61r9h3WUrkA9.png"
-  },
-  {
-   "nombre": "Sawako Kuronuma",
-   "anime": "Kimi ni Todoke: From Me to You",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b6977-rCtlFRoYgE07.png"
-  },
-  {
-   "nombre": "Yuki Souma",
-   "anime": "Fruits Basket (2019)",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b208-5TmAqqh82wNe.png"
+   "nombre": "Haruhi Fujioka",
+   "anime": "Ouran High School Host Club",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b18-4mPQwygwffNJ.jpg"
   },
   {
    "nombre": "Mitsuha Miyamizu",
@@ -258,19 +243,34 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b121514-MGI7JRluscpz.png"
   },
   {
+   "nombre": "Tomoya Okazaki",
+   "anime": "Clannad",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b4606-61r9h3WUrkA9.png"
+  },
+  {
+   "nombre": "Yuki Souma",
+   "anime": "Fruits Basket (2019)",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b208-5TmAqqh82wNe.png"
+  },
+  {
+   "nombre": "Sawako Kuronuma",
+   "anime": "Kimi ni Todoke: From Me to You",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b6977-rCtlFRoYgE07.png"
+  },
+  {
    "nombre": "Eru Chitanda",
    "anime": "Hyouka",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b55133-S7lRrP0gKXpX.png"
   },
   {
-   "nombre": "Tsukasa Yuzaki",
-   "anime": "TONIKAWA: Over The Moon For You",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b131106-ZJOpYOpurcYS.png"
-  },
-  {
    "nombre": "Mashiro Shiina",
    "anime": "The Pet Girl of Sakurasou",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b61371-rhWX0wz2DDs3.jpg"
+  },
+  {
+   "nombre": "Tsukasa Yuzaki",
+   "anime": "TONIKAWA: Over The Moon For You",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b131106-ZJOpYOpurcYS.png"
   },
   {
    "nombre": "Azusa Nakano",
@@ -308,14 +308,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b48391-SuJot8cVKjHj.png"
   },
   {
-   "nombre": "Nagisa Furukawa",
-   "anime": "Clannad",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b4604-YFJiWeuGSIYf.png"
-  },
-  {
    "nombre": "Kou Mabuchi",
    "anime": "Blue Spring Ride",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b41026-WkbhSjdpZISG.jpg"
+  },
+  {
+   "nombre": "Nagisa Furukawa",
+   "anime": "Clannad",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b4604-YFJiWeuGSIYf.png"
   },
   {
    "nombre": "Hatsuharu Souma",
@@ -333,14 +333,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b133678-IitCgjDxQGgu.png"
   },
   {
-   "nombre": "Ichika Nakano",
-   "anime": "The Quintessential Quintuplets",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b126371-0KQpl80s8kXQ.png"
-  },
-  {
    "nombre": "Ryuuji Takasu",
    "anime": "Toradora!",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b12295-d45uTNeJHuus.png"
+  },
+  {
+   "nombre": "Ichika Nakano",
+   "anime": "The Quintessential Quintuplets",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b126371-0KQpl80s8kXQ.png"
   },
   {
    "nombre": "Kikuri Hiroi",
@@ -363,14 +363,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89617-HHZ1kziYxc0q.png"
   },
   {
-   "nombre": "Hanako Koyanagi",
-   "anime": "Wotakoi: Love is Hard for Otaku",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b122191-sigwgpeam2U1.png"
-  },
-  {
    "nombre": "Taki Tachibana",
    "anime": "Weathering With You",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b121516-kuPVJLNsH5uE.png"
+  },
+  {
+   "nombre": "Hanako Koyanagi",
+   "anime": "Wotakoi: Love is Hard for Otaku",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b122191-sigwgpeam2U1.png"
   },
   {
    "nombre": "Kobayashi",
@@ -413,21 +413,6 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b175659-1W8HJJzAZ1dI.png"
   },
   {
-   "nombre": "Chizuru Hishiro",
-   "anime": "ReLIFE",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89426-9VS3dWDKDs4v.jpg"
-  },
-  {
-   "nombre": "Teruki Hanazawa",
-   "anime": "Mob Psycho 100",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89621-3uLnmhFOGYFv.png"
-  },
-  {
-   "nombre": "Momiji Souma",
-   "anime": "Fruits Basket (2019)",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b367-Jc6wMVpL76Ib.png"
-  },
-  {
    "nombre": "Kyouya Ootori",
    "anime": "Ouran High School Host Club",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b23-8TQAV1BRyqxa.png"
@@ -438,9 +423,24 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b22-Xikbs9JJ9Qop.png"
   },
   {
+   "nombre": "Chizuru Hishiro",
+   "anime": "ReLIFE",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89426-9VS3dWDKDs4v.jpg"
+  },
+  {
    "nombre": "Totoro",
    "anime": "My Neighbor Totoro",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b269-sbPL4w1ygjSe.jpg"
+  },
+  {
+   "nombre": "Momiji Souma",
+   "anime": "Fruits Basket (2019)",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b367-Jc6wMVpL76Ib.png"
+  },
+  {
+   "nombre": "Teruki Hanazawa",
+   "anime": "Mob Psycho 100",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89621-3uLnmhFOGYFv.png"
   },
   {
    "nombre": "Shouta Kazehaya",
@@ -458,9 +458,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b76364-ATlG8j4fx3vg.png"
   },
   {
-   "nombre": "Narrator",
-   "anime": "Mob Psycho 100",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b36309-6KM0riV4lqfN.jpg"
+   "nombre": "Ami Kawashima",
+   "anime": "Toradora!",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b13725-Vk30kjvVT82z.png"
   },
   {
    "nombre": "Riki Nendou",
@@ -468,9 +468,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b90108-BJYQbUaMLS7G.png"
   },
   {
-   "nombre": "Ami Kawashima",
-   "anime": "Toradora!",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b13725-Vk30kjvVT82z.png"
+   "nombre": "Narrator",
+   "anime": "Mob Psycho 100",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b36309-6KM0riV4lqfN.jpg"
   },
   {
    "nombre": "Nanami Aoyama",
@@ -488,24 +488,24 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/n37687-5HRDRk3uvLJT.png"
   },
   {
-   "nombre": "Louis",
-   "anime": "BEASTARS",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b125170-TIHSOgfQbkbU.png"
-  },
-  {
-   "nombre": "Shizuka Hiratsuka",
-   "anime": "My Teen Romantic Comedy SNAFU",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b67077-NaBvItxCYPon.png"
-  },
-  {
    "nombre": "Meiko Honma",
    "anime": "Anohana: The Flower We Saw That Day",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b40592-mAEyaQyJu5oc.png"
   },
   {
+   "nombre": "Louis",
+   "anime": "BEASTARS",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b125170-TIHSOgfQbkbU.png"
+  },
+  {
    "nombre": "Minori Kushieda",
    "anime": "Toradora!",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b12305-AdKOcp0az9mq.jpg"
+  },
+  {
+   "nombre": "Shizuka Hiratsuka",
+   "anime": "My Teen Romantic Comedy SNAFU",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b67077-NaBvItxCYPon.png"
   },
   {
    "nombre": "Kokomi Teruhashi",
@@ -523,6 +523,11 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b169679-EFPubVtZFYom.jpg"
   },
   {
+   "nombre": "Mitsukuni Haninozuka",
+   "anime": "Ouran High School Host Club",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b20-VNIsuFhxyiJu.png"
+  },
+  {
    "nombre": "Elias Ainsworth",
    "anime": "The Ancient Magus' Bride",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b121430-n1k9M5RdkXyI.png"
@@ -533,16 +538,6 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b376-N55Tx44kdB42.jpg"
   },
   {
-   "nombre": "Elma",
-   "anime": "Miss Kobayashi's Dragon Maid",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b120977-x50lrAuIAsHE.png"
-  },
-  {
-   "nombre": "Mitsukuni Haninozuka",
-   "anime": "Ouran High School Host Club",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b20-VNIsuFhxyiJu.png"
-  },
-  {
    "nombre": "Shigure Souma",
    "anime": "Fruits Basket (2019)",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b206-4HokrxTIqu7L.jpg"
@@ -551,6 +546,11 @@
    "nombre": "Kaoru Hitachiin",
    "anime": "Ouran High School Host Club",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b24-QssbnrJO2Cfz.png"
+  },
+  {
+   "nombre": "Elma",
+   "anime": "Miss Kobayashi's Dragon Maid",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b120977-x50lrAuIAsHE.png"
   },
   {
    "nombre": "Hatori Souma",
@@ -568,9 +568,19 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b4603-pq4b7UGmmOyH.png"
   },
   {
+   "nombre": "Aren Kuboyasu",
+   "anime": "The Disastrous Life of Saiki K.",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b127134-gFFW9MmrXPbt.jpg"
+  },
+  {
    "nombre": "Kei Shirogane",
    "anime": "Kaguya-sama: Love is War",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b126144-4fc2sYUVFKOJ.png"
+  },
+  {
+   "nombre": "Takashi Morinozuka",
+   "anime": "Ouran High School Host Club",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b21-anlrcOlyRHgO.png"
   },
   {
    "nombre": "Quetzalcoatl",
@@ -578,14 +588,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b120975-oOyfRbMSpSpy.png"
   },
   {
-   "nombre": "Aren Kuboyasu",
-   "anime": "The Disastrous Life of Saiki K.",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b127134-gFFW9MmrXPbt.jpg"
+   "nombre": "Hina Amano",
+   "anime": "Weathering With You",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b139710-EnN2wXd5YeDb.png"
   },
   {
-   "nombre": "Takashi Morinozuka",
-   "anime": "Ouran High School Host Club",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b21-anlrcOlyRHgO.png"
+   "nombre": "Haruki Shiga",
+   "anime": "I Want to Eat Your Pancreas",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b127116-u2fIKMSYDdVj.png"
   },
   {
    "nombre": "Gilbert Bougainvillea",
@@ -596,16 +606,6 @@
    "nombre": "Futaba Yoshioka",
    "anime": "Blue Spring Ride",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b41025-X4hnr8jZG4vC.png"
-  },
-  {
-   "nombre": "Haruki Shiga",
-   "anime": "I Want to Eat Your Pancreas",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b127116-u2fIKMSYDdVj.png"
-  },
-  {
-   "nombre": "Hina Amano",
-   "anime": "Weathering With You",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b139710-EnN2wXd5YeDb.png"
   },
   {
    "nombre": "Remi Ayasaki",
@@ -633,14 +633,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89726-NS2ZmYjp1Mnr.jpg"
   },
   {
-   "nombre": "Fuuko Ibuki",
-   "anime": "Clannad",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b4601-ndvzx7vVREJU.jpg"
-  },
-  {
    "nombre": "Yuuta Togashi",
    "anime": "Love, Chunibyo & Other Delusions",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b65863-blMgFqD1EnPs.png"
+  },
+  {
+   "nombre": "Fuuko Ibuki",
+   "anime": "Clannad",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b4601-ndvzx7vVREJU.jpg"
   },
   {
    "nombre": "Seishirou Tsugumi",
@@ -688,11 +688,6 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b124788-upZ5vtGwndzt.jpg"
   },
   {
-   "nombre": "Seika Ijichi",
-   "anime": "BOCCHI THE ROCK!",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b289054-UnScwd5RkqBk.png"
-  },
-  {
    "nombre": "Saika Totsuka",
    "anime": "My Teen Romantic Comedy SNAFU",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b67071-3tO9QQA9x0hV.jpg"
@@ -703,19 +698,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b7095-C1tzbivkPU0A.png"
   },
   {
+   "nombre": "Seika Ijichi",
+   "anime": "BOCCHI THE ROCK!",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b289054-UnScwd5RkqBk.png"
+  },
+  {
    "nombre": "Ryuu Sanada",
    "anime": "Kimi ni Todoke: From Me to You",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b13534-P70pfoclgBHM.jpg"
-  },
-  {
-   "nombre": "Sajuna Inui",
-   "anime": "My Dress-Up Darling",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b133677-PqshvUeVFB7u.jpg"
-  },
-  {
-   "nombre": "Chizuru Yoshida",
-   "anime": "Kimi ni Todoke: From Me to You",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b13532-9xdtRTIdE0UW.jpg"
   },
   {
    "nombre": "Fafnir",
@@ -723,9 +713,19 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b120971-7XdpFZNKMBuM.png"
   },
   {
-   "nombre": "PA-san",
-   "anime": "BOCCHI THE ROCK!",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b289055-khOP70WdXl2V.jpg"
+   "nombre": "Chizuru Yoshida",
+   "anime": "Kimi ni Todoke: From Me to You",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b13532-9xdtRTIdE0UW.jpg"
+  },
+  {
+   "nombre": "Sajuna Inui",
+   "anime": "My Dress-Up Darling",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b133677-PqshvUeVFB7u.jpg"
+  },
+  {
+   "nombre": "Haru",
+   "anime": "BEASTARS",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b125169-zxyLpg1BOnU5.jpg"
   },
   {
    "nombre": "Shinka Nibutani",
@@ -733,9 +733,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b65871-yuJ1aq2vynvC.png"
   },
   {
-   "nombre": "Haru",
-   "anime": "BEASTARS",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b125169-zxyLpg1BOnU5.jpg"
+   "nombre": "PA-san",
+   "anime": "BOCCHI THE ROCK!",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b289055-khOP70WdXl2V.jpg"
   },
   {
    "nombre": "Komachi Hikigaya",

@@ -88,7 +88,7 @@
    "id": "mecha",
    "nombre": "Mecha",
    "archivo": "categoria-mecha.json",
-   "total": 102
+   "total": 103
   },
   {
    "id": "manhwa",
@@ -213,6 +213,12 @@
    "total": 13
   },
   {
+   "id": "neon-genesis-evangelion",
+   "nombre": "Neon Genesis Evangelion",
+   "archivo": "pack-neon-genesis-evangelion.json",
+   "total": 12
+  },
+  {
    "id": "frieren-beyond-journey-s-end",
    "nombre": "Frieren: Beyond Journey’s End",
    "archivo": "pack-frieren-beyond-journey-s-end.json",
@@ -258,13 +264,13 @@
    "id": "food-wars",
    "nombre": "Food Wars!",
    "archivo": "pack-food-wars.json",
-   "total": 12
+   "total": 13
   },
   {
    "id": "soul-eater",
    "nombre": "Soul Eater",
    "archivo": "pack-soul-eater.json",
-   "total": 17
+   "total": 18
   },
   {
    "id": "fairy-tail",
@@ -330,12 +336,6 @@
    "id": "vinland-saga-season-2",
    "nombre": "Vinland Saga Season 2",
    "archivo": "pack-vinland-saga-season-2.json",
-   "total": 12
-  },
-  {
-   "id": "fate-stay-night-unlimited-blade-works",
-   "nombre": "Fate/stay night: Unlimited Blade Works",
-   "archivo": "pack-fate-stay-night-unlimited-blade-works.json",
    "total": 12
   }
  ]

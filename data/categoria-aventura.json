@@ -63,19 +63,19 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b126071-BTNEc1nRIv68.png"
   },
   {
-   "nombre": "Joseph Joestar",
-   "anime": "JoJo's Bizarre Adventure (TV)",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b6356-RImEfUfHpC58.png"
-  },
-  {
    "nombre": "Shouto Todoroki",
    "anime": "My Hero Academia",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89220-KNBwaVFAR8FD.png"
   },
   {
-   "nombre": "Askeladd",
-   "anime": "Vinland Saga",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b13020-ZdiYlNmpRUNS.png"
+   "nombre": "Katsuki Bakugou",
+   "anime": "My Hero Academia",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88892-bdOha3lNcaN6.png"
+  },
+  {
+   "nombre": "Joseph Joestar",
+   "anime": "JoJo's Bizarre Adventure (TV)",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b6356-RImEfUfHpC58.png"
   },
   {
    "nombre": "Megumin",
@@ -83,14 +83,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89361-tq8PQQ4MmF0M.png"
   },
   {
+   "nombre": "Askeladd",
+   "anime": "Vinland Saga",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b13020-ZdiYlNmpRUNS.png"
+  },
+  {
    "nombre": "Rem",
    "anime": "Re:ZERO -Starting Life in Another World-",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88575-Ayu8UPDA8NS6.png"
-  },
-  {
-   "nombre": "Katsuki Bakugou",
-   "anime": "My Hero Academia",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88892-bdOha3lNcaN6.png"
   },
   {
    "nombre": "Subaru Natsuki",
@@ -113,19 +113,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b305-6lisPmHtCnLT.png"
   },
   {
-   "nombre": "Jin-U Seong",
-   "anime": "Solo Leveling",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b129928-BCEjVaP0AQSw.png"
-  },
-  {
-   "nombre": "Robin Nico",
-   "anime": "ONE PIECE",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b61-ywXUyyocEEqt.png"
-  },
-  {
-   "nombre": "Ichigo Kurosaki",
-   "anime": "Bleach",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b5-a7bkJgjhhigE.png"
+   "nombre": "Nezuko Kamado",
+   "anime": "Demon Slayer: Kimetsu no Yaiba",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b127518-NRlq1CQ1v1ro.png"
   },
   {
    "nombre": "Inosuke Hashibira",
@@ -133,14 +123,34 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/n129130-SJC0Kn1DU39E.jpg"
   },
   {
+   "nombre": "Izuku Midoriya",
+   "anime": "My Hero Academia",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89028-8w1I9o1ISHMg.png"
+  },
+  {
+   "nombre": "Jin-U Seong",
+   "anime": "Solo Leveling",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b129928-BCEjVaP0AQSw.png"
+  },
+  {
+   "nombre": "Ichigo Kurosaki",
+   "anime": "Bleach",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b5-a7bkJgjhhigE.png"
+  },
+  {
+   "nombre": "Robin Nico",
+   "anime": "ONE PIECE",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b61-ywXUyyocEEqt.png"
+  },
+  {
    "nombre": "Roy Mustang",
    "anime": "Fullmetal Alchemist: Brotherhood",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b68-moBLY2WO2am3.png"
   },
   {
-   "nombre": "Nezuko Kamado",
-   "anime": "Demon Slayer: Kimetsu no Yaiba",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b127518-NRlq1CQ1v1ro.png"
+   "nombre": "Hisoka Morow",
+   "anime": "Hunter x Hunter (2011)",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b31-FZckOuu7L1un.png"
   },
   {
    "nombre": "Spike Spiegel",
@@ -153,29 +163,19 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b4003-gWDSEGbeOAll.png"
   },
   {
-   "nombre": "Hisoka Morow",
-   "anime": "Hunter x Hunter (2011)",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b31-FZckOuu7L1un.png"
-  },
-  {
-   "nombre": "Izuku Midoriya",
-   "anime": "My Hero Academia",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89028-8w1I9o1ISHMg.png"
-  },
-  {
    "nombre": "Zenitsu Agatsuma",
    "anime": "Demon Slayer: Kimetsu no Yaiba",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b129131-FZrQ7lSlxmEr.png"
   },
   {
-   "nombre": "Rimuru Tempest",
-   "anime": "That Time I Got Reincarnated as a Slime",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b123962-eL9yGV0NLMF7.png"
-  },
-  {
    "nombre": "Sasuke Uchiha",
    "anime": "Naruto",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b13-SISLEw1oAD7a.png"
+  },
+  {
+   "nombre": "Rimuru Tempest",
+   "anime": "That Time I Got Reincarnated as a Slime",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b123962-eL9yGV0NLMF7.png"
   },
   {
    "nombre": "Yato",
@@ -188,14 +188,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b130050-qsLThJs5VIbz.png"
   },
   {
-   "nombre": "Roxy Migurdia",
-   "anime": "Mushoku Tensei: Jobless Reincarnation",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88350-QU1iwgZ887U8.png"
-  },
-  {
    "nombre": "Kyoujurou Rengoku",
    "anime": "Demon Slayer: Kimetsu no Yaiba",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b129133-VlTPowwt68rJ.png"
+  },
+  {
+   "nombre": "Roxy Migurdia",
+   "anime": "Mushoku Tensei: Jobless Reincarnation",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88350-QU1iwgZ887U8.png"
   },
   {
    "nombre": "Yami Sukehiro",
@@ -208,14 +208,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b13767-U604OJN9dxCn.jpg"
   },
   {
-   "nombre": "Nami",
-   "anime": "ONE PIECE",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b723-vp5hPptgnNEC.png"
-  },
-  {
    "nombre": "Asuna Yuuki",
    "anime": "Sword Art Online",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b36828-j5ib0adAzGMx.png"
+  },
+  {
+   "nombre": "Nami",
+   "anime": "ONE PIECE",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b723-vp5hPptgnNEC.png"
   },
   {
    "nombre": "Chrollo Lucilfer",
@@ -233,6 +233,11 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b4004-w0OtWuvjhftG.png"
   },
   {
+   "nombre": "Shinobu Kochou",
+   "anime": "Demon Slayer: Kimetsu no Yaiba",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b136070-MC9LLxJsHyHE.png"
+  },
+  {
    "nombre": "Kazuma Satou",
    "anime": "KONOSUBA -God's blessing on this wonderful world!",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89364-7Th8Tv1XKJtt.png"
@@ -243,19 +248,19 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b23277-EYmIxzL64Mji.png"
   },
   {
-   "nombre": "Shinobu Kochou",
-   "anime": "Demon Slayer: Kimetsu no Yaiba",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b136070-MC9LLxJsHyHE.png"
-  },
-  {
-   "nombre": "Ace Portgas",
-   "anime": "ONE PIECE",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b2072-Lc6jEdsueJUK.jpg"
+   "nombre": "Shouta Aizawa",
+   "anime": "My Hero Academia",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89225-XBgvUhI9naVI.png"
   },
   {
    "nombre": "Kazuto Kirigaya",
    "anime": "Sword Art Online",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b36765-BnLbXg0Tzzh9.png"
+  },
+  {
+   "nombre": "Ace Portgas",
+   "anime": "ONE PIECE",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b2072-Lc6jEdsueJUK.jpg"
   },
   {
    "nombre": "Fern",
@@ -268,9 +273,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b309-H64NhbJ2ywIQ.jpg"
   },
   {
-   "nombre": "Shouta Aizawa",
-   "anime": "My Hero Academia",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89225-XBgvUhI9naVI.png"
+   "nombre": "Howl",
+   "anime": "Howl‘s Moving Castle",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b507-g9yz1GTLtPla.jpg"
   },
   {
    "nombre": "Shikamaru Nara",
@@ -281,11 +286,6 @@
    "nombre": "Rudeus Greyrat",
    "anime": "Mushoku Tensei: Jobless Reincarnation",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88348-bIe5XnXdRpmX.png"
-  },
-  {
-   "nombre": "Howl",
-   "anime": "Howl‘s Moving Castle",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b507-g9yz1GTLtPla.jpg"
   },
   {
    "nombre": "Kisuke Urahara",
@@ -303,14 +303,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b136071-99Kexnnn2PiV.png"
   },
   {
-   "nombre": "Gaara",
-   "anime": "Naruto",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1662-4E5J0LX9jZKZ.png"
-  },
-  {
    "nombre": "Ban",
    "anime": "The Seven Deadly Sins",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b77605-NrjhQwZwgJ3l.png"
+  },
+  {
+   "nombre": "Gaara",
+   "anime": "Naruto",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1662-4E5J0LX9jZKZ.png"
   },
   {
    "nombre": "Rukia Kuchiki",
@@ -328,9 +328,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b12-tCKu8yK5kFL5.jpg"
   },
   {
-   "nombre": "Sousuke Aizen",
-   "anime": "Bleach",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1086-qR9218BjZTC0.png"
+   "nombre": "Toshinori Yagi",
+   "anime": "My Hero Academia",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89224-K6KEuQAuYKzq.jpg"
   },
   {
    "nombre": "Yoruichi Shihouin",
@@ -338,9 +338,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b908-JSYUkJLCw1f0.png"
   },
   {
-   "nombre": "Erza Scarlet",
-   "anime": "Fairy Tail",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b5189-GR1xdok9SFsN.jpg"
+   "nombre": "Sousuke Aizen",
+   "anime": "Bleach",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1086-qR9218BjZTC0.png"
   },
   {
    "nombre": "Akame",
@@ -348,9 +348,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b63351-0WmsDENpiscp.png"
   },
   {
-   "nombre": "Toshinori Yagi",
+   "nombre": "Erza Scarlet",
+   "anime": "Fairy Tail",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b5189-GR1xdok9SFsN.jpg"
+  },
+  {
+   "nombre": "Eijirou Kirishima",
    "anime": "My Hero Academia",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89224-K6KEuQAuYKzq.jpg"
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89243-R2WJlNuj3aEs.jpg"
   },
   {
    "nombre": "Faye Valentine",
@@ -358,14 +363,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b2-0Iszg6Izgt4p.png"
   },
   {
-   "nombre": "Jiraiya",
-   "anime": "Naruto",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b2423-RO5MyoXSA9OL.png"
-  },
-  {
    "nombre": "Death the Kid",
    "anime": "Soul Eater",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b8455-0Ztel4ew5bNd.png"
+  },
+  {
+   "nombre": "Jiraiya",
+   "anime": "Naruto",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b2423-RO5MyoXSA9OL.png"
   },
   {
    "nombre": "Raphtalia",
@@ -373,24 +378,19 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88889-CWYytVbCOPsV.png"
   },
   {
-   "nombre": "Esdeath",
-   "anime": "Akame ga Kill!",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b65239-2S3t2vSyUew9.png"
-  },
-  {
    "nombre": "Mitsuri Kanroji",
    "anime": "Demon Slayer: Kimetsu no Yaiba Entertainment District Arc",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b136072-xVwyRUKdpybi.png"
   },
   {
+   "nombre": "Esdeath",
+   "anime": "Akame ga Kill!",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b65239-2S3t2vSyUew9.png"
+  },
+  {
    "nombre": "Leorio Paradinight",
    "anime": "Hunter x Hunter (2011)",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b29-RgzoSeKmDYzl.jpg"
-  },
-  {
-   "nombre": "Eijirou Kirishima",
-   "anime": "My Hero Academia",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89243-R2WJlNuj3aEs.jpg"
   },
   {
    "nombre": "Hyakkimaru",
@@ -401,6 +401,11 @@
    "nombre": "Minato Namikaze",
    "anime": "Naruto: Shippuden",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b2535-Xq9WKNPJQEt3.png"
+  },
+  {
+   "nombre": "Himiko Toga",
+   "anime": "My Hero Academia Season 2",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b125619-iQxQoGHJvjRJ.png"
   },
   {
    "nombre": "Kenpachi Zaraki",
@@ -416,11 +421,6 @@
    "nombre": "Stark",
    "anime": "Frieren: Beyond Journey’s End",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b184313-CQl6GSt4RSny.jpg"
-  },
-  {
-   "nombre": "Himiko Toga",
-   "anime": "My Hero Academia Season 2",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b125619-iQxQoGHJvjRJ.png"
   },
   {
    "nombre": "Hinata Hyuuga",
@@ -448,6 +448,21 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b82525-sKk2FGRKN4aK.png"
   },
   {
+   "nombre": "Ochako Uraraka",
+   "anime": "My Hero Academia",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89221-gSF2a4gPbG4m.png"
+  },
+  {
+   "nombre": "Dabi",
+   "anime": "My Hero Academia Season 2",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b126378-RFSljq5koy5U.png"
+  },
+  {
+   "nombre": "Tomura Shigaraki",
+   "anime": "My Hero Academia",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89226-qGXqFthO4SM3.jpg"
+  },
+  {
    "nombre": "Natsu Dragneel",
    "anime": "Fairy Tail",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b5187-y1OEdRu9sPN2.png"
@@ -458,19 +473,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88817-Aku5CuN6wO2z.png"
   },
   {
-   "nombre": "Ochako Uraraka",
-   "anime": "My Hero Academia",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89221-gSF2a4gPbG4m.png"
-  },
-  {
    "nombre": "Pain",
    "anime": "Naruto: Shippuden",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b3180-ITMGBLWNBOgV.png"
-  },
-  {
-   "nombre": "Dabi",
-   "anime": "My Hero Academia Season 2",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b126378-RFSljq5koy5U.png"
   },
   {
    "nombre": "Gabimaru",
@@ -481,11 +486,6 @@
    "nombre": "Momonga",
    "anime": "Overlord",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89103-ZsnA0r77GHsR.png"
-  },
-  {
-   "nombre": "Tomura Shigaraki",
-   "anime": "My Hero Academia",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89226-qGXqFthO4SM3.jpg"
   },
   {
    "nombre": "Rock Lee",
@@ -533,19 +533,24 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b53901-HnRKSoHMG5Vg.png"
   },
   {
+   "nombre": "Denki Kaminari",
+   "anime": "My Hero Academia Season 2",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89249-Ygc30RlYoFta.png"
+  },
+  {
    "nombre": "Aguero Agnis Khun",
    "anime": "Tower of God",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b84781-sNnhOZ1SZ66f.png"
   },
   {
-   "nombre": "Beatrice",
-   "anime": "Re:ZERO -Starting Life in Another World-",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b90181-wRPm0OEaucmw.png"
-  },
-  {
    "nombre": "Shino Asada",
    "anime": "Sword Art Online II",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b55147-1fCU8lONEuZQ.png"
+  },
+  {
+   "nombre": "Beatrice",
+   "anime": "Re:ZERO -Starting Life in Another World-",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b90181-wRPm0OEaucmw.png"
   },
   {
    "nombre": "Jean-Pierre Polnareff",
@@ -558,31 +563,6 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b184311-wQFySqYXEqf1.png"
   },
   {
-   "nombre": "Hae-In Cha",
-   "anime": "Solo Leveling",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b138789-AhE8m0LWjE7E.png"
-  },
-  {
-   "nombre": "Sylphiette",
-   "anime": "Mushoku Tensei: Jobless Reincarnation",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88346-h8kCL93AXj4n.png"
-  },
-  {
-   "nombre": "Sora",
-   "anime": "No Game, No Life",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b82523-JB9oevKyXWfc.png"
-  },
-  {
-   "nombre": "Ulquiorra Cifer",
-   "anime": "Bleach",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1081-xLTqHfLL2I2W.png"
-  },
-  {
-   "nombre": "Lucy Heartfilia",
-   "anime": "Fairy Tail",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b5186-izgXf2S86K9u.png"
-  },
-  {
    "nombre": "Meliodas",
    "anime": "The Seven Deadly Sins",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b72921-XDHNd1wflN6P.png"
@@ -593,24 +573,29 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/3195.jpg"
   },
   {
-   "nombre": "Denki Kaminari",
-   "anime": "My Hero Academia Season 2",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89249-Ygc30RlYoFta.png"
+   "nombre": "Hae-In Cha",
+   "anime": "Solo Leveling",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b138789-AhE8m0LWjE7E.png"
   },
   {
-   "nombre": "Grimmjow Jaegerjaquez",
+   "nombre": "Sora",
+   "anime": "No Game, No Life",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b82523-JB9oevKyXWfc.png"
+  },
+  {
+   "nombre": "Lucy Heartfilia",
+   "anime": "Fairy Tail",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b5186-izgXf2S86K9u.png"
+  },
+  {
+   "nombre": "Ulquiorra Cifer",
    "anime": "Bleach",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1080-JUNo2Or0UGZg.jpg"
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1081-xLTqHfLL2I2W.png"
   },
   {
-   "nombre": "Ram",
-   "anime": "Re:ZERO -Starting Life in Another World-",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88576-NWkotUiJ3mK3.png"
-  },
-  {
-   "nombre": "Akaza",
-   "anime": "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b141694-0COi0GVXPuEn.png"
+   "nombre": "Sylphiette",
+   "anime": "Mushoku Tensei: Jobless Reincarnation",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88346-h8kCL93AXj4n.png"
   },
   {
    "nombre": "Tsuyu Asui",
@@ -618,14 +603,19 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89223-5762vburxnlz.png"
   },
   {
-   "nombre": "Winry Rockbell",
-   "anime": "Fullmetal Alchemist: Brotherhood",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/63-xloedtYxiJ2E.jpg"
+   "nombre": "Ram",
+   "anime": "Re:ZERO -Starting Life in Another World-",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88576-NWkotUiJ3mK3.png"
   },
   {
-   "nombre": "Riza Hawkeye",
-   "anime": "Fullmetal Alchemist: Brotherhood",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b70-k4bCgDspyOdI.png"
+   "nombre": "Grimmjow Jaegerjaquez",
+   "anime": "Bleach",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1080-JUNo2Or0UGZg.jpg"
+  },
+  {
+   "nombre": "Akaza",
+   "anime": "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b141694-0COi0GVXPuEn.png"
   },
   {
    "nombre": "Keigo Takami",
@@ -633,14 +623,29 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b128299-eMEsWazNXE56.png"
   },
   {
-   "nombre": "Mirio Toogata",
-   "anime": "My Hero Academia Season 3",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b123527-rz0OotcLY0E4.png"
+   "nombre": "Winry Rockbell",
+   "anime": "Fullmetal Alchemist: Brotherhood",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/63-xloedtYxiJ2E.jpg"
   },
   {
    "nombre": "Kyouka Jirou",
    "anime": "My Hero Academia Season 2",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89897-5vU7N3ayiKRr.png"
+  },
+  {
+   "nombre": "Riza Hawkeye",
+   "anime": "Fullmetal Alchemist: Brotherhood",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b70-k4bCgDspyOdI.png"
+  },
+  {
+   "nombre": "Mirio Toogata",
+   "anime": "My Hero Academia Season 3",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b123527-rz0OotcLY0E4.png"
+  },
+  {
+   "nombre": "Tamaki Amajiki",
+   "anime": "My Hero Academia Season 3",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b125934-HZkorJEHedRy.png"
   },
   {
    "nombre": "Soul Eater Evans",
@@ -653,11 +658,6 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b11919-a7TkrWsP3H1Z.png"
   },
   {
-   "nombre": "Tamaki Amajiki",
-   "anime": "My Hero Academia Season 3",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b125934-HZkorJEHedRy.png"
-  },
-  {
    "nombre": "Thorkell",
    "anime": "Vinland Saga",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b17440-XvYe5JY862ZT.png"
@@ -668,9 +668,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b128036-lW0dxNwerqw4.png"
   },
   {
-   "nombre": "Ling Yao",
-   "anime": "Fullmetal Alchemist: Brotherhood",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b3293-2GiFTmLQnBw8.jpg"
+   "nombre": "Fumikage Tokoyami",
+   "anime": "My Hero Academia Season 2",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89898-yAYDmPQPSOTV.png"
   },
   {
    "nombre": "Gray Fullbuster",
@@ -678,14 +678,19 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b4839-p2SBgjdTxHxk.png"
   },
   {
+   "nombre": "Ling Yao",
+   "anime": "Fullmetal Alchemist: Brotherhood",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b3293-2GiFTmLQnBw8.jpg"
+  },
+  {
+   "nombre": "Momo Yaoyorozu",
+   "anime": "My Hero Academia Season 2",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89241-Q8KzAfX4Qe2y.png"
+  },
+  {
    "nombre": "Bell Cranel",
    "anime": "Is It Wrong to Try to Pick Up Girls in a Dungeon?",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88860-catfcwlvUYst.jpg"
-  },
-  {
-   "nombre": "Fumikage Tokoyami",
-   "anime": "My Hero Academia Season 2",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89898-yAYDmPQPSOTV.png"
   },
   {
    "nombre": "Yuno",
@@ -698,16 +703,6 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b16-80wd87nl1Rue.png"
   },
   {
-   "nombre": "Momo Yaoyorozu",
-   "anime": "My Hero Academia Season 2",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89241-Q8KzAfX4Qe2y.png"
-  },
-  {
-   "nombre": "Sagiri",
-   "anime": "Hell’s Paradise",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b137263-I2krXFEFOHjL.png"
-  },
-  {
    "nombre": "Hiyori Iki",
    "anime": "Noragami",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b84679-GdMxvYy36M9H.png"
@@ -716,6 +711,11 @@
    "nombre": "Mine",
    "anime": "Akame ga Kill!",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b65229-hYOZtUlIpd5G.png"
+  },
+  {
+   "nombre": "Sagiri",
+   "anime": "Hell’s Paradise",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b137263-I2krXFEFOHjL.png"
   },
   {
    "nombre": "Jonathan Joestar",
@@ -733,6 +733,11 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b84769-NaLHptr4KXKd.png"
   },
   {
+   "nombre": "Yukine",
+   "anime": "Noragami",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b84681-vFMPNxeDkoqt.png"
+  },
+  {
    "nombre": "Hestia",
    "anime": "Is It Wrong to Try to Pick Up Girls in a Dungeon?",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b87654-UmmuLPwSK2Hd.jpg"
@@ -743,14 +748,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b3149-j6cl8A9yup51.png"
   },
   {
-   "nombre": "Yukine",
-   "anime": "Noragami",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b84681-vFMPNxeDkoqt.png"
-  },
-  {
-   "nombre": "Greed",
-   "anime": "Fullmetal Alchemist: Brotherhood",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b351-XMQzTuMy2Xtn.jpg"
+   "nombre": "Haku",
+   "anime": "Spirited Away",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b385-pKGCy3oYWxRa.png"
   }
  ]
 }

@@ -8,14 +8,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b126071-BTNEc1nRIv68.png"
   },
   {
-   "nombre": "Inosuke Hashibira",
-   "anime": "Demon Slayer: Kimetsu no Yaiba",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/n129130-SJC0Kn1DU39E.jpg"
-  },
-  {
    "nombre": "Nezuko Kamado",
    "anime": "Demon Slayer: Kimetsu no Yaiba",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b127518-NRlq1CQ1v1ro.png"
+  },
+  {
+   "nombre": "Inosuke Hashibira",
+   "anime": "Demon Slayer: Kimetsu no Yaiba",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/n129130-SJC0Kn1DU39E.jpg"
   },
   {
    "nombre": "Zenitsu Agatsuma",
@@ -118,14 +118,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b137808-4yA8XQUDrAho.png"
   },
   {
-   "nombre": "Enmu",
-   "anime": "Demon Slayer: Kimetsu no Yaiba",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b139737-1YaFT0Xvxwaz.png"
-  },
-  {
    "nombre": "Makomo",
    "anime": "Demon Slayer: Kimetsu no Yaiba",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b137806-43Lqae34Vzqu.png"
+  },
+  {
+   "nombre": "Enmu",
+   "anime": "Demon Slayer: Kimetsu no Yaiba",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b139737-1YaFT0Xvxwaz.png"
   }
  ]
 }

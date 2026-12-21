@@ -78,14 +78,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88349-5dsNUah3oBj8.png"
   },
   {
-   "nombre": "Sousuke Aizen",
-   "anime": "Bleach",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1086-qR9218BjZTC0.png"
-  },
-  {
    "nombre": "Yoruichi Shihouin",
    "anime": "Bleach",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b908-JSYUkJLCw1f0.png"
+  },
+  {
+   "nombre": "Sousuke Aizen",
+   "anime": "Bleach",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1086-qR9218BjZTC0.png"
   },
   {
    "nombre": "Erza Scarlet",
@@ -123,14 +123,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b129330-ZUtYw4n7N0uH.png"
   },
   {
-   "nombre": "Albedo",
-   "anime": "Overlord",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89122-Gj7MBs7F5cMJ.png"
-  },
-  {
    "nombre": "Kanna Kamui",
    "anime": "Miss Kobayashi's Dragon Maid",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b120974-cZHsjS8DX9WW.png"
+  },
+  {
+   "nombre": "Albedo",
+   "anime": "Overlord",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89122-Gj7MBs7F5cMJ.png"
   },
   {
    "nombre": "Shiro",
@@ -158,19 +158,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b120970-knjWLdlQIs1y.jpg"
   },
   {
-   "nombre": "Beatrice",
-   "anime": "Re:ZERO -Starting Life in Another World-",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b90181-wRPm0OEaucmw.png"
-  },
-  {
    "nombre": "Shino Asada",
    "anime": "Sword Art Online: Alicization",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b55147-1fCU8lONEuZQ.png"
   },
   {
-   "nombre": "Sylphiette",
-   "anime": "Mushoku Tensei: Jobless Reincarnation",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88346-h8kCL93AXj4n.png"
+   "nombre": "Beatrice",
+   "anime": "Re:ZERO -Starting Life in Another World-",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b90181-wRPm0OEaucmw.png"
   },
   {
    "nombre": "Sora",
@@ -178,24 +173,29 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b82523-JB9oevKyXWfc.png"
   },
   {
-   "nombre": "Ulquiorra Cifer",
-   "anime": "Bleach",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1081-xLTqHfLL2I2W.png"
-  },
-  {
    "nombre": "Lucy Heartfilia",
    "anime": "Fairy Tail",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b5186-izgXf2S86K9u.png"
   },
   {
-   "nombre": "Grimmjow Jaegerjaquez",
+   "nombre": "Ulquiorra Cifer",
    "anime": "Bleach",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1080-JUNo2Or0UGZg.jpg"
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1081-xLTqHfLL2I2W.png"
+  },
+  {
+   "nombre": "Sylphiette",
+   "anime": "Mushoku Tensei: Jobless Reincarnation",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88346-h8kCL93AXj4n.png"
   },
   {
    "nombre": "Ram",
    "anime": "Re:ZERO -Starting Life in Another World-",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88576-NWkotUiJ3mK3.png"
+  },
+  {
+   "nombre": "Grimmjow Jaegerjaquez",
+   "anime": "Bleach",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1080-JUNo2Or0UGZg.jpg"
   },
   {
    "nombre": "Kanade Tachibana",
@@ -243,14 +243,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b120969-dHJBVb3lB8iN.png"
   },
   {
-   "nombre": "Shalltear Bloodfallen",
-   "anime": "Overlord",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89121-N8hzLH4nfWna.png"
-  },
-  {
    "nombre": "Jibril",
    "anime": "No Game, No Life",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b87887-3QKmvQM5LTwY.png"
+  },
+  {
+   "nombre": "Shalltear Bloodfallen",
+   "anime": "Overlord",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89121-N8hzLH4nfWna.png"
   },
   {
    "nombre": "Delta",
@@ -263,14 +263,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b206604-kMvs5P9cXJLK.png"
   },
   {
-   "nombre": "Juvia Lockser",
-   "anime": "Fairy Tail",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b9719-xh4xqTV6byNl.png"
-  },
-  {
    "nombre": "Rika Kawai",
    "anime": "WONDER EGG PRIORITY",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b199890-9WY1MIjTsqkc.jpg"
+  },
+  {
+   "nombre": "Juvia Lockser",
+   "anime": "Fairy Tail",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b9719-xh4xqTV6byNl.png"
   },
   {
    "nombre": "Shion",
@@ -293,24 +293,24 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b120652-YxrBBPbmJno2.png"
   },
   {
-   "nombre": "Rory Mercury",
-   "anime": "Gate",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/89029-dkTeY6564JNP.png"
-  },
-  {
    "nombre": "Eugeo",
    "anime": "Sword Art Online: Alicization",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b70899-TwMq5mtH5ifc.jpg"
   },
   {
-   "nombre": "Otto Suwen",
-   "anime": "Re:ZERO -Starting Life in Another World-",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b124110-Gfr3IYI6FwqE.jpg"
+   "nombre": "Rory Mercury",
+   "anime": "Gate",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/89029-dkTeY6564JNP.png"
   },
   {
    "nombre": "Satan Jacob",
    "anime": "The Devil is a Part-Timer!",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b70733-d564H7iUj7Y2.png"
+  },
+  {
+   "nombre": "Otto Suwen",
+   "anime": "Re:ZERO -Starting Life in Another World-",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b124110-Gfr3IYI6FwqE.jpg"
   },
   {
    "nombre": "Veldora Tempest",
@@ -353,11 +353,6 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b126828-nZDnMK4Bw7f9.png"
   },
   {
-   "nombre": "Reinhard van Astrea",
-   "anime": "Re:ZERO -Starting Life in Another World-",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88577-nrwzPBVwqAfO.png"
-  },
-  {
    "nombre": "Chihiro Ogino",
    "anime": "Spirited Away",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b384-AoWCsQyG0WI7.png"
@@ -366,6 +361,11 @@
    "nombre": "Kaonashi",
    "anime": "Spirited Away",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b8298-ATUVKng0oyHR.png"
+  },
+  {
+   "nombre": "Reinhard van Astrea",
+   "anime": "Re:ZERO -Starting Life in Another World-",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88577-nrwzPBVwqAfO.png"
   },
   {
    "nombre": "Ruijerd Superdia",
@@ -388,6 +388,11 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b64523-LPeAiw8Yx517.jpg"
   },
   {
+   "nombre": "Quetzalcoatl",
+   "anime": "Miss Kobayashi's Dragon Maid",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b120975-oOyfRbMSpSpy.png"
+  },
+  {
    "nombre": "Schwi Dola",
    "anime": "No Game, No Life Zero",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b123690-dqDSiX7eEypZ.png"
@@ -396,11 +401,6 @@
    "nombre": "Felix Argyle",
    "anime": "Re:ZERO -Starting Life in Another World-",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b90184-o1ZFF6osCZX7.png"
-  },
-  {
-   "nombre": "Quetzalcoatl",
-   "anime": "Miss Kobayashi's Dragon Maid",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b120975-oOyfRbMSpSpy.png"
   },
   {
    "nombre": "Kaede Honjou",
@@ -418,14 +418,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b16893-l9HhHQ8j09H5.jpg"
   },
   {
-   "nombre": "Garfiel Tinsel",
-   "anime": "Re:ZERO -Starting Life in Another World- Season 2",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b133847-8I2Pjoz232vS.png"
-  },
-  {
    "nombre": "Momoe Sawaki",
    "anime": "WONDER EGG PRIORITY",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b199891-YNqLCCE8VAHW.png"
+  },
+  {
+   "nombre": "Garfiel Tinsel",
+   "anime": "Re:ZERO -Starting Life in Another World- Season 2",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b133847-8I2Pjoz232vS.png"
   },
   {
    "nombre": "Arche Eeb Rile Furt",
@@ -458,14 +458,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b70735-DmmbHRLKpS0E.png"
   },
   {
-   "nombre": "Souei",
-   "anime": "That Time I Got Reincarnated as a Slime Season 2",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b128039-cce4njbCcb2M.png"
-  },
-  {
    "nombre": "Puck",
    "anime": "Re:ZERO -Starting Life in Another World- Season 2",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b90187-xJXlD84KXl3t.jpg"
+  },
+  {
+   "nombre": "Souei",
+   "anime": "That Time I Got Reincarnated as a Slime Season 2",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b128039-cce4njbCcb2M.png"
   },
   {
    "nombre": "Akatsuki",
@@ -478,24 +478,19 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b81367-nE2CB4jLVPeu.png"
   },
   {
-   "nombre": "Beta",
-   "anime": "The Eminence in Shadow",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b162247-R6OrAuT1FwL4.png"
-  },
-  {
    "nombre": "Neiru Aonuma",
    "anime": "WONDER EGG PRIORITY",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b199893-KpWnNBLyKHaw.png"
   },
   {
+   "nombre": "Beta",
+   "anime": "The Eminence in Shadow",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b162247-R6OrAuT1FwL4.png"
+  },
+  {
    "nombre": "Ranga",
    "anime": "That Time I Got Reincarnated as a Slime Season 2",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b128035-7r8BX1tt8BKg.png"
-  },
-  {
-   "nombre": "Seiya Ryuguin",
-   "anime": "Cautious Hero: The Hero Is Overpowered but Overly Cautious",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b141625-oYFYH78dmAkz.png"
   },
   {
    "nombre": "Ghislaine Dedoldia",
@@ -508,6 +503,16 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89155-yVyhseUF82s9.png"
   },
   {
+   "nombre": "Seiya Ryuguin",
+   "anime": "Cautious Hero: The Hero Is Overpowered but Overly Cautious",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b141625-oYFYH78dmAkz.png"
+  },
+  {
+   "nombre": "Yui",
+   "anime": "Sword Art Online",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b43892-Ig6ZMdUbQDO2.jpg"
+  },
+  {
    "nombre": "Fafnir",
    "anime": "Miss Kobayashi's Dragon Maid",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b120971-7XdpFZNKMBuM.png"
@@ -518,9 +523,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b90183-LWx59kSa5Vjl.png"
   },
   {
-   "nombre": "Yui",
+   "nombre": "Suguha Kirigaya",
    "anime": "Sword Art Online",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b43892-Ig6ZMdUbQDO2.jpg"
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b36831-JfyFU7gPPVmr.png"
   },
   {
    "nombre": "Yuzuru Otonashi",
@@ -528,9 +533,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b24502-TJE8JeOERvj0.jpg"
   },
   {
-   "nombre": "Suguha Kirigaya",
-   "anime": "Sword Art Online",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b36831-JfyFU7gPPVmr.png"
+   "nombre": "Rem Galleu",
+   "anime": "How NOT to Summon a Demon Lord",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b126795-YJDrBD9Rvmiu.png"
   },
   {
    "nombre": "Mio",
@@ -541,11 +546,6 @@
    "nombre": "Paul Greyrat",
    "anime": "Mushoku Tensei: Jobless Reincarnation",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88347-YtQTlChhN50m.png"
-  },
-  {
-   "nombre": "Rem Galleu",
-   "anime": "How NOT to Summon a Demon Lord",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b126795-YJDrBD9Rvmiu.png"
   },
   {
    "nombre": "Narberal Gamma",
@@ -573,14 +573,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b90170-sHsO9ojQDLa3.jpg"
   },
   {
-   "nombre": "Dia",
-   "anime": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b157691-TY88sUXtm1Br.png"
-  },
-  {
    "nombre": "Hideki Hinata",
    "anime": "Angel Beats!",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b24503-aMw9BnXmEVrP.png"
+  },
+  {
+   "nombre": "Dia",
+   "anime": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b157691-TY88sUXtm1Br.png"
   },
   {
    "nombre": "Lucifer",
@@ -593,14 +593,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b187382-NBP6I5OKXHH9.png"
   },
   {
-   "nombre": "Ristarte",
-   "anime": "Cautious Hero: The Hero Is Overpowered but Overly Cautious",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b141624-gTy9Jhhc9UAk.png"
-  },
-  {
    "nombre": "Satella",
    "anime": "Re:ZERO -Starting Life in Another World- Season 2",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/127242-UVgHhBEnLAJn.png"
+  },
+  {
+   "nombre": "Ristarte",
+   "anime": "Cautious Hero: The Hero Is Overpowered but Overly Cautious",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b141624-gTy9Jhhc9UAk.png"
   },
   {
    "nombre": "Priscilla Barielle",
@@ -608,9 +608,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b90186-yr2PT4gI2qa3.png"
   },
   {
-   "nombre": "Luminous Valentine",
-   "anime": "That Time I Got Reincarnated as a Slime Season 2 Part 2",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b131037-yhL267K48BA4.png"
+   "nombre": "Alciel",
+   "anime": "The Devil is a Part-Timer!",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b70737-lDeBmECttJCK.png"
   },
   {
    "nombre": "Chomusuke",
@@ -618,9 +618,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b120654-9yWTm8QyQy0O.jpg"
   },
   {
-   "nombre": "Alciel",
-   "anime": "The Devil is a Part-Timer!",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b70737-lDeBmECttJCK.png"
+   "nombre": "Luminous Valentine",
+   "anime": "That Time I Got Reincarnated as a Slime Season 2 Part 2",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b131037-yhL267K48BA4.png"
   },
   {
    "nombre": "Lugh Tuatha Dé",
@@ -648,9 +648,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b132850-MQx1CPfMYGPC.png"
   },
   {
-   "nombre": "Tio Klarus",
-   "anime": "Arifureta: From Commonplace to World's Strongest",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b132852-BDazhNHpH8ZA.png"
+   "nombre": "Viktoriya Serebryakov",
+   "anime": "Saga of Tanya the Evil",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b121057-xoaUSV1sO1CM.jpg"
   },
   {
    "nombre": "Shera L Greenwood",
@@ -658,9 +658,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b126791-9AfKK44xRloo.png"
   },
   {
-   "nombre": "Viktoriya Serebryakov",
-   "anime": "Saga of Tanya the Evil",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b121057-xoaUSV1sO1CM.jpg"
+   "nombre": "Tio Klarus",
+   "anime": "Arifureta: From Commonplace to World's Strongest",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b132852-BDazhNHpH8ZA.png"
   },
   {
    "nombre": "Diablo",
@@ -708,14 +708,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b70739-rJpfVU2YH5nS.png"
   },
   {
-   "nombre": "Aurora",
-   "anime": "The Eminence in Shadow",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b215409-Y1Ti42451ivg.png"
-  },
-  {
    "nombre": "Riku Dola",
    "anime": "No Game, No Life Zero",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b123691-veqBVhK2NhGn.png"
+  },
+  {
+   "nombre": "Aurora",
+   "anime": "The Eminence in Shadow",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b215409-Y1Ti42451ivg.png"
   },
   {
    "nombre": "Frederica Baumann",
@@ -733,6 +733,11 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89129-2Qrm5TnoKYct.png"
   },
   {
+   "nombre": "Rika Shinozaki",
+   "anime": "Sword Art Online",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b43906-15QwTm2ZFDse.png"
+  },
+  {
    "nombre": "Lupusregina Beta",
    "anime": "Overlord",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/126870-DKc1B7cvoUu7.jpg"
@@ -746,11 +751,6 @@
    "nombre": "Daikenja",
    "anime": "That Time I Got Reincarnated as a Slime Season 2",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b129347-m1xftx27rHwl.jpg"
-  },
-  {
-   "nombre": "Rika Shinozaki",
-   "anime": "Sword Art Online",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b43906-15QwTm2ZFDse.png"
   }
  ]
 }

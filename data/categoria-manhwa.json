@@ -73,14 +73,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b159849-p0Szb7KzD2DD.png"
   },
   {
-   "nombre": "Penelope Eckhart",
-   "anime": "Villains Are Destined to Die",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b169632-YCq6ateRLXbM.png"
-  },
-  {
    "nombre": "Dae-Wi Han",
    "anime": "The God of High School",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b143291-E0gdqrvHUWiP.png"
+  },
+  {
+   "nombre": "Penelope Eckhart",
+   "anime": "Villains Are Destined to Die",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b169632-YCq6ateRLXbM.png"
   },
   {
    "nombre": "Athanasia de Alger Obelia",
@@ -133,14 +133,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b48967-JZb8UWYqYKFP.jpg"
   },
   {
-   "nombre": "Yu-Bin Hong",
-   "anime": "Wind Breaker",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b137281-IMQXieFJ5KBr.png"
-  },
-  {
    "nombre": "Mi-Ra Yu",
    "anime": "The God of High School",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b153293-qepIpM9aw3nw.png"
+  },
+  {
+   "nombre": "Yu-Bin Hong",
+   "anime": "Wind Breaker",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b137281-IMQXieFJ5KBr.png"
   },
   {
    "nombre": "Yu",
@@ -158,19 +158,24 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b135467-AyW5hucXmmea.jpg"
   },
   {
-   "nombre": "Callisto Regulus",
-   "anime": "Villains Are Destined to Die",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b169636-SpY8Kw9K5sjx.png"
-  },
-  {
    "nombre": "Esil Radiru",
    "anime": "Solo Leveling",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b164675-ZrAxmOOwGSa6.png"
   },
   {
+   "nombre": "Callisto Regulus",
+   "anime": "Villains Are Destined to Die",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b169636-SpY8Kw9K5sjx.png"
+  },
+  {
    "nombre": "Mu-Won Jin",
    "anime": "The Legend of the Northern Blade",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b188800-Ak9ufC5L3rU0.png"
+  },
+  {
+   "nombre": "Eun-Tae Lee",
+   "anime": "Lookism",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b140382-xGPRVRMFyRJp.png"
   },
   {
    "nombre": "Urek Mazino",
@@ -181,11 +186,6 @@
    "nombre": "Cheong-Myeong",
    "anime": "Return of the Blossoming Blade",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b270715-ZEDoSMIA6xPK.png"
-  },
-  {
-   "nombre": "Eun-Tae Lee",
-   "anime": "Lookism",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b140382-xGPRVRMFyRJp.png"
   },
   {
    "nombre": "Raviel Ivansia",
@@ -343,6 +343,11 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b282566-k1qoh9xKrSr9.png"
   },
   {
+   "nombre": "Yeong-U Sin",
+   "anime": "Overgeared",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b181138-x6TUq6eHkRkN.png"
+  },
+  {
    "nombre": "Azest Kingscrown",
    "anime": "A Returner's Magic Should Be Special",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b141154-EZh6Auf1rv50.png"
@@ -361,11 +366,6 @@
    "nombre": "Yeo-Un Cheon",
    "anime": "Nano Machine",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b267544-Rij5JmLpbnQa.png"
-  },
-  {
-   "nombre": "Yeong-U Sin",
-   "anime": "Overgeared",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b181138-x6TUq6eHkRkN.png"
   },
   {
    "nombre": "Yeon-U Cha",

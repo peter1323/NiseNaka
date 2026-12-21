@@ -23,14 +23,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89334-OPj1hCzvrt7X.png"
   },
   {
-   "nombre": "Makima",
-   "anime": "Chainsaw Man",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b137080-UHcynYNjb5ZU.png"
-  },
-  {
    "nombre": "Itachi Uchiha",
    "anime": "Naruto",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b14-9Kb1E5oel1ke.png"
+  },
+  {
+   "nombre": "Makima",
+   "anime": "Chainsaw Man",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b137080-UHcynYNjb5ZU.png"
   },
   {
    "nombre": "Kakashi Hatake",
@@ -58,14 +58,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b80-26EhwSsSqQ50.png"
   },
   {
-   "nombre": "Shigeo Kageyama",
-   "anime": "Mob Psycho 100",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89616-dXmdOc7L6SDi.png"
-  },
-  {
    "nombre": "Power",
    "anime": "Chainsaw Man",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b137079-6yLEUYR3bmpr.png"
+  },
+  {
+   "nombre": "Shigeo Kageyama",
+   "anime": "Mob Psycho 100",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89616-dXmdOc7L6SDi.png"
   },
   {
    "nombre": "Naruto Uzumaki",
@@ -78,14 +78,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b126071-BTNEc1nRIv68.png"
   },
   {
-   "nombre": "Sakura Matou",
-   "anime": "Fate/Zero",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b500-NQrLbnBr1sDv.png"
-  },
-  {
    "nombre": "Megumi Fushiguro",
    "anime": "JUJUTSU KAISEN",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b126635-L0y3I92JSUkN.png"
+  },
+  {
+   "nombre": "Sakura Matou",
+   "anime": "Fate/Zero",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b500-NQrLbnBr1sDv.png"
   },
   {
    "nombre": "Joseph Joestar",
@@ -103,24 +103,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b73935-ON5d0mAcrItd.jpg"
   },
   {
+   "nombre": "Nezuko Kamado",
+   "anime": "Demon Slayer: Kimetsu no Yaiba",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b127518-NRlq1CQ1v1ro.png"
+  },
+  {
    "nombre": "Kusuo Saiki",
    "anime": "The Disastrous Life of Saiki K.",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b90107-ZULW5HlPX1uU.png"
-  },
-  {
-   "nombre": "Ichigo Kurosaki",
-   "anime": "Bleach",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b5-a7bkJgjhhigE.png"
-  },
-  {
-   "nombre": "Hitagi Senjougahara",
-   "anime": "Bakemonogatari",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b22037-sY7GWSKYr2Nl.jpg"
-  },
-  {
-   "nombre": "Aki Hayakawa",
-   "anime": "Chainsaw Man",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b137081-TSrUR3mUJL6r.png"
   },
   {
    "nombre": "Inosuke Hashibira",
@@ -128,9 +118,19 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/n129130-SJC0Kn1DU39E.jpg"
   },
   {
-   "nombre": "Nezuko Kamado",
-   "anime": "Demon Slayer: Kimetsu no Yaiba",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b127518-NRlq1CQ1v1ro.png"
+   "nombre": "Ichigo Kurosaki",
+   "anime": "Bleach",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b5-a7bkJgjhhigE.png"
+  },
+  {
+   "nombre": "Aki Hayakawa",
+   "anime": "Chainsaw Man",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b137081-TSrUR3mUJL6r.png"
+  },
+  {
+   "nombre": "Hitagi Senjougahara",
+   "anime": "Bakemonogatari",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b22037-sY7GWSKYr2Nl.jpg"
   },
   {
    "nombre": "Yor Forger",
@@ -143,11 +143,6 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b4003-gWDSEGbeOAll.png"
   },
   {
-   "nombre": "Shinobu Oshino",
-   "anime": "Bakemonogatari",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b23602-Z4MDNYcoAWZu.png"
-  },
-  {
    "nombre": "Zenitsu Agatsuma",
    "anime": "Demon Slayer: Kimetsu no Yaiba",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b129131-FZrQ7lSlxmEr.png"
@@ -156,6 +151,11 @@
    "nombre": "Kento Nanami",
    "anime": "JUJUTSU KAISEN",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b133704-8wLTGjc234q2.png"
+  },
+  {
+   "nombre": "Shinobu Oshino",
+   "anime": "Bakemonogatari",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b23602-Z4MDNYcoAWZu.png"
   },
   {
    "nombre": "Sasuke Uchiha",
@@ -183,6 +183,11 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b84677-PFmohzIXD1ud.png"
   },
   {
+   "nombre": "Giyuu Tomioka",
+   "anime": "Demon Slayer: Kimetsu no Yaiba",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b130050-qsLThJs5VIbz.png"
+  },
+  {
    "nombre": "Rin Toosaka",
    "anime": "Fate/Zero",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b498-lwawtSpLyATL.png"
@@ -193,9 +198,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b22036-Ed3CjwPlDLp4.png"
   },
   {
-   "nombre": "Giyuu Tomioka",
-   "anime": "Demon Slayer: Kimetsu no Yaiba",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b130050-qsLThJs5VIbz.png"
+   "nombre": "Sukuna",
+   "anime": "JUJUTSU KAISEN",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b133701-rCQuDpHr3UZL.png"
   },
   {
    "nombre": "Artoria Pendragon",
@@ -203,19 +208,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b497-Yg5pNmC8kxzs.png"
   },
   {
-   "nombre": "Sukuna",
-   "anime": "JUJUTSU KAISEN",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b133701-rCQuDpHr3UZL.png"
+   "nombre": "Yuuta Okkotsu",
+   "anime": "JUJUTSU KAISEN Season 2",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b129571-GHJk7gviHOOw.jpg"
   },
   {
    "nombre": "Kana Arima",
    "anime": "OSHI NO KO",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b188783-77orwP7vNuNg.png"
-  },
-  {
-   "nombre": "Yuuta Okkotsu",
-   "anime": "JUJUTSU KAISEN Season 2",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b129571-GHJk7gviHOOw.jpg"
   },
   {
    "nombre": "Kyoujurou Rengoku",
@@ -273,14 +273,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b2007-QaesJlIZDifj.jpg"
   },
   {
-   "nombre": "Kisuke Urahara",
-   "anime": "Bleach",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b210-mw01NrQfRjzT.png"
-  },
-  {
    "nombre": "Touka Kirishima",
    "anime": "Tokyo Ghoul",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b87277-oUaqrI1iBzu6.png"
+  },
+  {
+   "nombre": "Kisuke Urahara",
+   "anime": "Bleach",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b210-mw01NrQfRjzT.png"
   },
   {
    "nombre": "Suguru Getou",
@@ -303,6 +303,11 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b162722-btzdghBizxKS.jpg"
   },
   {
+   "nombre": "Ban",
+   "anime": "The Seven Deadly Sins",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b77605-NrjhQwZwgJ3l.png"
+  },
+  {
    "nombre": "Gaara",
    "anime": "Naruto",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1662-4E5J0LX9jZKZ.png"
@@ -313,34 +318,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b2514-hnE6LEdqm7Su.png"
   },
   {
-   "nombre": "Ban",
-   "anime": "The Seven Deadly Sins",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b77605-NrjhQwZwgJ3l.png"
-  },
-  {
    "nombre": "Rukia Kuchiki",
    "anime": "Bleach",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b6-25WoBeWMZXBc.png"
   },
   {
-   "nombre": "Momo Ayase",
-   "anime": "DAN DA DAN",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b222594-24Jn7qlI5spH.png"
-  },
-  {
    "nombre": "Juuzou Suzuya",
    "anime": "Tokyo Ghoul",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88412-sIOJUnIkyFRe.png"
-  },
-  {
-   "nombre": "Ranpo Edogawa",
-   "anime": "Bungo Stray Dogs",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89201-K0X5HNq88Oub.png"
-  },
-  {
-   "nombre": "Aoi Toudou",
-   "anime": "JUJUTSU KAISEN Season 2",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b137975-6TH7PiLWJaqy.png"
   },
   {
    "nombre": "Ryuk",
@@ -353,14 +338,34 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b835-CiZa8y2z2gCz.png"
   },
   {
-   "nombre": "Sousuke Aizen",
-   "anime": "Bleach",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1086-qR9218BjZTC0.png"
+   "nombre": "Momo Ayase",
+   "anime": "DAN DA DAN",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b222594-24Jn7qlI5spH.png"
+  },
+  {
+   "nombre": "Aoi Toudou",
+   "anime": "JUJUTSU KAISEN Season 2",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b137975-6TH7PiLWJaqy.png"
+  },
+  {
+   "nombre": "Ranpo Edogawa",
+   "anime": "Bungo Stray Dogs",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89201-K0X5HNq88Oub.png"
   },
   {
    "nombre": "Yoruichi Shihouin",
    "anime": "Bleach",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b908-JSYUkJLCw1f0.png"
+  },
+  {
+   "nombre": "Sousuke Aizen",
+   "anime": "Bleach",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1086-qR9218BjZTC0.png"
+  },
+  {
+   "nombre": "Nagisa Shiota",
+   "anime": "Assassination Classroom",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b65645-nWH4mBMW5lYw.png"
   },
   {
    "nombre": "Chifuyu Matsuno",
@@ -373,9 +378,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b145345-zyirrSsKIDCb.png"
   },
   {
-   "nombre": "Nagisa Shiota",
-   "anime": "Assassination Classroom",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b65645-nWH4mBMW5lYw.png"
+   "nombre": "Chuuya Nakahara",
+   "anime": "Bungo Stray Dogs",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89853-06qMPkrGlgP1.png"
   },
   {
    "nombre": "Kiritsugu Emiya",
@@ -383,14 +388,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b10010-fNspzan5MzNk.png"
   },
   {
-   "nombre": "Chuuya Nakahara",
-   "anime": "Bungo Stray Dogs",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89853-06qMPkrGlgP1.png"
-  },
-  {
-   "nombre": "Benimaru Shinmon",
-   "anime": "Fire Force",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b130848-AuuIm6GR8ody.jpg"
+   "nombre": "Death the Kid",
+   "anime": "Soul Eater",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b8455-0Ztel4ew5bNd.png"
   },
   {
    "nombre": "Jiraiya",
@@ -398,9 +398,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b2423-RO5MyoXSA9OL.png"
   },
   {
-   "nombre": "Death the Kid",
-   "anime": "Soul Eater",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b8455-0Ztel4ew5bNd.png"
+   "nombre": "Benimaru Shinmon",
+   "anime": "Fire Force",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b130848-AuuIm6GR8ody.jpg"
   },
   {
    "nombre": "Mitsuri Kanroji",
@@ -408,19 +408,19 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b136072-xVwyRUKdpybi.png"
   },
   {
-   "nombre": "Akane Kurokawa",
-   "anime": "OSHI NO KO",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b203384-YuSppFDMw2wn.png"
-  },
-  {
    "nombre": "Genos",
    "anime": "One-Punch Man",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b73979-tVi9maPID881.jpg"
   },
   {
-   "nombre": "Ai Hoshino",
+   "nombre": "Chousou",
+   "anime": "JUJUTSU KAISEN Season 2",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b157116-2jYQf3y8NeTZ.png"
+  },
+  {
+   "nombre": "Akane Kurokawa",
    "anime": "OSHI NO KO",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b172759-cccVhJ2fQA92.png"
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b203384-YuSppFDMw2wn.png"
   },
   {
    "nombre": "Garou",
@@ -428,9 +428,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89277-xBGb4B5YISXg.png"
   },
   {
-   "nombre": "Chousou",
-   "anime": "JUJUTSU KAISEN Season 2",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b157116-2jYQf3y8NeTZ.png"
+   "nombre": "Ai Hoshino",
+   "anime": "OSHI NO KO",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b172759-cccVhJ2fQA92.png"
   },
   {
    "nombre": "Hyakkimaru",
@@ -448,6 +448,11 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b909-slhoFBon7oiH.jpg"
   },
   {
+   "nombre": "Yuno Gasai",
+   "anime": "The Future Diary",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b4963-7ZMcCtXW5hkY.png"
+  },
+  {
    "nombre": "Aira Shiratori",
    "anime": "DAN DA DAN",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b245466-rd5I5mchZ3bv.png"
@@ -458,19 +463,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1555-Q41GLTV3FvYF.png"
   },
   {
-   "nombre": "Yuno Gasai",
-   "anime": "The Future Diary",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b4963-7ZMcCtXW5hkY.png"
-  },
-  {
    "nombre": "Iris",
    "anime": "Fire Force",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/n130716-5564jUgQxK9a.png"
-  },
-  {
-   "nombre": "Shinra Kusakabe",
-   "anime": "Fire Force",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/n120462-oSWdz2MhkbDE.png"
   },
   {
    "nombre": "Shun Kaidou",
@@ -478,14 +473,19 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b90112-KVRcvbKBKLxY.png"
   },
   {
-   "nombre": "Aquamarine Hoshino",
-   "anime": "OSHI NO KO",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b183885-HOmw8CqcJdv3.jpg"
-  },
-  {
    "nombre": "Rin Okumura",
    "anime": "Blue Exorcist",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b24482-E6087V4uAVqL.jpg"
+  },
+  {
+   "nombre": "Shinra Kusakabe",
+   "anime": "Fire Force",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/n120462-oSWdz2MhkbDE.png"
+  },
+  {
+   "nombre": "Aquamarine Hoshino",
+   "anime": "OSHI NO KO",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b183885-HOmw8CqcJdv3.jpg"
   },
   {
    "nombre": "Nao Tomori",
@@ -498,14 +498,19 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b3180-ITMGBLWNBOgV.png"
   },
   {
+   "nombre": "Pochita",
+   "anime": "Chainsaw Man",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b170266-bBXPkNJnd3mg.png"
+  },
+  {
    "nombre": "Gabimaru",
    "anime": "Hell’s Paradise",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b137260-xmSis8FmwhEE.png"
   },
   {
-   "nombre": "Pochita",
-   "anime": "Chainsaw Man",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b170266-bBXPkNJnd3mg.png"
+   "nombre": "Rio Futaba",
+   "anime": "Rascal Does Not Dream of Bunny Girl Senpai",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b127633-FcCwWK5sQRhK.png"
   },
   {
    "nombre": "Rock Lee",
@@ -518,11 +523,6 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b144594-0dbO1NSYeZ12.png"
   },
   {
-   "nombre": "Rio Futaba",
-   "anime": "Rascal Does Not Dream of Bunny Girl Senpai",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b127633-FcCwWK5sQRhK.png"
-  },
-  {
    "nombre": "Kanao Tsuyuri",
    "anime": "Demon Slayer: Kimetsu no Yaiba Entertainment District Arc",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b139038-OcOoDUyLEsRn.png"
@@ -533,14 +533,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b136069-6PLglx4tETUX.png"
   },
   {
-   "nombre": "Arthur Boyle",
-   "anime": "Fire Force",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/n130715-IYNBAHBQa14y.png"
-  },
-  {
    "nombre": "Noriaki Kakyouin",
    "anime": "JoJo's Bizarre Adventure: Stardust Crusaders",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/8945-gyPfrVpCb5CF.jpg"
+  },
+  {
+   "nombre": "Maka Albarn",
+   "anime": "Soul Eater",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b8439-5TIyWlfClnMs.png"
   },
   {
    "nombre": "Ryuunosuke Akutagawa",
@@ -548,9 +548,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89199-h8tHKG8vKPNZ.png"
   },
   {
-   "nombre": "Maka Albarn",
-   "anime": "Soul Eater",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b8439-5TIyWlfClnMs.png"
+   "nombre": "Arthur Boyle",
+   "anime": "Fire Force",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/n130715-IYNBAHBQa14y.png"
+  },
+  {
+   "nombre": "Akira Fudou",
+   "anime": "Devilman Crybaby",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b2456-rTjIXMLPHTu2.jpg"
   },
   {
    "nombre": "Nadeko Sengoku",
@@ -563,14 +568,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b53901-HnRKSoHMG5Vg.png"
   },
   {
-   "nombre": "Akira Fudou",
-   "anime": "Devilman Crybaby",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b2456-rTjIXMLPHTu2.jpg"
-  },
-  {
-   "nombre": "Mayoi Hachikuji",
-   "anime": "Bakemonogatari",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b22052-beyfl4AyMGhn.png"
+   "nombre": "Mitsuha Miyamizu",
+   "anime": "Your Name.",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b121514-MGI7JRluscpz.png"
   },
   {
    "nombre": "Jean-Pierre Polnareff",
@@ -583,24 +583,24 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b222593-qBqUvpodooAI.png"
   },
   {
+   "nombre": "Mayoi Hachikuji",
+   "anime": "Bakemonogatari",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b22052-beyfl4AyMGhn.png"
+  },
+  {
    "nombre": "Tenshi no Akuma",
    "anime": "Chainsaw Man",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b152231-xNV2YsTRzEcS.png"
   },
   {
-   "nombre": "Ulquiorra Cifer",
-   "anime": "Bleach",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1081-xLTqHfLL2I2W.png"
-  },
-  {
-   "nombre": "Mitsuha Miyamizu",
-   "anime": "Your Name.",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b121514-MGI7JRluscpz.png"
-  },
-  {
    "nombre": "Meliodas",
    "anime": "The Seven Deadly Sins",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b72921-XDHNd1wflN6P.png"
+  },
+  {
+   "nombre": "Ulquiorra Cifer",
+   "anime": "Bleach",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1081-xLTqHfLL2I2W.png"
   },
   {
    "nombre": "Fubuki",
@@ -638,6 +638,11 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/22054-n6Jsvp80bUhD.jpg"
   },
   {
+   "nombre": "Soul Eater Evans",
+   "anime": "Soul Eater",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b8456-GtNbISpXhkvd.png"
+  },
+  {
    "nombre": "Ruby Hoshino",
    "anime": "OSHI NO KO",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b183884-iyo3BmTuhJ0l.jpg"
@@ -648,9 +653,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b81853-CY99xwoziDG4.png"
   },
   {
-   "nombre": "Soul Eater Evans",
+   "nombre": "Crona",
    "anime": "Soul Eater",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b8456-GtNbISpXhkvd.png"
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b11919-a7TkrWsP3H1Z.png"
   },
   {
    "nombre": "Yuri Nakamura",
@@ -661,11 +666,6 @@
    "nombre": "Maki Oze",
    "anime": "Fire Force",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b130713-TgLx8rgtGpXV.png"
-  },
-  {
-   "nombre": "Crona",
-   "anime": "Soul Eater",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b11919-a7TkrWsP3H1Z.png"
   },
   {
    "nombre": "Ryou Asuka",
@@ -703,19 +703,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b127613-LBtFkMJfUWpg.png"
   },
   {
-   "nombre": "Sagiri",
-   "anime": "Hell’s Paradise",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b137263-I2krXFEFOHjL.png"
-  },
-  {
    "nombre": "Hiyori Iki",
    "anime": "Noragami",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b84679-GdMxvYy36M9H.png"
   },
   {
-   "nombre": "Takashi Mitsuya",
-   "anime": "Tokyo Revengers",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b167841-Pp08TBnzGhK4.jpg"
+   "nombre": "Sagiri",
+   "anime": "Hell’s Paradise",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b137263-I2krXFEFOHjL.png"
   },
   {
    "nombre": "Jonathan Joestar",
@@ -723,9 +718,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b8087-GTrObHQvujB5.png"
   },
   {
-   "nombre": "Tomoe Koga",
-   "anime": "Rascal Does Not Dream of Bunny Girl Senpai",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b127840-z2LUox2R2Ivg.jpg"
+   "nombre": "Takashi Mitsuya",
+   "anime": "Tokyo Revengers",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b167841-Pp08TBnzGhK4.jpg"
   },
   {
    "nombre": "Yuu Otosaka",
@@ -733,14 +728,19 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88950-0ER2ke5pswxq.png"
   },
   {
+   "nombre": "Tomoe Koga",
+   "anime": "Rascal Does Not Dream of Bunny Girl Senpai",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b127840-z2LUox2R2Ivg.jpg"
+  },
+  {
    "nombre": "Illyasviel von Einzbern",
    "anime": "Fate/Zero",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b503-SmS87yq6l2tD.png"
   },
   {
-   "nombre": "Ekubo",
-   "anime": "Mob Psycho 100",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89617-HHZ1kziYxc0q.png"
+   "nombre": "Yukine",
+   "anime": "Noragami",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b84681-vFMPNxeDkoqt.png"
   },
   {
    "nombre": "Tobi",
@@ -748,9 +748,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b3149-j6cl8A9yup51.png"
   },
   {
-   "nombre": "Yukine",
-   "anime": "Noragami",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b84681-vFMPNxeDkoqt.png"
+   "nombre": "Ekubo",
+   "anime": "Mob Psycho 100",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89617-HHZ1kziYxc0q.png"
   }
  ]
 }

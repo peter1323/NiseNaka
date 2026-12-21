@@ -108,6 +108,16 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b305-6lisPmHtCnLT.png"
   },
   {
+   "nombre": "Nezuko Kamado",
+   "anime": "Demon Slayer: Kimetsu no Yaiba",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b127518-NRlq1CQ1v1ro.png"
+  },
+  {
+   "nombre": "Inosuke Hashibira",
+   "anime": "Demon Slayer: Kimetsu no Yaiba",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/n129130-SJC0Kn1DU39E.jpg"
+  },
+  {
    "nombre": "Jin-U Seong",
    "anime": "Solo Leveling",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b129928-BCEjVaP0AQSw.png"
@@ -118,24 +128,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b61-ywXUyyocEEqt.png"
   },
   {
-   "nombre": "Inosuke Hashibira",
-   "anime": "Demon Slayer: Kimetsu no Yaiba",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/n129130-SJC0Kn1DU39E.jpg"
+   "nombre": "Armin Arlert",
+   "anime": "Attack on Titan",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b46494-g7xYYuBtYPnO.png"
   },
   {
    "nombre": "Roy Mustang",
    "anime": "Fullmetal Alchemist: Brotherhood",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b68-moBLY2WO2am3.png"
-  },
-  {
-   "nombre": "Nezuko Kamado",
-   "anime": "Demon Slayer: Kimetsu no Yaiba",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b127518-NRlq1CQ1v1ro.png"
-  },
-  {
-   "nombre": "Armin Arlert",
-   "anime": "Attack on Titan",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b46494-g7xYYuBtYPnO.png"
   },
   {
    "nombre": "Hisoka Morow",
@@ -153,19 +153,24 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b129131-FZrQ7lSlxmEr.png"
   },
   {
-   "nombre": "Rimuru Tempest",
-   "anime": "That Time I Got Reincarnated as a Slime",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b123962-eL9yGV0NLMF7.png"
-  },
-  {
    "nombre": "Sasuke Uchiha",
    "anime": "Naruto",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b13-SISLEw1oAD7a.png"
   },
   {
+   "nombre": "Rimuru Tempest",
+   "anime": "That Time I Got Reincarnated as a Slime",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b123962-eL9yGV0NLMF7.png"
+  },
+  {
    "nombre": "Erwin Smith",
    "anime": "Attack on Titan",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b46496-Mu86MENd5wNB.png"
+  },
+  {
+   "nombre": "Giyuu Tomioka",
+   "anime": "Demon Slayer: Kimetsu no Yaiba",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b130050-qsLThJs5VIbz.png"
   },
   {
    "nombre": "Rin Toosaka",
@@ -178,24 +183,19 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b38005-T3NR8p2f021x.jpg"
   },
   {
-   "nombre": "Giyuu Tomioka",
-   "anime": "Demon Slayer: Kimetsu no Yaiba",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b130050-qsLThJs5VIbz.png"
-  },
-  {
    "nombre": "Artoria Pendragon",
    "anime": "Fate/Zero",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b497-Yg5pNmC8kxzs.png"
   },
   {
-   "nombre": "Roxy Migurdia",
-   "anime": "Mushoku Tensei: Jobless Reincarnation",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88350-QU1iwgZ887U8.png"
-  },
-  {
    "nombre": "Kyoujurou Rengoku",
    "anime": "Demon Slayer: Kimetsu no Yaiba",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b129133-VlTPowwt68rJ.png"
+  },
+  {
+   "nombre": "Roxy Migurdia",
+   "anime": "Mushoku Tensei: Jobless Reincarnation",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88350-QU1iwgZ887U8.png"
   },
   {
    "nombre": "Yami Sukehiro",
@@ -208,14 +208,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b13767-U604OJN9dxCn.jpg"
   },
   {
-   "nombre": "Nami",
-   "anime": "ONE PIECE",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b723-vp5hPptgnNEC.png"
-  },
-  {
    "nombre": "Asuna Yuuki",
    "anime": "Sword Art Online",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b36828-j5ib0adAzGMx.png"
+  },
+  {
+   "nombre": "Nami",
+   "anime": "ONE PIECE",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b723-vp5hPptgnNEC.png"
   },
   {
    "nombre": "Ray",
@@ -238,6 +238,11 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b125659-O37MZQWibV7g.png"
   },
   {
+   "nombre": "Shinobu Kochou",
+   "anime": "Demon Slayer: Kimetsu no Yaiba",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b136070-MC9LLxJsHyHE.png"
+  },
+  {
    "nombre": "Kazuma Satou",
    "anime": "KONOSUBA -God's blessing on this wonderful world!",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89364-7Th8Tv1XKJtt.png"
@@ -248,19 +253,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b23277-EYmIxzL64Mji.png"
   },
   {
-   "nombre": "Shinobu Kochou",
-   "anime": "Demon Slayer: Kimetsu no Yaiba",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b136070-MC9LLxJsHyHE.png"
+   "nombre": "Kazuto Kirigaya",
+   "anime": "Sword Art Online",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b36765-BnLbXg0Tzzh9.png"
   },
   {
    "nombre": "Ace Portgas",
    "anime": "ONE PIECE",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b2072-Lc6jEdsueJUK.jpg"
-  },
-  {
-   "nombre": "Kazuto Kirigaya",
-   "anime": "Sword Art Online",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b36765-BnLbXg0Tzzh9.png"
   },
   {
    "nombre": "Fern",
@@ -273,6 +273,11 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b309-H64NhbJ2ywIQ.jpg"
   },
   {
+   "nombre": "Howl",
+   "anime": "Howl‘s Moving Castle",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b507-g9yz1GTLtPla.jpg"
+  },
+  {
    "nombre": "Shikamaru Nara",
    "anime": "Naruto",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b2007-QaesJlIZDifj.jpg"
@@ -281,11 +286,6 @@
    "nombre": "Rudeus Greyrat",
    "anime": "Mushoku Tensei: Jobless Reincarnation",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88348-bIe5XnXdRpmX.png"
-  },
-  {
-   "nombre": "Howl",
-   "anime": "Howl‘s Moving Castle",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b507-g9yz1GTLtPla.jpg"
   },
   {
    "nombre": "Sasha Blouse",
@@ -308,6 +308,11 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b46484-P6A2GjNQn49F.png"
   },
   {
+   "nombre": "Ban",
+   "anime": "The Seven Deadly Sins",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b77605-NrjhQwZwgJ3l.png"
+  },
+  {
    "nombre": "Gaara",
    "anime": "Naruto",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1662-4E5J0LX9jZKZ.png"
@@ -316,11 +321,6 @@
    "nombre": "Gilgamesh",
    "anime": "Fate/Zero",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b2514-hnE6LEdqm7Su.png"
-  },
-  {
-   "nombre": "Ban",
-   "anime": "The Seven Deadly Sins",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b77605-NrjhQwZwgJ3l.png"
   },
   {
    "nombre": "Eris Boreas Greyrat",
@@ -333,6 +333,11 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b12-tCKu8yK5kFL5.jpg"
   },
   {
+   "nombre": "Akame",
+   "anime": "Akame ga Kill!",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b63351-0WmsDENpiscp.png"
+  },
+  {
    "nombre": "Erza Scarlet",
    "anime": "Fairy Tail",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b5189-GR1xdok9SFsN.jpg"
@@ -343,9 +348,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b136837-3WR22FYet8Hv.jpg"
   },
   {
-   "nombre": "Akame",
-   "anime": "Akame ga Kill!",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b63351-0WmsDENpiscp.png"
+   "nombre": "Norman",
+   "anime": "The Promised Neverland",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b121700-CRwKIlcBcjbv.jpg"
   },
   {
    "nombre": "Kiritsugu Emiya",
@@ -353,9 +358,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b10010-fNspzan5MzNk.png"
   },
   {
-   "nombre": "Norman",
-   "anime": "The Promised Neverland",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b121700-CRwKIlcBcjbv.jpg"
+   "nombre": "Death the Kid",
+   "anime": "Soul Eater",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b8455-0Ztel4ew5bNd.png"
   },
   {
    "nombre": "Jiraiya",
@@ -363,19 +368,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b2423-RO5MyoXSA9OL.png"
   },
   {
-   "nombre": "Death the Kid",
-   "anime": "Soul Eater",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b8455-0Ztel4ew5bNd.png"
-  },
-  {
    "nombre": "Raphtalia",
    "anime": "The Rising of the Shield Hero",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88889-CWYytVbCOPsV.png"
-  },
-  {
-   "nombre": "Esdeath",
-   "anime": "Akame ga Kill!",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b65239-2S3t2vSyUew9.png"
   },
   {
    "nombre": "Mitsuri Kanroji",
@@ -383,19 +378,24 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b136072-xVwyRUKdpybi.png"
   },
   {
+   "nombre": "Esdeath",
+   "anime": "Akame ga Kill!",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b65239-2S3t2vSyUew9.png"
+  },
+  {
    "nombre": "Leorio Paradinight",
    "anime": "Hunter x Hunter (2011)",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b29-RgzoSeKmDYzl.jpg"
   },
   {
-   "nombre": "Minato Namikaze",
-   "anime": "Naruto: Shippuden",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b2535-Xq9WKNPJQEt3.png"
-  },
-  {
    "nombre": "Jean Kirstein",
    "anime": "Attack on Titan Season 2",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b46498-ritqAj9FW6jX.png"
+  },
+  {
+   "nombre": "Minato Namikaze",
+   "anime": "Naruto: Shippuden",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b2535-Xq9WKNPJQEt3.png"
   },
   {
    "nombre": "Nanachi",
@@ -423,14 +423,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b129330-ZUtYw4n7N0uH.png"
   },
   {
-   "nombre": "Albedo",
-   "anime": "Overlord",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89122-Gj7MBs7F5cMJ.png"
-  },
-  {
    "nombre": "Kanna Kamui",
    "anime": "Miss Kobayashi's Dragon Maid",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b120974-cZHsjS8DX9WW.png"
+  },
+  {
+   "nombre": "Albedo",
+   "anime": "Overlord",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89122-Gj7MBs7F5cMJ.png"
   },
   {
    "nombre": "Shiro",
@@ -443,6 +443,11 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b24482-E6087V4uAVqL.jpg"
   },
   {
+   "nombre": "Emma",
+   "anime": "The Promised Neverland",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b121725-LQciVJOjnMVh.png"
+  },
+  {
    "nombre": "Natsu Dragneel",
    "anime": "Fairy Tail",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b5187-y1OEdRu9sPN2.png"
@@ -451,11 +456,6 @@
    "nombre": "Naofumi Iwatani",
    "anime": "The Rising of the Shield Hero",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88817-Aku5CuN6wO2z.png"
-  },
-  {
-   "nombre": "Emma",
-   "anime": "The Promised Neverland",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b121725-LQciVJOjnMVh.png"
   },
   {
    "nombre": "Madoka Kaname",
@@ -493,14 +493,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b120970-knjWLdlQIs1y.jpg"
   },
   {
-   "nombre": "Shinoa Hiiragi",
-   "anime": "Seraph of the End: Vampire Reign",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b83017-XXdnbunnBdTd.png"
-  },
-  {
    "nombre": "Muichirou Tokitou",
    "anime": "Demon Slayer: Kimetsu no Yaiba Entertainment District Arc",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b136069-6PLglx4tETUX.png"
+  },
+  {
+   "nombre": "Shinoa Hiiragi",
+   "anime": "Seraph of the End: Vampire Reign",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b83017-XXdnbunnBdTd.png"
   },
   {
    "nombre": "Noelle Silva",
@@ -513,6 +513,11 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b8439-5TIyWlfClnMs.png"
   },
   {
+   "nombre": "Annie Leonhart",
+   "anime": "Attack on Titan Season 2",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b46490-tan274Ifc1Jf.jpg"
+  },
+  {
    "nombre": "Mikaela Hyakuya",
    "anime": "Seraph of the End: Vampire Reign",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b87287-cBUVUJNbvfvT.png"
@@ -523,19 +528,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b53901-HnRKSoHMG5Vg.png"
   },
   {
-   "nombre": "Annie Leonhart",
-   "anime": "Attack on Titan Season 2",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b46490-tan274Ifc1Jf.jpg"
-  },
-  {
    "nombre": "Aguero Agnis Khun",
    "anime": "Tower of God",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b84781-sNnhOZ1SZ66f.png"
-  },
-  {
-   "nombre": "Beatrice",
-   "anime": "Re:ZERO -Starting Life in Another World-",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b90181-wRPm0OEaucmw.png"
   },
   {
    "nombre": "Shino Asada",
@@ -543,19 +538,29 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b55147-1fCU8lONEuZQ.png"
   },
   {
+   "nombre": "Beatrice",
+   "anime": "Re:ZERO -Starting Life in Another World-",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b90181-wRPm0OEaucmw.png"
+  },
+  {
    "nombre": "Himmel",
    "anime": "Frieren: Beyond Journey’s End",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b184311-wQFySqYXEqf1.png"
   },
   {
+   "nombre": "Meliodas",
+   "anime": "The Seven Deadly Sins",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b72921-XDHNd1wflN6P.png"
+  },
+  {
+   "nombre": "Feitan Portor",
+   "anime": "Hunter x Hunter (2011)",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/3195.jpg"
+  },
+  {
    "nombre": "Hae-In Cha",
    "anime": "Solo Leveling",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b138789-AhE8m0LWjE7E.png"
-  },
-  {
-   "nombre": "Sylphiette",
-   "anime": "Mushoku Tensei: Jobless Reincarnation",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88346-h8kCL93AXj4n.png"
   },
   {
    "nombre": "Sora",
@@ -568,14 +573,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b5186-izgXf2S86K9u.png"
   },
   {
-   "nombre": "Meliodas",
-   "anime": "The Seven Deadly Sins",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b72921-XDHNd1wflN6P.png"
-  },
-  {
-   "nombre": "Feitan Portor",
-   "anime": "Hunter x Hunter (2011)",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/3195.jpg"
+   "nombre": "Sylphiette",
+   "anime": "Mushoku Tensei: Jobless Reincarnation",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88346-h8kCL93AXj4n.png"
   },
   {
    "nombre": "Ram",
@@ -608,19 +608,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b11919-a7TkrWsP3H1Z.png"
   },
   {
-   "nombre": "Milim Nava",
-   "anime": "That Time I Got Reincarnated as a Slime",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b128036-lW0dxNwerqw4.png"
-  },
-  {
    "nombre": "Krista Lenz",
    "anime": "Attack on Titan Season 2",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b62481-ZZDa7vn17lMU.png"
   },
   {
-   "nombre": "Ling Yao",
-   "anime": "Fullmetal Alchemist: Brotherhood",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b3293-2GiFTmLQnBw8.jpg"
+   "nombre": "Milim Nava",
+   "anime": "That Time I Got Reincarnated as a Slime",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b128036-lW0dxNwerqw4.png"
   },
   {
    "nombre": "Gray Fullbuster",
@@ -628,9 +623,24 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b4839-p2SBgjdTxHxk.png"
   },
   {
+   "nombre": "Ling Yao",
+   "anime": "Fullmetal Alchemist: Brotherhood",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b3293-2GiFTmLQnBw8.jpg"
+  },
+  {
    "nombre": "Bell Cranel",
    "anime": "Is It Wrong to Try to Pick Up Girls in a Dungeon?",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88860-catfcwlvUYst.jpg"
+  },
+  {
+   "nombre": "Zeke",
+   "anime": "Attack on Titan Season 2",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b125661-FiqFvAtNlL0v.png"
+  },
+  {
+   "nombre": "Yuno",
+   "anime": "Black Clover",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b123284-w6kIFYnTclMd.png"
   },
   {
    "nombre": "Kirei Kotomine",
@@ -643,29 +653,19 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b16021-w5Jn1eb807vt.png"
   },
   {
-   "nombre": "Yuno",
-   "anime": "Black Clover",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b123284-w6kIFYnTclMd.png"
-  },
-  {
-   "nombre": "Zeke",
-   "anime": "Attack on Titan Season 2",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b125661-FiqFvAtNlL0v.png"
-  },
-  {
    "nombre": "Pieck Finger",
    "anime": "Attack on Titan Final Season",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b125603-Z2rgiHUGbAmY.png"
   },
   {
-   "nombre": "Mine",
-   "anime": "Akame ga Kill!",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b65229-hYOZtUlIpd5G.png"
-  },
-  {
    "nombre": "Ymir",
    "anime": "Attack on Titan Season 2",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b71479-huCD908XIdqv.png"
+  },
+  {
+   "nombre": "Mine",
+   "anime": "Akame ga Kill!",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b65229-hYOZtUlIpd5G.png"
   },
   {
    "nombre": "Illyasviel von Einzbern",
@@ -688,29 +688,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b3149-j6cl8A9yup51.png"
   },
   {
-   "nombre": "Greed",
-   "anime": "Fullmetal Alchemist: Brotherhood",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b351-XMQzTuMy2Xtn.jpg"
-  },
-  {
    "nombre": "Guren Ichinose",
    "anime": "Seraph of the End: Vampire Reign",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88993-YNw36YYleasn.png"
-  },
-  {
-   "nombre": "Mereoleona Vermillion",
-   "anime": "Black Clover",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b124522-lJK4Hy6Aokie.png"
-  },
-  {
-   "nombre": "Ryuu  Lion",
-   "anime": "Is It Wrong to Try to Pick Up Girls in a Dungeon?",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88890-lJFKK5czkH9E.jpg"
-  },
-  {
-   "nombre": "Sakura Haruno",
-   "anime": "Naruto: Shippuden",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b145-IorfpI8arxeX.png"
   },
   {
    "nombre": "Haku",
@@ -718,14 +698,29 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b385-pKGCy3oYWxRa.png"
   },
   {
-   "nombre": "Bondrewd",
-   "anime": "Made in Abyss",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b122463-p4o7qOTJ2Lba.jpg"
+   "nombre": "Greed",
+   "anime": "Fullmetal Alchemist: Brotherhood",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b351-XMQzTuMy2Xtn.jpg"
   },
   {
-   "nombre": "Sayaka Miki",
-   "anime": "Puella Magi Madoka Magica",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b38395-d24OayatTB5h.jpg"
+   "nombre": "Mereoleona Vermillion",
+   "anime": "Black Clover",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b124522-lJK4Hy6Aokie.png"
+  },
+  {
+   "nombre": "Obanai Iguro",
+   "anime": "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b137777-kGViiNyx0wa7.jpg"
+  },
+  {
+   "nombre": "Sakura Haruno",
+   "anime": "Naruto: Shippuden",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b145-IorfpI8arxeX.png"
+  },
+  {
+   "nombre": "Ryuu  Lion",
+   "anime": "Is It Wrong to Try to Pick Up Girls in a Dungeon?",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88890-lJFKK5czkH9E.jpg"
   },
   {
    "nombre": "Kobayashi",
@@ -738,9 +733,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b69-MRetSG8Qevvu.png"
   },
   {
-   "nombre": "Obanai Iguro",
-   "anime": "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b137777-kGViiNyx0wa7.jpg"
+   "nombre": "Bondrewd",
+   "anime": "Made in Abyss",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b122463-p4o7qOTJ2Lba.jpg"
+  },
+  {
+   "nombre": "Sayaka Miki",
+   "anime": "Puella Magi Madoka Magica",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b38395-d24OayatTB5h.jpg"
   },
   {
    "nombre": "Julius Novachrono",
@@ -748,9 +748,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b124435-gXFVXWrCcieK.jpg"
   },
   {
-   "nombre": "Kyouko Sakura",
-   "anime": "Puella Magi Madoka Magica",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b40006-zOwYYimuiO3m.png"
+   "nombre": "Black☆Star",
+   "anime": "Soul Eater",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b8464-oKu98OyJ3eZt.png"
   }
  ]
 }

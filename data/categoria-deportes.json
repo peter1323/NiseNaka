@@ -48,14 +48,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88937-2GSqkX9TIzYy.png"
   },
   {
-   "nombre": "Hina Chouno",
-   "anime": "Blue Box",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b218648-kXxXy8lPkeGV.png"
-  },
-  {
    "nombre": "Tetsurou Kuroo",
    "anime": "HAIKYU!!",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b71269-pi9vjyxKPFAu.jpg"
+  },
+  {
+   "nombre": "Hina Chouno",
+   "anime": "Blue Box",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b218648-kXxXy8lPkeGV.png"
   },
   {
    "nombre": "Meguru Bachira",
@@ -73,14 +73,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b140856-wVzKSyvU7R5B.png"
   },
   {
-   "nombre": "Reki Kyan",
-   "anime": "SK8 the Infinity",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b195120-ndTbU0TpVLWw.png"
-  },
-  {
    "nombre": "Koushi Sugawara",
    "anime": "HAIKYU!!",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b67321-cxP7NdI0JC3H.png"
+  },
+  {
+   "nombre": "Reki Kyan",
+   "anime": "SK8 the Infinity",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b195120-ndTbU0TpVLWw.png"
   },
   {
    "nombre": "Langa Hasegawa",
@@ -93,14 +93,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b310-3GLKM2I3EiRf.png"
   },
   {
-   "nombre": "Daiki Aomine",
-   "anime": "Kuroko's Basketball",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b36820-bW2c6TbIqgKO.jpg"
-  },
-  {
    "nombre": "Ryuunosuke Tanaka",
    "anime": "HAIKYU!! 2nd Season",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b67325-yPkbZJkofp5w.jpg"
+  },
+  {
+   "nombre": "Daiki Aomine",
+   "anime": "Kuroko's Basketball",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b36820-bW2c6TbIqgKO.jpg"
   },
   {
    "nombre": "Chisa Kotegawa",
@@ -113,14 +113,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b18769-1SOeKdgkjBef.png"
   },
   {
-   "nombre": "Ippo Makunouchi",
-   "anime": "Hajime no Ippo: The Fighting!",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b15-AAj73hDX9bor.jpg"
-  },
-  {
    "nombre": "Victor Nikiforov",
    "anime": "Yuri!!! on ICE",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b90225-5NweNvd4YiDr.png"
+  },
+  {
+   "nombre": "Ippo Makunouchi",
+   "anime": "Hajime no Ippo: The Fighting!",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b15-AAj73hDX9bor.jpg"
   },
   {
    "nombre": "Rin Matsuoka",
@@ -128,14 +128,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b83019-wCHpG1RDVVNC.png"
   },
   {
-   "nombre": "Iori Kitahara",
-   "anime": "Grand Blue Dreaming",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b123182-tuQ2yf5IEx02.jpg"
-  },
-  {
    "nombre": "Yuuri Plisetsky",
    "anime": "Yuri!!! on ICE",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b90224-sSpYZe1avAKW.jpg"
+  },
+  {
+   "nombre": "Iori Kitahara",
+   "anime": "Grand Blue Dreaming",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b123182-tuQ2yf5IEx02.jpg"
   },
   {
    "nombre": "Keiji Akaashi",
@@ -158,11 +158,6 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b139486-pc8YX5srjNy4.png"
   },
   {
-   "nombre": "Oguri Cap",
-   "anime": "Umamusume: Pretty Derby",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b96114-uqnjPK9012rB.png"
-  },
-  {
    "nombre": "Satori Tendou",
    "anime": "HAIKYU!! 3rd Season",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b126073-iGqIQigXLkge.png"
@@ -171,6 +166,16 @@
    "nombre": "Miya Chinen",
    "anime": "SK8 the Infinity",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b195121-FehldtuXxYXh.png"
+  },
+  {
+   "nombre": "Oguri Cap",
+   "anime": "Umamusume: Pretty Derby",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b96114-uqnjPK9012rB.png"
+  },
+  {
+   "nombre": "Tadashi Yamaguchi",
+   "anime": "HAIKYU!! 2nd Season",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b71609-5Ht0aqB34eEa.png"
   },
   {
    "nombre": "Seijuurou Akashi",
@@ -193,11 +198,6 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b21332-aPRs1Xq7ZHoV.jpg"
   },
   {
-   "nombre": "Tadashi Yamaguchi",
-   "anime": "HAIKYU!! 2nd Season",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b71609-5Ht0aqB34eEa.png"
-  },
-  {
    "nombre": "Takumi Fujiwara",
    "anime": "Initial D 1st Stage",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b2819-FaPLslMytO9p.png"
@@ -208,14 +208,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b83023-l6SV5nBLfVkv.jpg"
   },
   {
-   "nombre": "Chinatsu Kano",
-   "anime": "Blue Box",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b191241-FaDEXRL1CgJr.png"
-  },
-  {
    "nombre": "Kiyoko Shimizu",
    "anime": "HAIKYU!! 2nd Season",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b67689-QaYw1qDMjwKM.png"
+  },
+  {
+   "nombre": "Chinatsu Kano",
+   "anime": "Blue Box",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b191241-FaDEXRL1CgJr.png"
   },
   {
    "nombre": "Yuuri Katsuki",
@@ -233,6 +233,11 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b10498-Ep1aY2liGmIA.png"
   },
   {
+   "nombre": "Asahi Azumane",
+   "anime": "HAIKYU!! 2nd Season",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b67333-on5KXeKxZqKs.png"
+  },
+  {
    "nombre": "Chihaya Ayase",
    "anime": "Chihayafuru",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b47163-ANj57c8yDZso.png"
@@ -241,16 +246,6 @@
    "nombre": "Narrator",
    "anime": "Initial D 1st Stage",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b36309-6KM0riV4lqfN.jpg"
-  },
-  {
-   "nombre": "Asahi Azumane",
-   "anime": "HAIKYU!! 2nd Season",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b67333-on5KXeKxZqKs.png"
-  },
-  {
-   "nombre": "Toukai Teiou",
-   "anime": "Umamusume: Pretty Derby",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b125300-mb168DIpLbWC.png"
   },
   {
    "nombre": "Daichi Sawamura",
@@ -268,6 +263,16 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b18770-iLAk9O3GGUvN.png"
   },
   {
+   "nombre": "Toukai Teiou",
+   "anime": "Umamusume: Pretty Derby",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b125300-mb168DIpLbWC.png"
+  },
+  {
+   "nombre": "Keishin Ukai",
+   "anime": "HAIKYU!! 2nd Season",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b70861-mW9IE5G9Ov8J.jpg"
+  },
+  {
    "nombre": "Yutaka Hoshino",
    "anime": "Ping Pong the Animation",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b20326-OgUY6upSqUv3.jpg"
@@ -276,11 +281,6 @@
    "nombre": "Taichi Mashima",
    "anime": "Chihayafuru",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b47167-YVdJ5jYLKSbj.png"
-  },
-  {
-   "nombre": "Keishin Ukai",
-   "anime": "HAIKYU!! 2nd Season",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b70861-mW9IE5G9Ov8J.jpg"
   },
   {
    "nombre": "Kouhei Imamura",
@@ -313,11 +313,6 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b22998-cg0IkjoiUMf7.png"
   },
   {
-   "nombre": "Yuujirou Hanma",
-   "anime": "BAKI",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b10499-yqTyqgrkbZfO.jpg"
-  },
-  {
    "nombre": "Hitoka Yachi",
    "anime": "HAIKYU!! 3rd Season",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89124-LZ4FDU8B9z6d.jpg"
@@ -326,6 +321,11 @@
    "nombre": "Hajime Iwaizumi",
    "anime": "HAIKYU!! 3rd Season",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b75636-d8LM75218eDS.png"
+  },
+  {
+   "nombre": "Yuujirou Hanma",
+   "anime": "BAKI",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b10499-yqTyqgrkbZfO.jpg"
   },
   {
    "nombre": "Rensuke Kunigami",
@@ -338,14 +338,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b133818-esSz80xzp25D.png"
   },
   {
-   "nombre": "Makoto Tsukimoto",
-   "anime": "Ping Pong the Animation",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b20325-gRzQsYJxpQ6A.png"
-  },
-  {
    "nombre": "Kojirou Nanjou",
    "anime": "SK8 the Infinity",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b195123-n5AYNVIBfg5Z.jpg"
+  },
+  {
+   "nombre": "Makoto Tsukimoto",
+   "anime": "Ping Pong the Animation",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b20325-gRzQsYJxpQ6A.png"
   },
   {
    "nombre": "Michael Kaiser",
@@ -408,14 +408,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b139492-PxFYUO2Mtt4j.png"
   },
   {
-   "nombre": "Shirou Fubuki",
-   "anime": "Inazuma Eleven",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b26939-mVxxr0JrtdGf.jpg"
-  },
-  {
    "nombre": "Rintarou Suna",
    "anime": "HAIKYU!! TO THE TOP",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b139489-H7lAlAYCNuPS.png"
+  },
+  {
+   "nombre": "Shirou Fubuki",
+   "anime": "Inazuma Eleven",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b26939-mVxxr0JrtdGf.jpg"
   },
   {
    "nombre": "Hisashi Mitsui",
@@ -453,6 +453,11 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b311-uxwHnw9lXk4e.png"
   },
   {
+   "nombre": "Ryousuke Takahashi",
+   "anime": "Initial D 1st Stage",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b2821-riOywKuCISDx.png"
+  },
+  {
    "nombre": "T.M. Opera O",
    "anime": "Umamusume: Pretty Derby",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b140845-5HEOACSVuLq7.png"
@@ -463,9 +468,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b125305-EH7Kf1WPFY5x.jpg"
   },
   {
-   "nombre": "Ryousuke Takahashi",
-   "anime": "Initial D 1st Stage",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b2821-riOywKuCISDx.png"
+   "nombre": "Lev Haiba",
+   "anime": "HAIKYU!! 3rd Season",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89517-qVTrohFmBcSM.png"
   },
   {
    "nombre": "Mamoru Endou",
@@ -473,19 +478,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b16412-ZsvITu2WWg6Q.jpg"
   },
   {
-   "nombre": "Lev Haiba",
-   "anime": "HAIKYU!! 3rd Season",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89517-qVTrohFmBcSM.png"
-  },
-  {
    "nombre": "Hibiki Sakura",
    "anime": "How Heavy Are the Dumbbells You Lift?",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b132856-nLEuC5fQnVRK.png"
-  },
-  {
-   "nombre": "Silence Suzuka",
-   "anime": "Umamusume: Pretty Derby",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b125298-MyaIqv1U5mcg.jpg"
   },
   {
    "nombre": "Jinpachi Ego",
@@ -496,6 +491,11 @@
    "nombre": "Bunta Fujiwara",
    "anime": "Initial D 1st Stage",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b2820-QtJ4afUnTjzw.png"
+  },
+  {
+   "nombre": "Silence Suzuka",
+   "anime": "Umamusume: Pretty Derby",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b125298-MyaIqv1U5mcg.jpg"
   },
   {
    "nombre": "Shuuya Gouenji",
@@ -518,14 +518,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b162035-goi3gRhYZErH.jpg"
   },
   {
-   "nombre": "Tamamo Cross",
-   "anime": "Umamusume: Pretty Derby",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b211567-7JE7nsC3AqkD.png"
-  },
-  {
    "nombre": "Saeko Tanaka",
    "anime": "HAIKYU!! 3rd Season",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/90142-VAiRfafRcLYN.jpg"
+  },
+  {
+   "nombre": "Tamamo Cross",
+   "anime": "Umamusume: Pretty Derby",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b211567-7JE7nsC3AqkD.png"
   },
   {
    "nombre": "Alexander Volg Zangief",
@@ -533,14 +533,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b10446-D1EvOLDWrSko.jpg"
   },
   {
-   "nombre": "Lucy Steel",
-   "anime": "STEEL BALL RUN JoJo's Bizarre Adventure 1st STAGE",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/n23651-fWU7JnUMHH8U.png"
-  },
-  {
    "nombre": "Satsuki Momoi",
    "anime": "Kuroko's Basketball",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b36821-8vtlTiKYRNVz.jpg"
+  },
+  {
+   "nombre": "Lucy Steel",
+   "anime": "STEEL BALL RUN JoJo's Bizarre Adventure 1st STAGE",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/n23651-fWU7JnUMHH8U.png"
   },
   {
    "nombre": "Maki Katsuragi",
@@ -558,14 +558,19 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88483-LA8SJDJ1JfN0.jpg"
   },
   {
+   "nombre": "Kourai Hoshiumi",
+   "anime": "HAIKYU!! TO THE TOP Part 2",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b139509-A7frl9ySB6cc.png"
+  },
+  {
    "nombre": "Kaoru Hanayama",
    "anime": "BAKI",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b10501-YXNA2kF1bi5X.png"
   },
   {
-   "nombre": "Kourai Hoshiumi",
-   "anime": "HAIKYU!! TO THE TOP Part 2",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b139509-A7frl9ySB6cc.png"
+   "nombre": "Teppei Kiyoshi",
+   "anime": "Kuroko's Basketball 2",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b45975-zylmDribWTAi.png"
   },
   {
    "nombre": "Oliver Aiku",
@@ -573,9 +578,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b206571-DhDhOUxff0jV.png"
   },
   {
-   "nombre": "Teppei Kiyoshi",
-   "anime": "Kuroko's Basketball 2",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b45975-zylmDribWTAi.png"
+   "nombre": "Makkachin",
+   "anime": "Yuri!!! on ICE",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/121616-9oB9MkE6vmMK.jpg"
   },
   {
    "nombre": "Shinobu Wakamiya",
@@ -593,11 +598,6 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b22737-wpLDlU5r2mat.jpg"
   },
   {
-   "nombre": "Makkachin",
-   "anime": "Yuri!!! on ICE",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/121616-9oB9MkE6vmMK.jpg"
-  },
-  {
    "nombre": "Aina Yoshiwara",
    "anime": "Grand Blue Dreaming",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b127420-ssYIvTQrmliT.jpg"
@@ -606,6 +606,11 @@
    "nombre": "JP",
    "anime": "Redline",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b33973-dX6PZFF9atOj.jpg"
+  },
+  {
+   "nombre": "Ittetsu Takeda",
+   "anime": "HAIKYU!! 3rd Season",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/n73679-OS9fOsMjSJua.png"
   },
   {
    "nombre": "Gin Gagamaru",
@@ -618,6 +623,11 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b218647-A2ngPlh7Yucn.png"
   },
   {
+   "nombre": "Morisuke Yaku",
+   "anime": "HAIKYU!! LAND VS. AIR",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b74033-pevzERaxK8hB.png"
+  },
+  {
    "nombre": "Keisuke Takahashi",
    "anime": "Initial D 1st Stage",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b2822-HsgCNP5rMXHU.png"
@@ -628,14 +638,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b53563-6ZzDEnRCQQTR.jpg"
   },
   {
-   "nombre": "Ittetsu Takeda",
+   "nombre": "Eita Semi",
    "anime": "HAIKYU!! 3rd Season",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/n73679-OS9fOsMjSJua.png"
-  },
-  {
-   "nombre": "Morisuke Yaku",
-   "anime": "HAIKYU!! LAND VS. AIR",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b74033-pevzERaxK8hB.png"
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b137535-VpffRHdhc1Mg.png"
   },
   {
    "nombre": "Sakurako Busujima",
@@ -648,6 +653,11 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b47165-722YcHeGJdUO.png"
   },
   {
+   "nombre": "Gou Matsuoka",
+   "anime": "Free! -Iwatobi Swim Club-",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b85949-Bq21gQmHapYc.png"
+  },
+  {
    "nombre": "Naruzou Machio",
    "anime": "How Heavy Are the Dumbbells You Lift?",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/n132859-I36qJrV7Teqc.jpg"
@@ -658,29 +668,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b121254-rdQkUGJ8DWHn.png"
   },
   {
-   "nombre": "Gou Matsuoka",
-   "anime": "Free! -Iwatobi Swim Club-",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b85949-Bq21gQmHapYc.png"
-  },
-  {
-   "nombre": "Eita Semi",
-   "anime": "HAIKYU!! 3rd Season",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b137535-VpffRHdhc1Mg.png"
-  },
-  {
    "nombre": "Takenori Akagi",
    "anime": "Slam Dunk",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b314-MPvsR4ndNZDd.png"
-  },
-  {
-   "nombre": "Nanaka Kotegawa",
-   "anime": "Grand Blue Dreaming",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b127068-pXKnnlyha3aL.png"
-  },
-  {
-   "nombre": "Anri Teieri",
-   "anime": "BLUE LOCK Season 2",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b169405-RFVC95ooQp13.png"
   },
   {
    "nombre": "Chiyomi Anzai",
@@ -693,6 +683,16 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b31943-6l9496U8O08O.png"
   },
   {
+   "nombre": "Nanaka Kotegawa",
+   "anime": "Grand Blue Dreaming",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b127068-pXKnnlyha3aL.png"
+  },
+  {
+   "nombre": "Anri Teieri",
+   "anime": "BLUE LOCK Season 2",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b169405-RFVC95ooQp13.png"
+  },
+  {
    "nombre": "Ichirou Miyata",
    "anime": "Hajime no Ippo: The Fighting!",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b4110-DpRhFgHxH3YQ.png"
@@ -703,6 +703,11 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b62947-i0EbCOwtyyIG.png"
   },
   {
+   "nombre": "Junpei Hyuuga",
+   "anime": "Kuroko's Basketball 2",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b22254-d5wfloxjDwIJ.png"
+  },
+  {
    "nombre": "Genji Kamogawa",
    "anime": "Hajime no Ippo: The Fighting!",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b10156-um8cGNzGHxW5.png"
@@ -711,11 +716,6 @@
    "nombre": "Kakeru Kurahara",
    "anime": "Run with the Wind",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b128424-sUjzP2Fnr4qo.png"
-  },
-  {
-   "nombre": "Junpei Hyuuga",
-   "anime": "Kuroko's Basketball 2",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b22254-d5wfloxjDwIJ.png"
   },
   {
    "nombre": "You Hiori",
@@ -738,6 +738,11 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b69295-KjGUCNotOXN6.png"
   },
   {
+   "nombre": "Tsutomu Goshiki",
+   "anime": "HAIKYU!! The Dumpster Battle",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b137534-5xZ2PLMFH76M.png"
+  },
+  {
    "nombre": "Miho Nishizumi",
    "anime": "Girls und Panzer",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b62939-WXOAXdfAhHrF.png"
@@ -746,11 +751,6 @@
    "nombre": "Masaki Takigawa",
    "anime": "Tsurune",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b128729-93C82wnqJzmH.jpg"
-  },
-  {
-   "nombre": "Tatara Fujita",
-   "anime": "Welcome to the Ballroom",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b121253-hcPyHkcvdWH3.jpg"
   }
  ]
 }
