@@ -68,14 +68,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b10138-zOPrka0ddZOR.png"
   },
   {
-   "nombre": "Itachi Uchiha",
-   "anime": "Naruto",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b14-9Kb1E5oel1ke.png"
-  },
-  {
    "nombre": "Makima",
    "anime": "Chainsaw Man",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b137080-UHcynYNjb5ZU.png"
+  },
+  {
+   "nombre": "Itachi Uchiha",
+   "anime": "Naruto",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b14-9Kb1E5oel1ke.png"
   },
   {
    "nombre": "Kakashi Hatake",
@@ -178,14 +178,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b305-6lisPmHtCnLT.png"
   },
   {
-   "nombre": "Nezuko Kamado",
-   "anime": "Demon Slayer: Kimetsu no Yaiba",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b127518-NRlq1CQ1v1ro.png"
-  },
-  {
    "nombre": "Zero Two",
    "anime": "DARLING in the FRANXX",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b124381-2gAVq76HPfL2.png"
+  },
+  {
+   "nombre": "Nezuko Kamado",
+   "anime": "Demon Slayer: Kimetsu no Yaiba",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b127518-NRlq1CQ1v1ro.png"
   },
   {
    "nombre": "Inosuke Hashibira",
@@ -203,14 +203,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b94-d631a3Z2KPvd.png"
   },
   {
-   "nombre": "Aki Hayakawa",
-   "anime": "Chainsaw Man",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b137081-TSrUR3mUJL6r.png"
-  },
-  {
    "nombre": "Robin Nico",
    "anime": "ONE PIECE",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b61-ywXUyyocEEqt.png"
+  },
+  {
+   "nombre": "Aki Hayakawa",
+   "anime": "Chainsaw Man",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b137081-TSrUR3mUJL6r.png"
   },
   {
    "nombre": "Shouyou Hinata",
@@ -303,14 +303,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b129133-VlTPowwt68rJ.png"
   },
   {
-   "nombre": "Roxy Migurdia",
-   "anime": "Mushoku Tensei: Jobless Reincarnation",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88350-QU1iwgZ887U8.png"
-  },
-  {
    "nombre": "Shinji Ikari",
    "anime": "Neon Genesis Evangelion",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89-ZtZhXkh1rITn.png"
+  },
+  {
+   "nombre": "Roxy Migurdia",
+   "anime": "Mushoku Tensei: Jobless Reincarnation",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88350-QU1iwgZ887U8.png"
   },
   {
    "nombre": "Misato Katsuragi",
@@ -383,14 +383,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b125659-O37MZQWibV7g.png"
   },
   {
-   "nombre": "Shinobu Kochou",
-   "anime": "Demon Slayer: Kimetsu no Yaiba",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b136070-MC9LLxJsHyHE.png"
-  },
-  {
    "nombre": "Kaori Miyazono",
    "anime": "Your lie in April",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b69411-lxM0FRvWHqlv.png"
+  },
+  {
+   "nombre": "Shinobu Kochou",
+   "anime": "Demon Slayer: Kimetsu no Yaiba",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b136070-MC9LLxJsHyHE.png"
   },
   {
    "nombre": "Tooru Oikawa",
@@ -513,11 +513,6 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b63351-0WmsDENpiscp.png"
   },
   {
-   "nombre": "Norman",
-   "anime": "The Promised Neverland",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b121700-CRwKIlcBcjbv.jpg"
-  },
-  {
    "nombre": "Nagisa Shiota",
    "anime": "Assassination Classroom",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b65645-nWH4mBMW5lYw.png"
@@ -526,6 +521,11 @@
    "nombre": "Eijirou Kirishima",
    "anime": "My Hero Academia Season 3",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89243-R2WJlNuj3aEs.jpg"
+  },
+  {
+   "nombre": "Norman",
+   "anime": "The Promised Neverland",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b121700-CRwKIlcBcjbv.jpg"
   },
   {
    "nombre": "Chifuyu Matsuno",
@@ -618,19 +618,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b126378-RFSljq5koy5U.png"
   },
   {
-   "nombre": "Emma",
-   "anime": "The Promised Neverland",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b121725-LQciVJOjnMVh.png"
-  },
-  {
    "nombre": "David Martinez",
    "anime": "Cyberpunk: Edgerunners",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b284158-z1uGKC3IYVa1.png"
   },
   {
-   "nombre": "Nao Tomori",
-   "anime": "Charlotte",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/88951-bRm610RrrXp9.jpg"
+   "nombre": "Emma",
+   "anime": "The Promised Neverland",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b121725-LQciVJOjnMVh.png"
   },
   {
    "nombre": "Tomura Shigaraki",
@@ -638,14 +633,19 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89226-qGXqFthO4SM3.jpg"
   },
   {
-   "nombre": "Koushi Sugawara",
-   "anime": "HAIKYU!!",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b67321-cxP7NdI0JC3H.png"
+   "nombre": "Nao Tomori",
+   "anime": "Charlotte",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/88951-bRm610RrrXp9.jpg"
   },
   {
    "nombre": "Rebecca",
    "anime": "Cyberpunk: Edgerunners",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b284163-tt8smoAXl24x.jpg"
+  },
+  {
+   "nombre": "Koushi Sugawara",
+   "anime": "HAIKYU!!",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b67321-cxP7NdI0JC3H.png"
   },
   {
    "nombre": "Shirley Fenette",

@@ -363,14 +363,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b2-0Iszg6Izgt4p.png"
   },
   {
-   "nombre": "Death the Kid",
-   "anime": "Soul Eater",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b8455-0Ztel4ew5bNd.png"
-  },
-  {
    "nombre": "Jiraiya",
    "anime": "Naruto",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b2423-RO5MyoXSA9OL.png"
+  },
+  {
+   "nombre": "Death the Kid",
+   "anime": "Soul Eater",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b8455-0Ztel4ew5bNd.png"
   },
   {
    "nombre": "Raphtalia",
@@ -378,14 +378,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88889-CWYytVbCOPsV.png"
   },
   {
-   "nombre": "Mitsuri Kanroji",
-   "anime": "Demon Slayer: Kimetsu no Yaiba Entertainment District Arc",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b136072-xVwyRUKdpybi.png"
-  },
-  {
    "nombre": "Esdeath",
    "anime": "Akame ga Kill!",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b65239-2S3t2vSyUew9.png"
+  },
+  {
+   "nombre": "Mitsuri Kanroji",
+   "anime": "Demon Slayer: Kimetsu no Yaiba Entertainment District Arc",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b136072-xVwyRUKdpybi.png"
   },
   {
    "nombre": "Leorio Paradinight",
@@ -393,14 +393,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b29-RgzoSeKmDYzl.jpg"
   },
   {
-   "nombre": "Hyakkimaru",
-   "anime": "Dororo",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b14864-MMntDWi2EkyR.png"
-  },
-  {
    "nombre": "Minato Namikaze",
    "anime": "Naruto: Shippuden",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b2535-Xq9WKNPJQEt3.png"
+  },
+  {
+   "nombre": "Hyakkimaru",
+   "anime": "Dororo",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b14864-MMntDWi2EkyR.png"
   },
   {
    "nombre": "Himiko Toga",
@@ -443,14 +443,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89122-Gj7MBs7F5cMJ.png"
   },
   {
-   "nombre": "Shiro",
-   "anime": "No Game, No Life",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b82525-sKk2FGRKN4aK.png"
-  },
-  {
    "nombre": "Ochako Uraraka",
    "anime": "My Hero Academia",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89221-gSF2a4gPbG4m.png"
+  },
+  {
+   "nombre": "Shiro",
+   "anime": "No Game, No Life",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b82525-sKk2FGRKN4aK.png"
   },
   {
    "nombre": "Dabi",
@@ -538,11 +538,6 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89249-Ygc30RlYoFta.png"
   },
   {
-   "nombre": "Aguero Agnis Khun",
-   "anime": "Tower of God",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b84781-sNnhOZ1SZ66f.png"
-  },
-  {
    "nombre": "Shino Asada",
    "anime": "Sword Art Online II",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b55147-1fCU8lONEuZQ.png"
@@ -551,6 +546,11 @@
    "nombre": "Beatrice",
    "anime": "Re:ZERO -Starting Life in Another World-",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b90181-wRPm0OEaucmw.png"
+  },
+  {
+   "nombre": "Aguero Agnis Khun",
+   "anime": "Tower of God",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b84781-sNnhOZ1SZ66f.png"
   },
   {
    "nombre": "Jean-Pierre Polnareff",
@@ -578,14 +578,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b138789-AhE8m0LWjE7E.png"
   },
   {
-   "nombre": "Sora",
-   "anime": "No Game, No Life",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b82523-JB9oevKyXWfc.png"
-  },
-  {
    "nombre": "Lucy Heartfilia",
    "anime": "Fairy Tail",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b5186-izgXf2S86K9u.png"
+  },
+  {
+   "nombre": "Sora",
+   "anime": "No Game, No Life",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b82523-JB9oevKyXWfc.png"
   },
   {
    "nombre": "Ulquiorra Cifer",
@@ -733,9 +733,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b84769-NaLHptr4KXKd.png"
   },
   {
-   "nombre": "Yukine",
-   "anime": "Noragami",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b84681-vFMPNxeDkoqt.png"
+   "nombre": "Tobi",
+   "anime": "Naruto: Shippuden",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b3149-j6cl8A9yup51.png"
   },
   {
    "nombre": "Hestia",
@@ -743,14 +743,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b87654-UmmuLPwSK2Hd.jpg"
   },
   {
-   "nombre": "Tobi",
-   "anime": "Naruto: Shippuden",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b3149-j6cl8A9yup51.png"
+   "nombre": "Yukine",
+   "anime": "Noragami",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b84681-vFMPNxeDkoqt.png"
   },
   {
-   "nombre": "Haku",
-   "anime": "Spirited Away",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b385-pKGCy3oYWxRa.png"
+   "nombre": "Mereoleona Vermillion",
+   "anime": "Black Clover",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b124522-lJK4Hy6Aokie.png"
   }
  ]
 }

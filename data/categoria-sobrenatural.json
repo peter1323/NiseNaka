@@ -23,14 +23,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89334-OPj1hCzvrt7X.png"
   },
   {
-   "nombre": "Itachi Uchiha",
-   "anime": "Naruto",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b14-9Kb1E5oel1ke.png"
-  },
-  {
    "nombre": "Makima",
    "anime": "Chainsaw Man",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b137080-UHcynYNjb5ZU.png"
+  },
+  {
+   "nombre": "Itachi Uchiha",
+   "anime": "Naruto",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b14-9Kb1E5oel1ke.png"
   },
   {
    "nombre": "Kakashi Hatake",
@@ -208,14 +208,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b497-Yg5pNmC8kxzs.png"
   },
   {
-   "nombre": "Yuuta Okkotsu",
-   "anime": "JUJUTSU KAISEN Season 2",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b129571-GHJk7gviHOOw.jpg"
-  },
-  {
    "nombre": "Kana Arima",
    "anime": "OSHI NO KO",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b188783-77orwP7vNuNg.png"
+  },
+  {
+   "nombre": "Yuuta Okkotsu",
+   "anime": "JUJUTSU KAISEN Season 2",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b129571-GHJk7gviHOOw.jpg"
   },
   {
    "nombre": "Kyoujurou Rengoku",
@@ -333,14 +333,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b75-IkEpzO21LgFy.jpg"
   },
   {
-   "nombre": "Misa Amane",
-   "anime": "Death Note",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b835-CiZa8y2z2gCz.png"
-  },
-  {
    "nombre": "Momo Ayase",
    "anime": "DAN DA DAN",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b222594-24Jn7qlI5spH.png"
+  },
+  {
+   "nombre": "Misa Amane",
+   "anime": "Death Note",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b835-CiZa8y2z2gCz.png"
   },
   {
    "nombre": "Aoi Toudou",
@@ -378,24 +378,24 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b145345-zyirrSsKIDCb.png"
   },
   {
-   "nombre": "Chuuya Nakahara",
-   "anime": "Bungo Stray Dogs",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89853-06qMPkrGlgP1.png"
-  },
-  {
    "nombre": "Kiritsugu Emiya",
    "anime": "Fate/Zero",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b10010-fNspzan5MzNk.png"
   },
   {
-   "nombre": "Death the Kid",
-   "anime": "Soul Eater",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b8455-0Ztel4ew5bNd.png"
+   "nombre": "Chuuya Nakahara",
+   "anime": "Bungo Stray Dogs",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89853-06qMPkrGlgP1.png"
   },
   {
    "nombre": "Jiraiya",
    "anime": "Naruto",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b2423-RO5MyoXSA9OL.png"
+  },
+  {
+   "nombre": "Death the Kid",
+   "anime": "Soul Eater",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b8455-0Ztel4ew5bNd.png"
   },
   {
    "nombre": "Benimaru Shinmon",
@@ -413,19 +413,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b73979-tVi9maPID881.jpg"
   },
   {
-   "nombre": "Chousou",
-   "anime": "JUJUTSU KAISEN Season 2",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b157116-2jYQf3y8NeTZ.png"
-  },
-  {
    "nombre": "Akane Kurokawa",
    "anime": "OSHI NO KO",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b203384-YuSppFDMw2wn.png"
   },
   {
-   "nombre": "Garou",
-   "anime": "One-Punch Man Season 2",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89277-xBGb4B5YISXg.png"
+   "nombre": "Chousou",
+   "anime": "JUJUTSU KAISEN Season 2",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b157116-2jYQf3y8NeTZ.png"
   },
   {
    "nombre": "Ai Hoshino",
@@ -433,14 +428,19 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b172759-cccVhJ2fQA92.png"
   },
   {
-   "nombre": "Hyakkimaru",
-   "anime": "Dororo",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b14864-MMntDWi2EkyR.png"
+   "nombre": "Garou",
+   "anime": "One-Punch Man Season 2",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89277-xBGb4B5YISXg.png"
   },
   {
    "nombre": "Minato Namikaze",
    "anime": "Naruto: Shippuden",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b2535-Xq9WKNPJQEt3.png"
+  },
+  {
+   "nombre": "Hyakkimaru",
+   "anime": "Dororo",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b14864-MMntDWi2EkyR.png"
   },
   {
    "nombre": "Kenpachi Zaraki",
@@ -543,24 +543,24 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b8439-5TIyWlfClnMs.png"
   },
   {
-   "nombre": "Ryuunosuke Akutagawa",
-   "anime": "Bungo Stray Dogs",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89199-h8tHKG8vKPNZ.png"
-  },
-  {
    "nombre": "Arthur Boyle",
    "anime": "Fire Force",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/n130715-IYNBAHBQa14y.png"
   },
   {
-   "nombre": "Akira Fudou",
-   "anime": "Devilman Crybaby",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b2456-rTjIXMLPHTu2.jpg"
+   "nombre": "Ryuunosuke Akutagawa",
+   "anime": "Bungo Stray Dogs",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89199-h8tHKG8vKPNZ.png"
   },
   {
    "nombre": "Nadeko Sengoku",
    "anime": "Bakemonogatari",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b22050-RUw3vyGYdr9W.jpg"
+  },
+  {
+   "nombre": "Akira Fudou",
+   "anime": "Devilman Crybaby",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b2456-rTjIXMLPHTu2.jpg"
   },
   {
    "nombre": "Madara Uchiha",
@@ -638,14 +638,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/22054-n6Jsvp80bUhD.jpg"
   },
   {
-   "nombre": "Soul Eater Evans",
-   "anime": "Soul Eater",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b8456-GtNbISpXhkvd.png"
-  },
-  {
    "nombre": "Ruby Hoshino",
    "anime": "OSHI NO KO",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b183884-iyo3BmTuhJ0l.jpg"
+  },
+  {
+   "nombre": "Soul Eater Evans",
+   "anime": "Soul Eater",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b8456-GtNbISpXhkvd.png"
   },
   {
    "nombre": "Decim",
@@ -738,14 +738,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b503-SmS87yq6l2tD.png"
   },
   {
-   "nombre": "Yukine",
-   "anime": "Noragami",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b84681-vFMPNxeDkoqt.png"
-  },
-  {
    "nombre": "Tobi",
    "anime": "Naruto: Shippuden",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b3149-j6cl8A9yup51.png"
+  },
+  {
+   "nombre": "Yukine",
+   "anime": "Noragami",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b84681-vFMPNxeDkoqt.png"
   },
   {
    "nombre": "Ekubo",

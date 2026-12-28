@@ -163,14 +163,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b164675-ZrAxmOOwGSa6.png"
   },
   {
-   "nombre": "Callisto Regulus",
-   "anime": "Villains Are Destined to Die",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b169636-SpY8Kw9K5sjx.png"
-  },
-  {
    "nombre": "Mu-Won Jin",
    "anime": "The Legend of the Northern Blade",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b188800-Ak9ufC5L3rU0.png"
+  },
+  {
+   "nombre": "Callisto Regulus",
+   "anime": "Villains Are Destined to Die",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b169636-SpY8Kw9K5sjx.png"
   },
   {
    "nombre": "Eun-Tae Lee",
@@ -178,14 +178,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b140382-xGPRVRMFyRJp.png"
   },
   {
-   "nombre": "Urek Mazino",
-   "anime": "Tower of God",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b124137-ZMkbYja3ty77.png"
-  },
-  {
    "nombre": "Cheong-Myeong",
    "anime": "Return of the Blossoming Blade",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b270715-ZEDoSMIA6xPK.png"
+  },
+  {
+   "nombre": "Urek Mazino",
+   "anime": "Tower of God",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b124137-ZMkbYja3ty77.png"
   },
   {
    "nombre": "Raviel Ivansia",
@@ -198,24 +198,24 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b161450-eu1N5cZ5dGLv.png"
   },
   {
-   "nombre": "Frankenstein",
-   "anime": "Noblesse",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b48753-li5DHzOcqkuT.jpg"
-  },
-  {
    "nombre": "Javier Asrahan",
    "anime": "The Greatest Estate Developer",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b269320-1xcSV3Ozya6l.png"
   },
   {
-   "nombre": "Jae-Yeol Hong",
-   "anime": "Lookism",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b140381-nbphgP8PnenT.png"
-  },
-  {
    "nombre": "Alicia Magentano",
    "anime": "The Greatest Estate Developer",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b269322-6OqlC7IaVfWN.png"
+  },
+  {
+   "nombre": "Frankenstein",
+   "anime": "Noblesse",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b48753-li5DHzOcqkuT.jpg"
+  },
+  {
+   "nombre": "Jae-Yeol Hong",
+   "anime": "Lookism",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b140381-nbphgP8PnenT.png"
   },
   {
    "nombre": "Uriel",
@@ -263,14 +263,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b138791-IngjgBQqGMWc.png"
   },
   {
-   "nombre": "Lero-Ro",
-   "anime": "Tower of God",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b137948-NYeFyFDeIoHd.png"
-  },
-  {
    "nombre": "Geu Sonyeon",
    "anime": "The Horizon",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b184330-Iz1UIX3ytdZL.jpg"
+  },
+  {
+   "nombre": "Lero-Ro",
+   "anime": "Tower of God",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b137948-NYeFyFDeIoHd.png"
   },
   {
    "nombre": "Geon-Hui Go",
@@ -323,6 +323,11 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b138794-dZNdO0pvZ659.png"
   },
   {
+   "nombre": "Yeong-U Sin",
+   "anime": "Overgeared",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b181138-x6TUq6eHkRkN.png"
+  },
+  {
    "nombre": "Felix Robane",
    "anime": "Who Made Me a Princess",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b143631-q4scGCgW1eLm.png"
@@ -341,11 +346,6 @@
    "nombre": "Alice Von Ataraxia",
    "anime": "I’m the Max-Level Newbie",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b282566-k1qoh9xKrSr9.png"
-  },
-  {
-   "nombre": "Yeong-U Sin",
-   "anime": "Overgeared",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b181138-x6TUq6eHkRkN.png"
   },
   {
    "nombre": "Azest Kingscrown",

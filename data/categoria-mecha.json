@@ -63,14 +63,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b2257-jnalsdnIX1vN.jpg"
   },
   {
-   "nombre": "Kurumi Tokisaki",
-   "anime": "Date A Live",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b70069-DEV7X6o2L7oG.jpg"
-  },
-  {
    "nombre": "Shinei Nouzen",
    "anime": "86 EIGHTY-SIX",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b141060-ZJFvHqBBSvhN.png"
+  },
+  {
+   "nombre": "Kurumi Tokisaki",
+   "anime": "Date A Live",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b70069-DEV7X6o2L7oG.jpg"
   },
   {
    "nombre": "Shirley Fenette",
@@ -308,14 +308,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b272-PAyS6eeHE4v9.png"
   },
   {
-   "nombre": "Laura Bodewig",
-   "anime": "Infinite Stratos",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b35663-o1ObPNk2cR1d.jpg"
-  },
-  {
    "nombre": "Yuzuru Yamai",
    "anime": "Date A Live III",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b86647-WDP7WlyUoFA6.png"
+  },
+  {
+   "nombre": "Laura Bodewig",
+   "anime": "Infinite Stratos",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b35663-o1ObPNk2cR1d.jpg"
   },
   {
    "nombre": "Euphemia li Britannia",
@@ -338,6 +338,11 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b169411-8gM6Cukk0KGP.jpg"
   },
   {
+   "nombre": "Cornelia li Britannia",
+   "anime": "Code Geass: Lelouch of the Rebellion",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b797-lrtrQEESbWVa.jpg"
+  },
+  {
    "nombre": "Jeremiah Gottwald",
    "anime": "Code Geass: Lelouch of the Rebellion",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1113-HxXUV4z4jhvZ.png"
@@ -348,9 +353,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b35662-6B012eUCJfpB.jpg"
   },
   {
-   "nombre": "Cornelia li Britannia",
-   "anime": "Code Geass: Lelouch of the Rebellion",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b797-lrtrQEESbWVa.jpg"
+   "nombre": "Galo Thymos",
+   "anime": "Promare",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b134522-fp4jjaHTFUct.png"
   },
   {
    "nombre": "Goro",
@@ -358,24 +363,19 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/n124383-I6ZsEBQoETj3.jpg"
   },
   {
-   "nombre": "Galo Thymos",
-   "anime": "Promare",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b134522-fp4jjaHTFUct.png"
-  },
-  {
    "nombre": "Epsilon",
    "anime": "PLUTO",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b14343-OPQO2909RH9a.jpg"
   },
   {
-   "nombre": "Kotetsu Kaburagi",
-   "anime": "Tiger & Bunny",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b40851-BChYgBB31gyx.png"
-  },
-  {
    "nombre": "Mukuro Hoshimiya",
    "anime": "Date A Live IV",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b157109-Mmgdhq6XYCKT.png"
+  },
+  {
+   "nombre": "Kotetsu Kaburagi",
+   "anime": "Tiger & Bunny",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b40851-BChYgBB31gyx.png"
   },
   {
    "nombre": "Orga Itsuka",
@@ -388,14 +388,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1130-0yBifno91R4e.png"
   },
   {
-   "nombre": "Nunnally Lamperouge",
-   "anime": "Code Geass: Lelouch of the Rebellion R2",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1110-TSlN2WkhDJ1T.png"
-  },
-  {
    "nombre": "Atom",
    "anime": "PLUTO",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b18913-0CmKJTMJeNZ3.jpg"
+  },
+  {
+   "nombre": "Nunnally Lamperouge",
+   "anime": "Code Geass: Lelouch of the Rebellion R2",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1110-TSlN2WkhDJ1T.png"
   },
   {
    "nombre": "Olivia",
@@ -428,24 +428,24 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/4700.jpg"
   },
   {
-   "nombre": "Mitsuru",
-   "anime": "DARLING in the FRANXX",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b124389-iJY8frLNdK7Y.jpg"
-  },
-  {
    "nombre": "Fido",
    "anime": "86 EIGHTY-SIX",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b237557-uBOohJFKv5h9.jpg"
   },
   {
-   "nombre": "Krulcifer Einfolk",
-   "anime": "Undefeated Bahamut Chronicle",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89796-v7s2y6tUC8rv.jpg"
+   "nombre": "Mitsuru",
+   "anime": "DARLING in the FRANXX",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b124389-iJY8frLNdK7Y.jpg"
   },
   {
    "nombre": "Angelise Ikaruga Misurugi",
    "anime": "Cross Ange: Rondo of Angel and Dragon",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/88525-5uHEpN5SVtW2.jpg"
+  },
+  {
+   "nombre": "Krulcifer Einfolk",
+   "anime": "Undefeated Bahamut Chronicle",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89796-v7s2y6tUC8rv.jpg"
   },
   {
    "nombre": "Teletha Testarossa",
@@ -503,14 +503,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1250-GU74dqhQEaUN.png"
   },
   {
-   "nombre": "Sayla Mass",
-   "anime": "Mobile Suit Gundam",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1338-gAbM9bSiwexP.png"
-  },
-  {
    "nombre": "Villetta Nu",
    "anime": "Code Geass: Lelouch of the Rebellion R2",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1117-Zc6IwzGMj4Qy.png"
+  },
+  {
+   "nombre": "Sayla Mass",
+   "anime": "Mobile Suit Gundam",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b1338-gAbM9bSiwexP.png"
   },
   {
    "nombre": "Touji Suzuhara",

@@ -358,14 +358,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b10010-fNspzan5MzNk.png"
   },
   {
-   "nombre": "Death the Kid",
-   "anime": "Soul Eater",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b8455-0Ztel4ew5bNd.png"
-  },
-  {
    "nombre": "Jiraiya",
    "anime": "Naruto",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b2423-RO5MyoXSA9OL.png"
+  },
+  {
+   "nombre": "Death the Kid",
+   "anime": "Soul Eater",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b8455-0Ztel4ew5bNd.png"
   },
   {
    "nombre": "Raphtalia",
@@ -373,14 +373,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88889-CWYytVbCOPsV.png"
   },
   {
-   "nombre": "Mitsuri Kanroji",
-   "anime": "Demon Slayer: Kimetsu no Yaiba Entertainment District Arc",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b136072-xVwyRUKdpybi.png"
-  },
-  {
    "nombre": "Esdeath",
    "anime": "Akame ga Kill!",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b65239-2S3t2vSyUew9.png"
+  },
+  {
+   "nombre": "Mitsuri Kanroji",
+   "anime": "Demon Slayer: Kimetsu no Yaiba Entertainment District Arc",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b136072-xVwyRUKdpybi.png"
   },
   {
    "nombre": "Leorio Paradinight",
@@ -528,11 +528,6 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b53901-HnRKSoHMG5Vg.png"
   },
   {
-   "nombre": "Aguero Agnis Khun",
-   "anime": "Tower of God",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b84781-sNnhOZ1SZ66f.png"
-  },
-  {
    "nombre": "Shino Asada",
    "anime": "Sword Art Online II",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b55147-1fCU8lONEuZQ.png"
@@ -541,6 +536,11 @@
    "nombre": "Beatrice",
    "anime": "Re:ZERO -Starting Life in Another World-",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b90181-wRPm0OEaucmw.png"
+  },
+  {
+   "nombre": "Aguero Agnis Khun",
+   "anime": "Tower of God",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b84781-sNnhOZ1SZ66f.png"
   },
   {
    "nombre": "Himmel",
@@ -563,14 +563,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b138789-AhE8m0LWjE7E.png"
   },
   {
-   "nombre": "Sora",
-   "anime": "No Game, No Life",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b82523-JB9oevKyXWfc.png"
-  },
-  {
    "nombre": "Lucy Heartfilia",
    "anime": "Fairy Tail",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b5186-izgXf2S86K9u.png"
+  },
+  {
+   "nombre": "Sora",
+   "anime": "No Game, No Life",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b82523-JB9oevKyXWfc.png"
   },
   {
    "nombre": "Sylphiette",
@@ -633,14 +633,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88860-catfcwlvUYst.jpg"
   },
   {
-   "nombre": "Zeke",
-   "anime": "Attack on Titan Season 2",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b125661-FiqFvAtNlL0v.png"
-  },
-  {
    "nombre": "Yuno",
    "anime": "Black Clover",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b123284-w6kIFYnTclMd.png"
+  },
+  {
+   "nombre": "Zeke",
+   "anime": "Attack on Titan Season 2",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b125661-FiqFvAtNlL0v.png"
   },
   {
    "nombre": "Kirei Kotomine",
@@ -678,19 +678,24 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b84769-NaLHptr4KXKd.png"
   },
   {
-   "nombre": "Hestia",
-   "anime": "Is It Wrong to Try to Pick Up Girls in a Dungeon?",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b87654-UmmuLPwSK2Hd.jpg"
-  },
-  {
    "nombre": "Tobi",
    "anime": "Naruto: Shippuden",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b3149-j6cl8A9yup51.png"
   },
   {
+   "nombre": "Hestia",
+   "anime": "Is It Wrong to Try to Pick Up Girls in a Dungeon?",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b87654-UmmuLPwSK2Hd.jpg"
+  },
+  {
    "nombre": "Guren Ichinose",
    "anime": "Seraph of the End: Vampire Reign",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88993-YNw36YYleasn.png"
+  },
+  {
+   "nombre": "Mereoleona Vermillion",
+   "anime": "Black Clover",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b124522-lJK4Hy6Aokie.png"
   },
   {
    "nombre": "Haku",
@@ -703,9 +708,9 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b351-XMQzTuMy2Xtn.jpg"
   },
   {
-   "nombre": "Mereoleona Vermillion",
-   "anime": "Black Clover",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b124522-lJK4Hy6Aokie.png"
+   "nombre": "Ryuu  Lion",
+   "anime": "Is It Wrong to Try to Pick Up Girls in a Dungeon?",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88890-lJFKK5czkH9E.jpg"
   },
   {
    "nombre": "Obanai Iguro",
@@ -718,11 +723,6 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b145-IorfpI8arxeX.png"
   },
   {
-   "nombre": "Ryuu  Lion",
-   "anime": "Is It Wrong to Try to Pick Up Girls in a Dungeon?",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88890-lJFKK5czkH9E.jpg"
-  },
-  {
    "nombre": "Kobayashi",
    "anime": "Miss Kobayashi's Dragon Maid",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b120969-dHJBVb3lB8iN.png"
@@ -733,14 +733,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b69-MRetSG8Qevvu.png"
   },
   {
-   "nombre": "Bondrewd",
-   "anime": "Made in Abyss",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b122463-p4o7qOTJ2Lba.jpg"
-  },
-  {
    "nombre": "Sayaka Miki",
    "anime": "Puella Magi Madoka Magica",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b38395-d24OayatTB5h.jpg"
+  },
+  {
+   "nombre": "Bondrewd",
+   "anime": "Made in Abyss",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b122463-p4o7qOTJ2Lba.jpg"
   },
   {
    "nombre": "Julius Novachrono",

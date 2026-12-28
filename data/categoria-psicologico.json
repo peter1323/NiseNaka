@@ -108,14 +108,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b94-d631a3Z2KPvd.png"
   },
   {
-   "nombre": "Armin Arlert",
-   "anime": "Attack on Titan Final Season Part 2",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b46494-g7xYYuBtYPnO.png"
-  },
-  {
    "nombre": "Hitagi Senjougahara",
    "anime": "Bakemonogatari",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b22037-sY7GWSKYr2Nl.jpg"
+  },
+  {
+   "nombre": "Armin Arlert",
+   "anime": "Attack on Titan Final Season Part 2",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b46494-g7xYYuBtYPnO.png"
   },
   {
    "nombre": "Yuu Ishigami",
@@ -318,14 +318,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b35253-u6QVgLLyHq2W.png"
   },
   {
-   "nombre": "Emma",
-   "anime": "The Promised Neverland",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b121725-LQciVJOjnMVh.png"
-  },
-  {
    "nombre": "David Martinez",
    "anime": "Cyberpunk: Edgerunners",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b284158-z1uGKC3IYVa1.png"
+  },
+  {
+   "nombre": "Emma",
+   "anime": "The Promised Neverland",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b121725-LQciVJOjnMVh.png"
   },
   {
    "nombre": "Aquamarine Hoshino",
@@ -358,14 +358,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b46490-tan274Ifc1Jf.jpg"
   },
   {
-   "nombre": "Akira Fudou",
-   "anime": "Devilman Crybaby",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b2456-rTjIXMLPHTu2.jpg"
-  },
-  {
    "nombre": "Nadeko Sengoku",
    "anime": "Bakemonogatari",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b22050-RUw3vyGYdr9W.jpg"
+  },
+  {
+   "nombre": "Akira Fudou",
+   "anime": "Devilman Crybaby",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b2456-rTjIXMLPHTu2.jpg"
   },
   {
    "nombre": "Beatrice",
@@ -388,14 +388,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b122687-jl1wk9rjO57e.png"
   },
   {
-   "nombre": "Eiji Okumura",
-   "anime": "BANANA FISH",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b21928-4zjiuRL3omAo.jpg"
-  },
-  {
    "nombre": "Ram",
    "anime": "Re:ZERO -Starting Life in Another World-",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88576-NWkotUiJ3mK3.png"
+  },
+  {
+   "nombre": "Eiji Okumura",
+   "anime": "BANANA FISH",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b21928-4zjiuRL3omAo.jpg"
   },
   {
    "nombre": "Shinya Kougami",
@@ -493,24 +493,24 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b141122-6Zk52eU3VK3O.png"
   },
   {
-   "nombre": "Satoru Fujinuma",
-   "anime": "ERASED",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89275-xCGzh6jAGe2v.png"
-  },
-  {
    "nombre": "Akane Tsunemori",
    "anime": "PSYCHO-PASS",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b68583-sEP2wyE2Tk7a.png"
   },
   {
-   "nombre": "Meme Oshino",
-   "anime": "Bakemonogatari",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b22552-CZz1T3AjRyVd.png"
+   "nombre": "Satoru Fujinuma",
+   "anime": "ERASED",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89275-xCGzh6jAGe2v.png"
   },
   {
    "nombre": "Sayaka Miki",
    "anime": "Puella Magi Madoka Magica",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b38395-d24OayatTB5h.jpg"
+  },
+  {
+   "nombre": "Meme Oshino",
+   "anime": "Bakemonogatari",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b22552-CZz1T3AjRyVd.png"
   },
   {
    "nombre": "Hideyoshi Nagachika",
@@ -543,11 +543,6 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b122691-ze4qKEiCv2Lz.jpg"
   },
   {
-   "nombre": "Connie Springer",
-   "anime": "Attack on Titan Final Season THE FINAL CHAPTERS Special 1",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/n46486-izhPjzut6WCZ.png"
-  },
-  {
    "nombre": "Kishou Arima",
    "anime": "Tokyo Ghoul",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b88946-YbTQAGJAdpoH.jpg"
@@ -556,6 +551,11 @@
    "nombre": "Anko Uguisu",
    "anime": "Call of the Night",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b175659-1W8HJJzAZ1dI.png"
+  },
+  {
+   "nombre": "Connie Springer",
+   "anime": "Attack on Titan Final Season THE FINAL CHAPTERS Special 1",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/n46486-izhPjzut6WCZ.png"
   },
   {
    "nombre": "Phil",
@@ -568,14 +568,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b122693-qg2NIaq5h1VD.png"
   },
   {
-   "nombre": "Lucy",
-   "anime": "Elfen Lied",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b738-z0w63Laqb6hW.png"
-  },
-  {
    "nombre": "Teruki Hanazawa",
    "anime": "Mob Psycho 100",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b89621-3uLnmhFOGYFv.png"
+  },
+  {
+   "nombre": "Lucy",
+   "anime": "Elfen Lied",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b738-z0w63Laqb6hW.png"
   },
   {
    "nombre": "Shorter Wong",
@@ -678,14 +678,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b123216-N9tQZf2XIKu6.png"
   },
   {
-   "nombre": "Twelve",
-   "anime": "Terror in Resonance",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/88096-SljWAMO10C6l.jpg"
-  },
-  {
    "nombre": "Kou Yamori",
    "anime": "Call of the Night",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b168866-zf5bb7rmZpxX.png"
+  },
+  {
+   "nombre": "Twelve",
+   "anime": "Terror in Resonance",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/88096-SljWAMO10C6l.jpg"
   },
   {
    "nombre": "Chelsea",
@@ -708,14 +708,14 @@
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b124691-S9GyfwMAkkJ9.jpg"
   },
   {
-   "nombre": "Gugu",
-   "anime": "To Your Eternity",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b136554-qySbbPp9nunx.jpg"
-  },
-  {
    "nombre": "Nimura Furuta",
    "anime": "Tokyo Ghoul:re",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b126031-3tBpl6tvYwaZ.png"
+  },
+  {
+   "nombre": "Gugu",
+   "anime": "To Your Eternity",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b136554-qySbbPp9nunx.jpg"
   },
   {
    "nombre": "Runa Yomozuki",
@@ -726,6 +726,11 @@
    "nombre": "Ririka Momobami",
    "anime": "Kakegurui",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b122777-pdh3z3WbnvlL.png"
+  },
+  {
+   "nombre": "Garfiel Tinsel",
+   "anime": "Re:ZERO -Starting Life in Another World- Season 2",
+   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b133847-8I2Pjoz232vS.png"
   },
   {
    "nombre": "Momoe Sawaki",
@@ -741,11 +746,6 @@
    "nombre": "Isabella",
    "anime": "The Promised Neverland",
    "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b121701-hP5hanKRUH9u.png"
-  },
-  {
-   "nombre": "Garfiel Tinsel",
-   "anime": "Re:ZERO -Starting Life in Another World- Season 2",
-   "imagen": "https://s4.anilist.co/file/anilistcdn/character/large/b133847-8I2Pjoz232vS.png"
   },
   {
    "nombre": "Hinami Fueguchi",

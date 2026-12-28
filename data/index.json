@@ -297,12 +297,6 @@
    "total": 13
   },
   {
-   "id": "jojo-s-bizarre-adventure-diamond-is-unbreakable",
-   "nombre": "JoJo's Bizarre Adventure: Diamond is Unbreakable",
-   "archivo": "pack-jojo-s-bizarre-adventure-diamond-is-unbreakable.json",
-   "total": 12
-  },
-  {
    "id": "fruits-basket-2019",
    "nombre": "Fruits Basket (2019)",
    "archivo": "pack-fruits-basket-2019.json",
@@ -312,7 +306,7 @@
    "id": "jojo-s-bizarre-adventure-golden-wind",
    "nombre": "JoJo's Bizarre Adventure: Golden Wind",
    "archivo": "pack-jojo-s-bizarre-adventure-golden-wind.json",
-   "total": 14
+   "total": 13
   },
   {
    "id": "gintama",
@@ -336,6 +330,12 @@
    "id": "vinland-saga-season-2",
    "nombre": "Vinland Saga Season 2",
    "archivo": "pack-vinland-saga-season-2.json",
+   "total": 12
+  },
+  {
+   "id": "fate-stay-night-unlimited-blade-works",
+   "nombre": "Fate/stay night: Unlimited Blade Works",
+   "archivo": "pack-fate-stay-night-unlimited-blade-works.json",
    "total": 12
   }
  ]
